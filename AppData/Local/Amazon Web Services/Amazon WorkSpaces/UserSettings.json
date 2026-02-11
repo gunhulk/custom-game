@@ -1,0 +1,56 @@
+{
+  "SaveRegistrationList": true,
+  "UpdateURL": "",
+  "MADCookie": "",
+  "FullScreenMode": false,
+  "FullScreenSingleMonitor": false,
+  "IsHighDpiStreamingMode": false,
+  "CmdToCtrlEnabled": true,
+  "RightClickShortcutEnabled": true,
+  "OptionToAltEnabled": true,
+  "IsHwAccEnabled": true,
+  "IsKeySettingsDefault": true,
+  "ExtendedLocalizerVersion": "",
+  "BaseLocalizerVersion": "",
+  "ExtendedErrorDefinitionVersion": "",
+  "BaseErrorDefinitionVersion": "",
+  "Version": 4,
+  "CurrentRegistration": {
+    "RegistrationCode": "SLiad+EUXQ58",
+    "CustomDescription": null,
+    "RegionKey": "SLiad",
+    "OrgName": "evoforge",
+    "RememberMeSetting": {
+      "AdminSetting": false,
+      "LocalSetting": false
+    },
+    "LogLevelSetting": {
+      "AdminSetting": true,
+      "LocalSetting": 2
+    },
+    "DiagnosticUploadSetting": {
+      "AutoLogUploadSetting": {
+        "AdminSetting": true,
+        "LocalSetting": true
+      }
+    }
+  },
+  "Locale": "en-US",
+  "WSPStreamingSettings": {
+    "transportType": 0,
+    "useProxyForTCP": false
+  },
+  "Proxy": {
+    "UseProxy": false,
+    "NoProxy": false,
+    "ProxyAddress": "127.0.0.1",
+    "ProxyPort": "8080"
+  },
+  "Position": {
+    "X": 1,
+    "Y": 1,
+    "Width": 2576,
+    "Height": 1408,
+    "IsMaximized": true
+  }
+}

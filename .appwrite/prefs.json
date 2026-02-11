@@ -1,0 +1,8 @@
+{
+    "current": "68ecad0b001422be271a",
+    "68ecad0b001422be271a": {
+        "endpoint": "https://cloud.appwrite.io/v1",
+        "email": "knightjam7@yahoo.com",
+        "cookie": "a_session_console=eyJpZCI6IjY4ZTVlN2ZlN2M3ZGUzY2NhMWM2Iiwic2VjcmV0IjoiNjAzODIzOWJkYjJhZWY0MmExM2IxZTcxZDY0M2JiY2NlNGVkNjkyNjExZjM1OTc2NDM2ZjZjZjE5OTE4N2QyMTVkMmMxMjIxZWY4MzQ1OGE1MDk3YTFhMjZjYWU1YTQwMzdhODcyZjY0NzAzNzQ2ZjUyMWUyOTFjMzI0OTMxYzY5NTYzYTI2M2U2NzM3MzViYzRiNWNhNjg5ZTQ1NDM0ODU4YjJkODNkZjMxNTMxMDYyZmJlY2U4M2JlYWIwZGI3OWNjNzIzYmJiNzc4NjI0MDY4MWFmN2Y3MzQ1NjZkODRlZjcxZjhiZmI0NmJjNGE0ZjEyOGE0NmFiN2M1ZDg4ZSJ9; HttpOnly; SameSite=None; Secure; Path=/; Domain=appwrite.io; Max-Age=31536000; Expires=Tue, 13 Oct 2026 07:40:59 GMT"
+    }
+}

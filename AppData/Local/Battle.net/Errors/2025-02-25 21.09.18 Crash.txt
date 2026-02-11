@@ -1,0 +1,795 @@
+==============================================================================
+Battle.net.exe:  (build 15267)
+
+Exe:      C:\Program Files (x86)\Battle.net\Battle.net.exe
+Time:     Feb 25, 2025  9:09:18.905 PM
+User:     Jamin
+Computer: JAMIN
+------------------------------------------------------------------------------
+
+This application has encountered a critical error:
+
+ERROR #1 (0x13370001) Fatal Exception
+Program:	C:\Program Files (x86)\Battle.net\Battle.net.exe
+Exception:	0x80000003 (BREAKPOINT) at 0023:10CF06D9
+
+
+
+Crashed Thread:	0x000033c4
+
+<Application>Battle.net
+<BlizzardError.ProjectId>127
+<BlizzardError.Module>Phoenix 1.0
+<BlizzardError.BuildNumber>Phoenix 2.40.0.15267
+<BlizzardError.Platform>All PC
+<BlizzardError.DesktopOS>Win
+<BlizzardError.IssueType>Exception
+<BlizzardError.Priority>None
+
+<Exception.Summary:>
+0x80000003 (BREAKPOINT) at 0023:10CF06D9 : error 1: ERROR #1 (0x13370001) Fatal Exception
+<:Exception.Summary>
+
+<Exception.Assertion:>
+DBG-ADDR<1427f9cb>("libcef.dll")
+DBG-ADDR<105acdc9>("libcef.dll")
+DBG-ADDR<1427e03d>("libcef.dll")
+DBG-ADDR<14281878>("libcef.dll")
+DBG-ADDR<14281d1e>("libcef.dll")
+DBG-ADDR<104f2407>("libcef.dll")
+DBG-ADDR<11356655>("libcef.dll")
+DBG-ADDR<1081ce3d>("libcef.dll")
+DBG-ADDR<12fd4897>("libcef.dll")
+DBG-ADDR<10e0bb54>("libcef.dll")
+DBG-ADDR<130428ec>("libcef.dll")
+DBG-ADDR<12fd3b8a>("libcef.dll")
+DBG-ADDR<12a1b16c>("libcef.dll")
+DBG-ADDR<1301a19b>("libcef.dll")
+DBG-ADDR<10d5e8c3>("libcef.dll")
+DBG-ADDR<12ff1382>("libcef.dll")
+DBG-ADDR<13096ac4>("libcef.dll")
+DBG-ADDR<fa68d30>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<14eb40fb>("libcef.dll")
+DBG-ADDR<fa75d13>("libcef.dll")
+DBG-ADDR<55c0d2dc>("battle.net.dll")
+DBG-ADDR<55c0d28f>("battle.net.dll")
+DBG-ADDR<55336900>("battle.net.dll")
+DBG-ADDR<54aaa76b>("Qt5Core.dll")
+DBG-ADDR<5378430e>("Qt5Widgets.dll")
+DBG-ADDR<36fe3f8>("")
+
+<:Exception.Assertion>
+
+<Exception.HashBlock:>
+DBG-OPTIONS<FunctionsOnly>
+DBG-ADDR<1427f9cb>("libcef.dll")
+DBG-ADDR<105acdc9>("libcef.dll")
+DBG-ADDR<1427e03d>("libcef.dll")
+DBG-ADDR<14281878>("libcef.dll")
+DBG-ADDR<14281d1e>("libcef.dll")
+DBG-ADDR<104f2407>("libcef.dll")
+DBG-ADDR<11356655>("libcef.dll")
+DBG-ADDR<1081ce3d>("libcef.dll")
+DBG-ADDR<12fd4897>("libcef.dll")
+DBG-ADDR<10e0bb54>("libcef.dll")
+DBG-ADDR<130428ec>("libcef.dll")
+DBG-ADDR<12fd3b8a>("libcef.dll")
+DBG-ADDR<12a1b16c>("libcef.dll")
+DBG-ADDR<1301a19b>("libcef.dll")
+DBG-ADDR<10d5e8c3>("libcef.dll")
+DBG-ADDR<12ff1382>("libcef.dll")
+DBG-ADDR<13096ac4>("libcef.dll")
+DBG-ADDR<fa68d30>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<14eb40fb>("libcef.dll")
+DBG-ADDR<fa75d13>("libcef.dll")
+DBG-ADDR<55c0d2dc>("battle.net.dll")
+DBG-ADDR<55c0d28f>("battle.net.dll")
+DBG-ADDR<55336900>("battle.net.dll")
+DBG-ADDR<54aaa76b>("Qt5Core.dll")
+DBG-ADDR<5378430e>("Qt5Widgets.dll")
+DBG-ADDR<36fe3f8>("")
+DBG-OPTIONS<>
+
+<:Exception.HashBlock>
+
+
+Showing 48 threads...
+======================
+
+
+Thread 1/48 - Thread Id: 13252
+======================
+
+DBG-ADDR<1427f9cb>("libcef.dll")
+DBG-ADDR<105acdc9>("libcef.dll")
+DBG-ADDR<1427e03d>("libcef.dll")
+DBG-ADDR<14281878>("libcef.dll")
+DBG-ADDR<14281d1e>("libcef.dll")
+DBG-ADDR<104f2407>("libcef.dll")
+DBG-ADDR<11356655>("libcef.dll")
+DBG-ADDR<1081ce3d>("libcef.dll")
+DBG-ADDR<12fd4897>("libcef.dll")
+DBG-ADDR<10e0bb54>("libcef.dll")
+DBG-ADDR<130428ec>("libcef.dll")
+DBG-ADDR<12fd3b8a>("libcef.dll")
+DBG-ADDR<12a1b16c>("libcef.dll")
+DBG-ADDR<1301a19b>("libcef.dll")
+DBG-ADDR<10d5e8c3>("libcef.dll")
+DBG-ADDR<12ff1382>("libcef.dll")
+DBG-ADDR<13096ac4>("libcef.dll")
+DBG-ADDR<fa68d30>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<14eb40fb>("libcef.dll")
+DBG-ADDR<fa75d13>("libcef.dll")
+DBG-ADDR<55c0d2dc>("battle.net.dll")
+DBG-ADDR<55c0d28f>("battle.net.dll")
+DBG-ADDR<55336900>("battle.net.dll")
+DBG-ADDR<54aaa76b>("Qt5Core.dll")
+DBG-ADDR<5378430e>("Qt5Widgets.dll")
+DBG-ADDR<36fe3f8>("")
+
+Thread 2/48 - Thread Id: 7380
+======================
+
+
+Thread 3/48 - Thread Id: 13040
+======================
+
+DBG-ADDR<5925a94a>("CoreMessaging.dll")
+DBG-ADDR<59216ff2>("CoreMessaging.dll")
+DBG-ADDR<592167d7>("CoreMessaging.dll")
+DBG-ADDR<5924c9f3>("CoreMessaging.dll")
+DBG-ADDR<5924db8a>("CoreMessaging.dll")
+DBG-ADDR<5921549b>("CoreMessaging.dll")
+DBG-ADDR<59214d40>("CoreMessaging.dll")
+DBG-ADDR<5920a862>("CoreMessaging.dll")
+DBG-ADDR<59216415>("CoreMessaging.dll")
+DBG-ADDR<5920a6f6>("CoreMessaging.dll")
+DBG-ADDR<59241434>("CoreMessaging.dll")
+DBG-ADDR<592385cb>("CoreMessaging.dll")
+DBG-ADDR<5934ee8d>("inputhost.dll")
+DBG-ADDR<5934ec7d>("inputhost.dll")
+
+Thread 4/48 - Thread Id: 4180
+======================
+
+DBG-ADDR<752cae63>("KERNELBASE.dll")
+DBG-ADDR<54e64f09>("MSVCP140.dll")
+DBG-ADDR<54e64edd>("MSVCP140.dll")
+DBG-ADDR<54e650dd>("MSVCP140.dll")
+DBG-ADDR<55bf7138>("battle.net.dll")
+DBG-ADDR<55bf7839>("battle.net.dll")
+
+Thread 5/48 - Thread Id: 24960
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<5509222b>("battle.net.dll")
+
+Thread 6/48 - Thread Id: 21640
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<5509222b>("battle.net.dll")
+
+Thread 7/48 - Thread Id: 15544
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 8/48 - Thread Id: 7656
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<55b7d7fd>("battle.net.dll")
+DBG-ADDR<55b50136>("battle.net.dll")
+DBG-ADDR<55b4fe64>("battle.net.dll")
+DBG-ADDR<55b62f93>("battle.net.dll")
+
+Thread 9/48 - Thread Id: 16164
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<52dcc271>("vivoxsdk.dll")
+DBG-ADDR<52dcc24b>("vivoxsdk.dll")
+
+Thread 10/48 - Thread Id: 21780
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<5509222b>("battle.net.dll")
+
+Thread 11/48 - Thread Id: 15148
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<5509222b>("battle.net.dll")
+
+Thread 12/48 - Thread Id: 16608
+======================
+
+
+Thread 13/48 - Thread Id: 19004
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 14/48 - Thread Id: 1300
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 15/48 - Thread Id: 7712
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 16/48 - Thread Id: 24452
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 17/48 - Thread Id: 26236
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 18/48 - Thread Id: 8
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 19/48 - Thread Id: 20408
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<112b3cdd>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<10d187d8>("libcef.dll")
+DBG-ADDR<118d706a>("libcef.dll")
+DBG-ADDR<10d188e7>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 20/48 - Thread Id: 18796
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<13261791>("libcef.dll")
+DBG-ADDR<11f82c15>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 21/48 - Thread Id: 1284
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<13261791>("libcef.dll")
+DBG-ADDR<11f82b55>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 22/48 - Thread Id: 25140
+======================
+
+DBG-ADDR<12ffe90b>("libcef.dll")
+DBG-ADDR<12ffe6f4>("libcef.dll")
+DBG-ADDR<10d24a7c>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<10d187d8>("libcef.dll")
+DBG-ADDR<10507335>("libcef.dll")
+DBG-ADDR<10d188e7>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 23/48 - Thread Id: 16612
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12fffe1d>("libcef.dll")
+DBG-ADDR<112b3c9a>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<10d187d8>("libcef.dll")
+DBG-ADDR<10d188e7>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 24/48 - Thread Id: 10704
+======================
+
+DBG-ADDR<118da2c5>("libcef.dll")
+DBG-ADDR<132617c5>("libcef.dll")
+DBG-ADDR<11f82bd5>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 25/48 - Thread Id: 11100
+======================
+
+DBG-ADDR<118da2c5>("libcef.dll")
+DBG-ADDR<132617c5>("libcef.dll")
+DBG-ADDR<11f82cd5>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 26/48 - Thread Id: 7900
+======================
+
+DBG-ADDR<118da2c5>("libcef.dll")
+DBG-ADDR<132617c5>("libcef.dll")
+DBG-ADDR<11f82cd5>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 27/48 - Thread Id: 18328
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<13261791>("libcef.dll")
+DBG-ADDR<11f82c95>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 28/48 - Thread Id: 6460
+======================
+
+DBG-ADDR<752cae63>("KERNELBASE.dll")
+DBG-ADDR<10d290ae>("libcef.dll")
+DBG-ADDR<10d29019>("libcef.dll")
+DBG-ADDR<10f63f56>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 29/48 - Thread Id: 26612
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<55082972>("battle.net.dll")
+
+Thread 30/48 - Thread Id: 15352
+======================
+
+DBG-ADDR<12ffd907>("libcef.dll")
+DBG-ADDR<12ffd726>("libcef.dll")
+DBG-ADDR<10d24a7c>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<10d187d8>("libcef.dll")
+DBG-ADDR<10d188e7>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 31/48 - Thread Id: 17488
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<11f825d3>("libcef.dll")
+DBG-ADDR<13261210>("libcef.dll")
+DBG-ADDR<11f82b95>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 32/48 - Thread Id: 9436
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<11f825d3>("libcef.dll")
+DBG-ADDR<13261210>("libcef.dll")
+DBG-ADDR<11f82c55>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 33/48 - Thread Id: 22132
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<13261811>("libcef.dll")
+DBG-ADDR<11f82c55>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 34/48 - Thread Id: 18268
+======================
+
+DBG-ADDR<5508e1fc>("battle.net.dll")
+DBG-ADDR<5508dbd7>("battle.net.dll")
+DBG-ADDR<54fa16ee>("battle.net.dll")
+DBG-ADDR<54fa6403>("battle.net.dll")
+
+Thread 35/48 - Thread Id: 12240
+======================
+
+DBG-ADDR<54acf7eb>("Qt5Core.dll")
+DBG-ADDR<54a873ec>("Qt5Core.dll")
+DBG-ADDR<549170cd>("Qt5Core.dll")
+DBG-ADDR<54918785>("Qt5Core.dll")
+
+Thread 36/48 - Thread Id: 4676
+======================
+
+DBG-ADDR<73283053>("MSWSOCK.dll")
+DBG-ADDR<7618a72e>("WS2_32.dll")
+DBG-ADDR<5508b590>("battle.net.dll")
+DBG-ADDR<5508b741>("battle.net.dll")
+DBG-ADDR<5508f5b7>("battle.net.dll")
+
+Thread 37/48 - Thread Id: 17332
+======================
+
+
+Thread 38/48 - Thread Id: 14308
+======================
+
+DBG-ADDR<54acf7eb>("Qt5Core.dll")
+DBG-ADDR<54a873ec>("Qt5Core.dll")
+DBG-ADDR<549170cd>("Qt5Core.dll")
+DBG-ADDR<5418800f>("Qt5Qml.dll")
+
+Thread 39/48 - Thread Id: 12044
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<52dcb34a>("vivoxsdk.dll")
+DBG-ADDR<52ddc201>("vivoxsdk.dll")
+DBG-ADDR<52dbe22f>("vivoxsdk.dll")
+DBG-ADDR<52dbdb0d>("vivoxsdk.dll")
+DBG-ADDR<52dc7c45>("vivoxsdk.dll")
+DBG-ADDR<52dd3c27>("vivoxsdk.dll")
+DBG-ADDR<52dce418>("vivoxsdk.dll")
+DBG-ADDR<52dcb236>("vivoxsdk.dll")
+
+Thread 40/48 - Thread Id: 19728
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<52dcb34a>("vivoxsdk.dll")
+DBG-ADDR<52ddc201>("vivoxsdk.dll")
+DBG-ADDR<52ddf7f2>("vivoxsdk.dll")
+DBG-ADDR<52dbed56>("vivoxsdk.dll")
+DBG-ADDR<52dbdb06>("vivoxsdk.dll")
+DBG-ADDR<52dc7c45>("vivoxsdk.dll")
+DBG-ADDR<52dd3c27>("vivoxsdk.dll")
+DBG-ADDR<52dce418>("vivoxsdk.dll")
+DBG-ADDR<52dcb236>("vivoxsdk.dll")
+
+Thread 41/48 - Thread Id: 11760
+======================
+
+DBG-ADDR<12ffe90b>("libcef.dll")
+DBG-ADDR<12ffe6f4>("libcef.dll")
+DBG-ADDR<10d24a7c>("libcef.dll")
+DBG-ADDR<112bb290>("libcef.dll")
+DBG-ADDR<10d025bc>("libcef.dll")
+DBG-ADDR<10d187d8>("libcef.dll")
+DBG-ADDR<10d188e7>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 42/48 - Thread Id: 17288
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<13261791>("libcef.dll")
+DBG-ADDR<11f82c15>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 43/48 - Thread Id: 6660
+======================
+
+DBG-ADDR<752c1978>("KERNELBASE.dll")
+DBG-ADDR<54918332>("Qt5Core.dll")
+
+Thread 44/48 - Thread Id: 15156
+======================
+
+
+Thread 45/48 - Thread Id: 14476
+======================
+
+
+Thread 46/48 - Thread Id: 2212
+======================
+
+
+Thread 47/48 - Thread Id: 11448
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<13261791>("libcef.dll")
+DBG-ADDR<11f82b55>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+Thread 48/48 - Thread Id: 13692
+======================
+
+DBG-ADDR<752c0c12>("KERNELBASE.dll")
+DBG-ADDR<12ffff99>("libcef.dll")
+DBG-ADDR<11f82562>("libcef.dll")
+DBG-ADDR<13261210>("libcef.dll")
+DBG-ADDR<11f82c15>("libcef.dll")
+DBG-ADDR<10d29bbb>("libcef.dll")
+
+<Exception.DebugModules:>
+DBG-MODULE<005C0000 000f6000 "Battle.net.exe" "Battle.net.exe.pdb" 0 {6756f120-5562-4038-ac96b8657e7329f1} 1 1738623085>
+DBG-MODULE<77230000 001ba000 "ntdll.dll" "wntdll.pdb" 0 {7e9cc218-6470-7238-392a527c8bf21782} 1 959425258>
+DBG-MODULE<75420000 000f0000 "KERNEL32.DLL" "wkernel32.pdb" 0 {d0d323a6-ef59-daaf-68a4da715d0be530} 1 867772227>
+DBG-MODULE<75170000 002a9000 "KERNELBASE.dll" "wkernelbase.pdb" 0 {6fde4305-4888-0d69-c6d7f8399d0402fb} 1 1073346867>
+DBG-MODULE<75880000 001c5000 "USER32.dll" "wuser32.pdb" 0 {109fa80e-d61c-2af1-1735fbc96cd33f35} 1 3369535443>
+DBG-MODULE<75B10000 0001a000 "win32u.dll" "wwin32u.pdb" 0 {a0b77018-c17d-5417-db20c967396a3051} 1 1367638869>
+DBG-MODULE<5C920000 0021b000 "WININET.dll" "wininet.pdb" 0 {80f23dee-3b32-a50d-70731bec8d99f5db} 1 3836056825>
+DBG-MODULE<75C50000 00022000 "GDI32.dll" "wgdi32.pdb" 0 {33d5eb83-bb3e-4392-9497288f3c0a3fa9} 1 1434619003>
+DBG-MODULE<75B30000 00110000 "ucrtbase.dll" "ucrtbase.pdb" 0 {6b3858fc-8155-68f8-07974185b1e8815b} 1 3943974352>
+DBG-MODULE<756F0000 000eb000 "gdi32full.dll" "wgdi32full.pdb" 0 {21668f56-15c7-8d52-ef3609adb8579599} 1 1220529111>
+DBG-MODULE<76510000 00085000 "msvcp_win.dll" "msvcp_win.pdb" 0 {11fb285a-1e4a-3543-6d93f67b9d89ee31} 1 967260141>
+DBG-MODULE<75590000 0007f000 "ADVAPI32.dll" "advapi32.pdb" 0 {69a9e936-ee4b-f7cf-9c47813b128c5c91} 1 443866014>
+DBG-MODULE<75620000 000c7000 "msvcrt.dll" "msvcrt.pdb" 0 {433c7455-f890-ff4f-80f897dd5e44ddd7} 1 842329806>
+DBG-MODULE<76650000 00083000 "sechost.dll" "sechost.pdb" 0 {550b10b8-38e1-f056-881b1db228af2123} 1 1505867156>
+DBG-MODULE<76DA0000 000b9000 "RPCRT4.dll" "wrpcrt4.pdb" 0 {ed0dd9e0-1b89-aa6f-724f84dc4416f4b1} 1 2989690520>
+DBG-MODULE<767B0000 005eb000 "SHELL32.dll" "shell32.pdb" 0 {a2711318-1e56-8c90-9a733f63916b8e74} 1 164950778>
+DBG-MODULE<74E60000 0009e000 "OLEAUT32.dll" "oleaut32.pdb" 0 {bc28e300-65ae-336d-61d7c5eeb9e9f136} 1 3565236728>
+DBG-MODULE<76E60000 0027f000 "combase.dll" "combase.pdb" 0 {bb2ffc58-b6f9-f447-44d778b0e6ac71bc} 1 944149636>
+DBG-MODULE<74F30000 00066000 "WINTRUST.dll" "wintrust.pdb" 0 {19965ebc-ed5f-f726-dc403a9754ad0a55} 1 3748992558>
+DBG-MODULE<76400000 00107000 "CRYPT32.dll" "crypt32.pdb" 0 {08ea7bad-052d-9135-74d1d00f484f9a6e} 1 3621812796>
+DBG-MODULE<76610000 00025000 "IMM32.DLL" "wimm32.pdb" 0 {ab981e59-52f1-4cc9-7ca27ad36298d1e4} 1 1694450808>
+DBG-MODULE<73BF0000 0000e000 "MSASN1.dll" "msasn1.pdb" 0 {e4c5c281-bfcc-3834-42002d7a79f7b6fc} 1 2196364625>
+DBG-MODULE<766E0000 000c8000 "shcore.dll" "shcore.pdb" 0 {09de3060-6e26-51ac-1664914be4e3eccd} 1 1202484381>
+DBG-MODULE<73840000 00015000 "CRYPTSP.dll" "cryptsp.pdb" 0 {fac36287-5b5b-d930-15f69ac738c09a4c} 1 1604575190>
+DBG-MODULE<73800000 00031000 "rsaenh.dll" "rsaenh.pdb" 0 {ae0c52be-c30f-5960-646f5f75cf10eba6} 1 1121465411>
+DBG-MODULE<737F0000 0000b000 "CRYPTBASE.dll" "cryptbase.pdb" 0 {91310deb-278c-4039-4e6ae501f1ad3fda} 1 1660408149>
+DBG-MODULE<75520000 00069000 "bcryptPrimitives.dll" "bcryptprimitives.pdb" 0 {f0881e9b-e4b9-84d5-3eb9389721fdb335} 1 1041763166>
+DBG-MODULE<74F10000 0001b000 "imagehlp.dll" "imagehlp.pdb" 0 {66cddb33-29dd-c80e-2b246358c66b73e6} 1 4056020204>
+DBG-MODULE<74020000 0001a000 "bcrypt.dll" "bcrypt.pdb" 0 {9747902b-8a60-0001-3418b758a04a6416} 1 3254646851>
+DBG-MODULE<73710000 00020000 "gpapi.dll" "gpapi.pdb" 0 {85fd16b1-e74c-141f-983cbf89bcd60d56} 1 1247283283>
+DBG-MODULE<736E0000 0002b000 "cryptnet.dll" "cryptnet.pdb" 0 {b12c5f97-6999-6f4e-0e5a0d178ee2748a} 1 3835650189>
+DBG-MODULE<746E0000 00021000 "profapi.dll" "profapi.pdb" 0 {5221b51c-7a55-94a9-7534f5664d8a79fd} 1 2947086476>
+DBG-MODULE<73C60000 00025000 "IPHLPAPI.DLL" "iphlpapi.pdb" 0 {0fdea4fe-f9e1-7444-4f453496fdb4a885} 1 3109100667>
+DBG-MODULE<739B0000 0000a000 "WINNSI.DLL" "winnsi.pdb" 0 {f16b2924-44fa-17bf-adcac8a0162a2eba} 1 963611275>
+DBG-MODULE<76640000 00007000 "NSI.dll" "nsi.pdb" 0 {6cfb27d9-ccd0-332d-a85655a9b2dc2ad9} 1 174356784>
+DBG-MODULE<54EC0000 0189e000 "battle.net.dll" "battle.net.dll.pdb" 0 {78318d15-e8fc-4072-a3636043c8f00c34} 1 1738623067>
+DBG-MODULE<74FA0000 00151000 "ole32.dll" "ole32.pdb" 0 {b1648dc8-ec0f-c425-bfe0d9d34472a03a} 1 799566678>
+DBG-MODULE<76170000 00060000 "WS2_32.dll" "ws2_32.pdb" 0 {2c300c28-c791-44c2-3c778f32da65d1cc} 1 453941390>
+DBG-MODULE<591B0000 00038000 "DINPUT8.dll" "dinput8.pdb" 0 {f8a7fb12-3349-2919-aad6c6874e4fe5c4} 1 140332424>
+DBG-MODULE<73270000 00053000 "MSWSOCK.dll" "wmswsock.pdb" 0 {df73c37f-51c1-30ef-fd77ba4b24696ea6} 1 3014016557>
+DBG-MODULE<54E50000 0006d000 "MSVCP140.dll" "msvcp140.i386.pdb" 0 {07aeb00b-27e1-984a-394355c8fb336126} 1 2008342886>
+DBG-MODULE<73F40000 000db000 "WINHTTP.dll" "winhttp.pdb" 0 {2a272a58-5bd1-daa5-b9ff66577c690ef8} 1 1002602937>
+DBG-MODULE<5CE40000 00015000 "VCRUNTIME140.dll" "vcruntime140.i386.pdb" 0 {83855833-982c-3ac1-82a3ba545c9bd8a2} 1 2128550669>
+DBG-MODULE<74060000 00010000 "WTSAPI32.dll" "wtsapi32.pdb" 0 {86688f9d-c18e-9c53-8301e8729d5a6cda} 1 3550055013>
+DBG-MODULE<542B0000 00095000 "Qt5Multimedia.dll" "Qt5Multimedia.pdb" 0 {3aa632a5-73db-4747-ba4431d67b524e8c} 1 1713488219>
+DBG-MODULE<53FC0000 002ec000 "Qt5Qml.dll" "Qt5Qml.pdb" 0 {28916585-569a-4198-a761344399e2023c} 1 1713485675>
+DBG-MODULE<548F0000 00553000 "Qt5Core.dll" "Qt5Core.pdb" 0 {8c1f483b-67ea-4552-bb2060ef603c1458} 1 1713483122>
+DBG-MODULE<54350000 00594000 "Qt5Gui.dll" "Qt5Gui.pdb" 0 {4e623c6e-bcd5-49ba-a9fb6161567db928} 1 1713484405>
+DBG-MODULE<53C40000 00380000 "Qt5Quick.dll" "Qt5Quick.pdb" 0 {c968c3ad-0038-43f8-8a507912028283cf} 1 1713486140>
+DBG-MODULE<53BF0000 00045000 "Qt5Svg.dll" "Qt5Svg.pdb" 0 {cd4e8851-6741-4109-9a579c53e533ddcc} 1 1713485481>
+DBG-MODULE<5CE00000 00039000 "Qt5WinExtras.dll" "Qt5WinExtras.pdb" 0 {56350cd6-dd8d-40a6-83351d6bfcfa782a} 1 1713488535>
+DBG-MODULE<53770000 0047f000 "Qt5Widgets.dll" "Qt5Widgets.pdb" 0 {475bde9b-08e3-4223-924209001908a872} 1 1713484855>
+DBG-MODULE<58230000 0002c000 "Qt5Xml.dll" "Qt5Xml.pdb" 0 {4c4d9146-0fb1-4e5f-8683a16ac8135d2f} 1 1713483272>
+DBG-MODULE<0F8D0000 09f84000 "libcef.dll" "libcef.dll.pdb" 0 {72277096-5bcb-4444-4c4c44205044422e} 1 1670868460>
+DBG-MODULE<618A0000 001ef000 "d3d11.dll" "d3d11.pdb" 0 {4efebe4d-b98a-ee9e-b7a3772372dd7490} 1 2127600632>
+DBG-MODULE<76240000 0004b000 "SHLWAPI.dll" "shlwapi.pdb" 0 {c4c5a44c-54f0-55c3-638b94fc1f9b1fa1} 1 2929552020>
+DBG-MODULE<52C60000 00b04000 "vivoxsdk.dll" "vivoxsdk.pdb" 0 {851fa454-29b6-4c4f-83378a2bd9786f4e} 1 1588639982>
+DBG-MODULE<75A50000 000b4000 "COMDLG32.dll" "comdlg32.pdb" 0 {d9178aa7-3ca7-8da0-79f9be65ee903034} 1 2156998366>
+DBG-MODULE<52B70000 000e2000 "Qt5Network.dll" "Qt5Network.pdb" 0 {1b59d22b-4ea6-4066-bdd39c6834d50ebc} 1 1713483236>
+DBG-MODULE<5CDE0000 00019000 "MPR.dll" "mpr.pdb" 0 {f4905ec5-d0c6-e5d2-83b163a10e8be66f} 1 926407332>
+DBG-MODULE<744A0000 0001f000 "USERENV.dll" "userenv.pdb" 0 {761ef9a5-a406-8129-ce9dd41607b4b494} 1 183302231>
+DBG-MODULE<74410000 00008000 "VERSION.dll" "version.pdb" 0 {0db56911-e799-f98b-857078dc8f6b3393} 1 4015924288>
+DBG-MODULE<74DF0000 00033000 "WINMM.dll" "winmm.pdb" 0 {d91138d3-ed61-614d-fdcefe3b238d04d2} 1 2862459887>
+DBG-MODULE<73DF0000 00015000 "NETAPI32.dll" "netapi32.pdb" 0 {610109a7-d572-9b8f-ee1bc2b36ac122ff} 1 3540163074>
+DBG-MODULE<62700000 000f9000 "dxgi.dll" "dxgi.pdb" 0 {dc1f8ef1-8f2e-e4b1-fbccfbbb14395754} 1 3577541663>
+DBG-MODULE<52B10000 0005d000 "Qt5QmlModels.dll" "Qt5QmlModels.pdb" 0 {3cf4efa8-b92d-4d08-b2ecf74caa7159ae} 1 1713485707>
+DBG-MODULE<587A0000 00007000 "MSVCP140_1.dll" "msvcp140_1.i386.pdb" 0 {ab31be0a-636d-227b-970a491a2e01a7da} 1 1166073377>
+DBG-MODULE<6CAA0000 00025000 "dwmapi.dll" "dwmapi.pdb" 0 {b784adfc-5f89-4f0c-45dd272abb149629} 1 3747882851>
+DBG-MODULE<73920000 00082000 "UxTheme.dll" "wuxtheme.pdb" 0 {5e82e7cb-b136-849b-826d682291e1be00} 1 316872694>
+DBG-MODULE<718E0000 00227000 "COMCTL32.dll" "comctl32.pdb" 0 {d4ddbb4f-5e20-df3d-65f5b0afbc1a1eb9} 1 1527173367>
+DBG-MODULE<71C10000 001e0000 "dbghelp.dll" "dbghelp.pdb" 0 {b2850740-3d0b-2ec9-d67c8c14a919421b} 1 1432197488>
+DBG-MODULE<6CBF0000 000cd000 "PROPSYS.dll" "propsys.pdb" 0 {43269b19-120d-05f2-9e6fd8c8a60f5a91} 1 3298625312>
+DBG-MODULE<723A0000 00060000 "OLEACC.dll" "oleacc.pdb" 0 {61380ee7-fa9b-f676-d40e9ed8919b45c3} 1 2587577376>
+DBG-MODULE<73DB0000 0000a000 "Secur32.dll" "secur32.pdb" 0 {776b9248-1096-6377-e95576b18d9db4e3} 1 60337125>
+DBG-MODULE<527C0000 0034b000 "UIAutomationCore.DLL" "UIAutomationCore.pdb" 0 {321329fa-d6e7-3a42-5318fa84bd13026b} 1 2686286134>
+DBG-MODULE<73EE0000 0000b000 "HID.DLL" "hid.pdb" 0 {533f017f-ab5b-3569-1d383005066010ca} 1 444819168>
+DBG-MODULE<71180000 00215000 "DWrite.dll" "DWrite.pdb" 0 {a736dad2-e97d-bbc7-80b4b974a3a8cabb} 1 1177802986>
+DBG-MODULE<52680000 00138000 "chrome_elf.dll" "chrome_elf.dll.pdb" 0 {ccea695b-6e24-4679-4c4c44205044422e} 1 1670868460>
+DBG-MODULE<725C0000 00090000 "WINSPOOL.DRV" "winspool.pdb" 0 {2593eb01-d292-cc72-19a0ea8fe81c0a9c} 1 3583244846>
+DBG-MODULE<5CC60000 00017000 "USP10.dll" "usp10.pdb" 0 {d09448ca-4232-0b1e-3cd450ed7145caac} 1 2967274549>
+DBG-MODULE<52650000 00027000 "ncrypt.dll" "ncrypt.pdb" 0 {a31e2994-cd62-151e-8b50fb56937573f7} 1 2067603239>
+DBG-MODULE<6B480000 001a7000 "urlmon.dll" "urlmon.pdb" 0 {f8e44d93-cf24-df3f-6dbba95f5b8d1c47} 1 1235564020>
+DBG-MODULE<69D70000 0017d000 "d3d9.dll" "d3d9.pdb" 0 {ea454178-15f3-6457-3662a49b8b80aa20} 1 3050979641>
+DBG-MODULE<52630000 0001d000 "dxva2.dll" "dxva2.pdb" 0 {cc9705c0-446a-c123-ff4815388ef6592b} 1 2921046085>
+DBG-MODULE<525F0000 0003c000 "wevtapi.dll" "wevtapi.pdb" 0 {ba499a7b-6f49-8623-d69c7eff8de304c3} 1 2527708378>
+DBG-MODULE<525A0000 0004d000 "CRYPTUI.dll" "cryptui.pdb" 0 {c62a348b-1c49-218c-708a120018edcc84} 1 4100069670>
+DBG-MODULE<52580000 00014000 "credui.dll" "credui.pdb" 0 {3029e122-576a-a67a-47c981f59ca3865d} 1 3844187584>
+DBG-MODULE<71BC0000 0001d000 "dhcpcsvc.DLL" "dhcpcsvc.pdb" 0 {cf791f07-439f-b514-95b4e8fbc8a535c2} 1 1314082407>
+DBG-MODULE<58220000 00008000 "SensApi.dll" "SensApi.pdb" 0 {35161d1a-758f-8a44-1371b01f7dbcc567} 1 3772416910>
+DBG-MODULE<52200000 00378000 "ESENT.dll" "esent.pdb" 0 {ddb1207f-3a08-4444-18f09383559ed7de} 1 3997504649>
+DBG-MODULE<70F20000 000db000 "DNSAPI.dll" "dnsapi.pdb" 0 {8d82c490-48be-d4fa-25efe6b5a8245b72} 1 3808714287>
+DBG-MODULE<72F00000 00049000 "cfgmgr32.dll" "cfgmgr32.pdb" 0 {83c25e32-1680-7a6e-0129f9c9e0ebb86e} 1 222645276>
+DBG-MODULE<74710000 006b7000 "windows.storage.dll" "Windows.Storage.pdb" 0 {f309ac55-883f-0180-a93a4e08f2c567ee} 1 3080289967>
+DBG-MODULE<691F0000 00245000 "iertutil.dll" "iertutil.pdb" 0 {35366240-6d22-e1ba-97fb2c30b7c67dda} 1 687511044>
+DBG-MODULE<73DE0000 0000b000 "NETUTILS.DLL" "netutils.pdb" 0 {a6813ea8-c9a8-311d-dafa9846056939f1} 1 800894005>
+DBG-MODULE<6CA70000 0001e000 "srvcli.dll" "srvcli.pdb" 0 {63aab276-7474-9bca-4c139c5442dd517d} 1 3862243454>
+DBG-MODULE<6CA30000 00039000 "dxcore.dll" "DXCore.pdb" 0 {b289675f-8eff-e19d-15dd8b4bd1ed271e} 1 1873220883>
+DBG-MODULE<73D60000 0002b000 "SSPICLI.DLL" "wsspicli.pdb" 0 {b5db3194-3dc9-19d2-984790cbdb5b126a} 1 1171557895>
+DBG-MODULE<521F0000 00009000 "DSROLE.DLL" "dsrole.pdb" 0 {1c560dc2-65f7-4371-6ca562ab0f3a27fc} 1 2045690446>
+DBG-MODULE<73DC0000 00013000 "WKSCLI.DLL" "wkscli.pdb" 0 {29d9462b-249b-e484-b5b5edfc0d48c703} 1 3769857907>
+DBG-MODULE<521D0000 00015000 "SAMCLI.DLL" "samcli.pdb" 0 {efc41a2c-c426-2203-8864c38dd87af1e5} 1 2460477347>
+DBG-MODULE<6B8B0000 0004c000 "directxdatabasehelper.dll" "directxdatabasehelper.pdb" 0 {3d71d610-024b-da37-36830cb979941a90} 1 4116891699>
+DBG-MODULE<74DD0000 00014000 "kernel.appcore.dll" "Kernel.Appcore.pdb" 0 {6d354408-df19-8fe4-82e66cec6e98e585} 1 3666039135>
+DBG-MODULE<521A0000 00028000 "NTASN1.dll" "ntasn1.pdb" 0 {11770dd5-7caf-01e9-f08a48a66e109aed} 1 3171756810>
+DBG-MODULE<73E30000 00009000 "DPAPI.dll" "dpapi.pdb" 0 {f09ebf7e-61a4-1926-0f26bc4a073acfae} 1 2095598976>
+DBG-MODULE<592D0000 0016e000 "inputhost.dll" "InputHost.pdb" 0 {7fd108b7-4311-bb25-c624aa132fb1e5af} 1 985765204>
+DBG-MODULE<591F0000 000dc000 "CoreMessaging.dll" "CoreMessaging.pdb" 0 {a1e987a1-61b1-a098-2a4441bdb1795abe} 1 3264287303>
+DBG-MODULE<52060000 00133000 "qwindows.dll" "qwindows.pdb" 0 {d746323e-e796-4570-9a70940f07887c6f} 1 1713485261>
+DBG-MODULE<73EF0000 00045000 "powrprof.dll" "powrprof.pdb" 0 {dcfae91e-7cd7-b21f-cadba25aed31d088} 1 3117662497>
+DBG-MODULE<73E10000 0000e000 "UMPDC.dll" "UMPDC.pdb" 0 {05dc75ed-47b6-dfe6-78144aaa5952b9b4} 1 2522993159>
+DBG-MODULE<52050000 0000b000 "qgif.dll" "qgif.pdb" 0 {4a2b70bd-128c-499c-99d95edf282e8cb3} 1 1713485369>
+DBG-MODULE<52040000 0000b000 "qico.dll" "qico.pdb" 0 {2b7eae8a-5c7c-4a6d-acd1336e38df7615} 1 1713485352>
+DBG-MODULE<51FE0000 0005b000 "qjpeg.dll" "qjpeg.pdb" 0 {bb31fbe8-05e2-4075-804c2ef00bf813ce} 1 1713485362>
+DBG-MODULE<51FD0000 0000a000 "qsvg.dll" "qsvg.pdb" 0 {12b85bcc-d8d8-432d-8fd1fe86fb57c3d5} 1 1713485486>
+DBG-MODULE<51F70000 0005b000 "qtiff.dll" "qtiff.pdb" 0 {eb74e31e-5cd3-4cd2-a6aef0aa2d3979cb} 1 1713485440>
+DBG-MODULE<51F00000 0006d000 "qwebp.dll" "qwebp.pdb" 0 {7cf5cbf4-13ac-4794-9ead64aa4861f6dd} 1 1713485450>
+DBG-MODULE<770F0000 00117000 "MSCTF.dll" "msctf.pdb" 0 {02916cab-e417-0031-f01e5b2f9b7feebd} 1 2236983373>
+DBG-MODULE<75D10000 0044f000 "SETUPAPI.DLL" "setupapi.pdb" 0 {5746d215-ac01-d0bb-78e32f8aa7e8d8f9} 1 2773343641>
+DBG-MODULE<72F50000 00024000 "DEVOBJ.dll" "devobj.pdb" 0 {e44539f9-8e11-6289-a754944c582d0bd1} 1 2106136597>
+DBG-MODULE<71080000 0002e000 "dbgcore.DLL" "dbgcore.pdb" 0 {c85218a9-73ca-5935-de564488b408010b} 1 3418871471>
+DBG-MODULE<73630000 000ac000 "apphelp.dll" "apphelp.pdb" 0 {d37f6df3-933c-dcaa-e5b5c9d127da82ee} 1 2680050223>
+DBG-MODULE<75C80000 00081000 "clbcatq.dll" "CLBCatQ.pdb" 0 {27b4e132-51b1-3c58-b470a8d350b2d3f1} 1 4037269420>
+DBG-MODULE<69BC0000 00079000 "MMDevApi.dll" "MMDevAPI.pdb" 0 {026c9cab-5bd9-06ad-58a56114ce4ab15f} 1 3109186919>
+DBG-MODULE<51EB0000 0004a000 "dlnashext.dll" "dlnashext.pdb" 0 {77acace1-882e-ba6c-e740f76e659137ec} 1 2591885418>
+DBG-MODULE<51E10000 00093000 "wpdshext.dll" "wpdshext.pdb" 0 {ff5f51ce-4452-632c-c2522735f9f04fa4} 1 2082977786>
+DBG-MODULE<72410000 0016c000 "gdiplus.dll" "gdiplus.pdb" 0 {9364380b-1f43-82f8-cba275399b29e023} 1 639628422>
+DBG-MODULE<5CE60000 0008d000 "Windows.FileExplorer.Common.dll" "Windows.FileExplorer.Common.pdb" 0 {3cfa750f-6d7a-ddf1-c67f7e9dab63fb3c} 1 3078552124>
+DBG-MODULE<71720000 000f9000 "wintypes.dll" "WinTypes.pdb" 0 {abe7e7e3-8e64-e1ce-5d4586d2de32dde4} 1 2336136892>
+DBG-MODULE<51DB0000 0004e000 "Windows.StateRepositoryPS.dll" "Windows.StateRepositoryPS.pdb" 0 {50734fe2-8c19-184c-fe57810f13f2f084} 1 2823477154>
+DBG-MODULE<70D30000 00037000 "windows.staterepositoryclient.dll" "Windows.StateRepositoryClient.pdb" 0 {0d64ee94-ba90-d69c-81a112e9a521c210} 1 2278698785>
+DBG-MODULE<6B340000 0001d000 "edputil.dll" "edputil.pdb" 0 {503aa1c5-12b8-a32c-dbb36e0d7851b83f} 1 875935092>
+DBG-MODULE<69520000 00028000 "cldapi.dll" "cldapi.pdb" 0 {cc6f6a3d-297e-893a-c7e41a334b1c3799} 1 247931597>
+DBG-MODULE<6B320000 00011000 "virtdisk.dll" "VirtDisk.pdb" 0 {a8f42773-d65a-c2d1-830e39bd426a932f} 1 1672641867>
+DBG-MODULE<6B380000 00050000 "Wldp.dll" "wldp.pdb" 0 {1a3003ba-44ce-b560-db2762dabd62c304} 1 849168202>
+DBG-MODULE<74650000 0000e000 "wbemprox.dll" "wbemprox.pdb" 0 {26fc7b26-85e6-21e6-820d2e273c045bd6} 1 63913559>
+DBG-MODULE<745E0000 00068000 "wbemcomn.dll" "wbemcomn.pdb" 0 {09127cef-e516-9ac7-e695f0c4c3bdc707} 1 78704751>
+DBG-MODULE<745C0000 00011000 "wbemsvc.dll" "wbemsvc.pdb" 0 {ad882814-57ae-34ab-f3d9314bd65a69c3} 1 727154214>
+DBG-MODULE<744F0000 000cc000 "fastprox.dll" "fastprox.pdb" 0 {5c1c4155-94ec-0aaa-ae45c1a165af6f15} 1 1318194111>
+DBG-MODULE<744D0000 00015000 "amsi.dll" "Amsi.pdb" 0 {3fedcc4d-c3da-fece-eeb09cfbb87f35af} 1 3973611524>
+DBG-MODULE<6CE70000 00071000 "MpOav.dll" "MpOAV.pdb" 0 {80096f19-a971-fd2b-4daa9c8d511cae30} 1 3375782348>
+DBG-MODULE<6B740000 00019000 "nlansp_c.dll" "nlansp_c.pdb" 0 {54d0ee4b-d689-33c9-220bf5e92a36b4e4} 1 3031414805>
+DBG-MODULE<730A0000 00018000 "dhcpcsvc6.DLL" "dhcpcsvc6.pdb" 0 {9781d84d-71ed-cee0-d0452755db005d7d} 1 3092269249>
+DBG-MODULE<69550000 00101000 "textinputframework.dll" "TextInputFramework.pdb" 0 {407b6430-2cec-9c53-b292b9e86af2fc7b} 1 165428271>
+DBG-MODULE<71F40000 0004c000 "WINSTA.dll" "winsta.pdb" 0 {652259cc-e5ea-eb2f-9988f629e284de78} 1 3122332900>
+DBG-MODULE<69840000 000a0000 "mscms.dll" "mscms.pdb" 0 {bfec6b3a-bad8-7195-6b777b26bf08ab36} 1 3872285431>
+DBG-MODULE<71E00000 00133000 "DSREG.DLL" "dsreg.pdb" 0 {1b0e9b96-9bf9-1e71-d657b3117c4843dd} 1 2317069207>
+DBG-MODULE<746B0000 00029000 "ntmarta.dll" "ntmarta.pdb" 0 {fca3b41b-63cf-87db-be5d419d312e3b7b} 1 893670634>
+DBG-MODULE<51880000 0005b000 "netprofm.dll" "netprofm.pdb" 0 {07b3c06e-3966-ca34-9de60698ac6f8ac2} 1 941866372>
+DBG-MODULE<51860000 0000f000 "npmproxy.dll" "npmproxy.pdb" 0 {7a8d8cf8-9bc3-7053-91409e3a18481c19} 1 3999463083>
+DBG-MODULE<58AD0000 0000b000 "LINKINFO.dll" "linkinfo.pdb" 0 {425505a4-7cb8-b06f-78f4c357272f31ce} 1 1202916365>
+DBG-MODULE<6B430000 0004c000 "dataexchange.dll" "DataExchange.pdb" 0 {6f43e9e5-5d9f-282a-503a5917a31938ee} 1 981222150>
+DBG-MODULE<62910000 001da000 "twinapi.appcore.dll" "twinapi.appcore.pdb" 0 {7f7d4b3f-4a8f-f8b7-360013533475a85e} 1 331957444>
+DBG-MODULE<5C8B0000 00061000 "fwpuclnt.dll" "fwpuclnt.pdb" 0 {a34160c4-717f-f537-ff9b71519725e509} 1 4016879360>
+DBG-MODULE<73090000 00008000 "rasadhlp.dll" "rasadhlp.pdb" 0 {cbc7a23c-fd49-f3bb-8e9ee801a4f7ac0f} 1 757024576>
+DBG-MODULE<50460000 00010000 "qtaudio_windows.dll" "qtaudio_windows.pdb" 0 {43b6c0dd-0638-4fa3-a0ba59a7381784ef} 1 1713488360>
+DBG-MODULE<5C880000 0001f000 "winmmbase.dll" "WINMMBASE.pdb" 0 {f808ee0e-f004-0165-64ee4723c2cd2c29} 1 879765428>
+DBG-MODULE<58B80000 0003d000 "wdmaud.drv" "wdmaud.pdb" 0 {db47a4bd-bc97-adf5-2525cc2b5f4c1074} 1 3815965455>
+DBG-MODULE<51D20000 0008d000 "schannel.dll" "schannel.pdb" 0 {3b760e84-a14c-53c9-6c0ba65eab154d9d} 1 2570864822>
+DBG-MODULE<584B0000 00177000 "AUDIOSES.DLL" "audioses.pdb" 0 {a5aa99e5-2077-592f-aa8e6072b9a25515} 1 899323357>
+DBG-MODULE<69BB0000 0000b000 "msacm32.drv" "msacm32.pdb" 0 {5cdeb472-9e2b-e12a-d1801de8a2c6c433} 1 2468315303>
+DBG-MODULE<5C860000 0001a000 "MSACM32.dll" "msacm32.pdb" 0 {c1210247-caa0-d69d-c81c7544847e62ec} 1 4026002133>
+DBG-MODULE<5C850000 00008000 "midimap.dll" "midimap.pdb" 0 {56cb299f-3525-bd6f-ce30c5c7d22398e5} 1 1835938882>
+DBG-MODULE<51CF0000 00020000 "ncryptsslp.dll" "ncryptsslp.pdb" 0 {d6565d6f-3eb6-7e1b-df2b80d09e7df44c} 1 1735084988>
+DBG-MODULE<50320000 0000c000 "qsvgicon.dll" "qsvgicon.pdb" 0 {98733c6c-d767-4c88-a144310cea3e53c7} 1 1713485493>
+DBG-MODULE<50080000 00292000 "CoreUIComponents.dll" "CoreUIComponents.pdb" 0 {d5205005-ac09-b138-faebd823d8a69700} 1 2660834777>
+DBG-MODULE<73C20000 0000e000 "atlthunk.dll" "atlthunk.pdb" 0 {ffac939a-8a57-dd51-6fe521a0d8431aa8} 1 2857905615>
+DBG-MODULE<77500000 00080000 "directmanipulation.dll" "directmanipulation.pdb" 0 {d38ba655-f2dd-e4ba-44823b43f0dcba70} 1 3637600805>
+DBG-MODULE<56B40000 00083000 "ntshrui.dll" "ntshrui.pdb" 0 {3ecc6825-1298-e695-56749ccfa79fc578} 1 3584017443>
+DBG-MODULE<587B0000 0000e000 "cscapi.dll" "cscapi.pdb" 0 {9194ecf5-0161-9811-02bb2687039edd44} 1 3844874204>
+DBG-MODULE<56A90000 000ac000 "policymanager.dll" "policymanager.pdb" 0 {4761fa8a-8b23-9a0d-aec90114a627cb31} 1 3209869574>
+DBG-MODULE<56A20000 00069000 "msvcp110_win.dll" "msvcp110_win.pdb" 0 {d0aca107-d0cf-6cf6-d24a7bdbc5969849} 1 390013609>
+DBG-MODULE<74E50000 00006000 "psapi.dll" "psapi.pdb" 0 {31b36a59-2e2d-6104-0431b738b463959c} 1 4142071670>
+
+<:Exception.DebugModules>
+
+
+------------------------------------------------------------------------------
+
+----------------------------------------
+    x86 Registers
+----------------------------------------
+
+      EAX = 191639a0      EBX = 00000000      ECX = 00000000      EDX = 00000000
+      ESI = 00cfbdf0      EDI = 00000061      EBP = 00cfc200      ESP = 00cfbdcc
+      EIP = 10cf06d9      FLG = 00000246       CS = 0023       DS = 002b
+       ES = 002b       FS = 0053       GS = 002b       SS = 002b
+
+
+----------------------------------------
+    Memory Dump
+----------------------------------------
+
+Code: 16 bytes starting at (EIP = 10CF06D9)
+
+10CF06D9: CC 0F 0B CC  0F 0B CC 0F  0B CC CC CC  CC CC CC CC  ................
+
+
+Stack: 1024 bytes starting at (ESP = 00CFBDCC)
+
+00CFBDCC: 14 C2 CF 00  E4 BD CF 00  0A 00 00 00  60 00 00 00  ............`...
+00CFBDDC: 08 C2 CF 00  60 BE CF 00  80 85 2D 38  61 00 00 00  ....`.....-8a...
+00CFBDEC: 70 00 00 80  5B 30 32 32  35 2F 32 31  30 39 31 38  p...[0225/210918
+00CFBDFC: 2E 38 39 32  3A 46 41 54  41 4C 3A 67  70 75 5F 64  .892:FATAL:gpu_d
+00CFBE0C: 61 74 61 5F  6D 61 6E 61  67 65 72 5F  69 6D 70 6C  ata_manager_impl
+00CFBE1C: 5F 70 72 69  76 61 74 65  2E 63 63 28  34 34 30 29  _private.cc(440)
+00CFBE2C: 5D 20 47 50  55 20 70 72  6F 63 65 73  73 20 69 73  ] GPU process is
+00CFBE3C: 6E 27 74 20  75 73 61 62  6C 65 2E 20  47 6F 6F 64  n't usable. Good
+00CFBE4C: 62 79 65 2E  0A 00 FF FF  FF FF FF FF  FF FF FF FF  bye.............
+00CFBE5C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBE6C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBE7C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBE8C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBE9C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBEAC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBEBC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBECC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBEDC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBEEC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBEFC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF0C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF1C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF2C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF3C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF4C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF5C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF6C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF7C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF8C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBF9C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBFAC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBFBC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBFCC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBFDC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBFEC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFBFFC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC00C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC01C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC02C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC03C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC04C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC05C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC06C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC07C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC08C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC09C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC0AC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC0BC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC0CC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC0DC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC0EC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC0FC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC10C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC11C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC12C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC13C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC14C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC15C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC16C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC17C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC18C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC19C: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC1AC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+00CFC1BC: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  ................
+
+
+------------------------------------------------------------------------------

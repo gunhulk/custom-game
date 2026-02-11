@@ -1,0 +1,961 @@
+D 2025-04-02 03:40:53.878261 [Main] {Main} Removing old/extra log file: battle.net-20250325T080622.573926.log
+D 2025-04-02 03:40:53.878513 [Main] {Main} Removing old/extra log file: libcef-20250325T044615.488258.log
+I 2025-04-02 03:40:53.878705 [Main] {Main} Logging started for Battle.net build 2.41.0.15299
+I 2025-04-02 03:40:53.878979 [Configuration] {Main} SharedConfigRoot: C:\ProgramData\Battle.net
+I 2025-04-02 03:40:53.879215 [Configuration] {Main} RoamingConfigRoot: C:\Users\Jamin\AppData\Roaming\Battle.net
+I 2025-04-02 03:40:53.879225 [Configuration] {Main} LocalConfigRoot: C:\Users\Jamin\AppData\Local\Battle.net
+D 2025-04-02 03:40:53.879451 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Battle.net.15299\Battle.net.config
+D 2025-04-02 03:40:53.879508 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Battle.net.config
+D 2025-04-02 03:40:53.888180 [Configuration] {Main} User Configuration File: C:\Users\Jamin\AppData\Roaming\Battle.net\Battle.net.config
+I 2025-04-02 03:40:53.889437 [Main] {Main} Command line arguments: {[0]=--autostarted}
+I 2025-04-02 03:40:53.891230 [Main] {Main} Opening IPC shared memory. queueName=User:Jamin:Battle.net IPC ShMem mode=server
+I 2025-04-02 03:40:53.902852 [Main] {Main} Adding ObserverRecord: QtLoggingRules
+I 2025-04-02 03:40:53.903565 [Frontend] {Main} Supplying list of renderers: d3d11,warp,desktop
+I 2025-04-02 03:40:54.196324 [LocalizationData] {Main} 22 language(s) loaded from languages.xml, default=enUS
+D 2025-04-02 03:40:54.229797 [Main] {Main} Adding application font: resources/fonts/BlizzardReg.ttf
+D 2025-04-02 03:40:54.234231 [Main] {Main} Adding application font: resources/fonts/BlizzardLig.ttf
+D 2025-04-02 03:40:54.235585 [Main] {Main} Adding application font: resources/fonts/BlizzardBol.ttf
+D 2025-04-02 03:40:54.236893 [Main] {Main} Adding application font: resources/fonts/NotoSans-Bold.ttf
+D 2025-04-02 03:40:54.241243 [Main] {Main} Adding application font: resources/fonts/NotoSans-BoldItalic.ttf
+D 2025-04-02 03:40:54.245560 [Main] {Main} Adding application font: resources/fonts/NotoSans-Italic.ttf
+D 2025-04-02 03:40:54.249771 [Main] {Main} Adding application font: resources/fonts/NotoSans-Regular.ttf
+D 2025-04-02 03:40:54.254318 [Main] {Main} Adding application font: resources/fonts/ObjectSans-Bold.ttf
+D 2025-04-02 03:40:54.255647 [Main] {Main} Adding application font: resources/fonts/ObjectSans-Medium.ttf
+D 2025-04-02 03:40:54.710623 [Main] {Main} Setting font to: Blizzard
+I 2025-04-02 03:40:54.711175 [HighDpiManager] {Main} Detected screen \\.\DISPLAY1 primary=1 devicePixelRatio=1
+I 2025-04-02 03:40:54.712072 [CacheManager] {Main} Local storage cache at: C:\Users\Jamin\AppData\Local\Battle.net\Cache
+I 2025-04-02 03:40:54.717761 [Main] {Main} Opened database at: C:\Users\Jamin\AppData\Local\Battle.net\CachedData.db
+I 2025-04-02 03:40:54.718672 [Main] {Main} Adding ObserverRecord: UpdateInterval
+I 2025-04-02 03:40:54.718688 [Main] {Main} Adding ObserverRecord: UpdateIntervalOnFailure
+I 2025-04-02 03:40:54.718695 [Main] {Main} Adding ObserverRecord: UseNGDP
+I 2025-04-02 03:40:54.718863 [Main] {Main} Adding ObserverRecord: ExternalMetadata
+I 2025-04-02 03:40:54.718902 [Main] {Main} Adding ObserverRecord: SessionExpirationLimitsMin
+I 2025-04-02 03:40:54.719055 [Main] {Main} Adding ObserverRecord: EnableAgentClientLog
+I 2025-04-02 03:40:54.719108 [Main] {Main} Adding ObserverRecord: AgentUpdateIntervalMS
+I 2025-04-02 03:40:54.719137 [Main] {Main} Adding ObserverRecord: GameListUpdateIntervalMS
+I 2025-04-02 03:40:54.719177 [Main] {Main} Adding ObserverRecord: GameSessionListIntervalMS
+D 2025-04-02 03:40:54.719273 [Agent] {Main} PolicyHandler Thread STARTED
+D 2025-04-02 03:40:54.719414 [Agent] {Agent} PolicyHandlerThreadProc: I shall in all my best obey you.
+I 2025-04-02 03:40:54.783523 [DIAG_BNL_Voice] {Main} Audio device monitor using already-initialized COM
+I 2025-04-02 03:40:54.784425 [Main] {Main} Adding ObserverRecord: UpdatePrioritiesEnabed
+I 2025-04-02 03:40:54.784439 [Main] {Main} Adding ObserverRecord: BattlePlatformProductCode
+I 2025-04-02 03:40:54.784445 [Main] {Main} Adding ObserverRecord: UnattendPatchUid
+I 2025-04-02 03:40:54.784757 [Main] {Main} Adding ObserverRecord: MaxInitTimeMS
+I 2025-04-02 03:40:54.784768 [Main] {Main} Adding ObserverRecord: CooldownMS
+I 2025-04-02 03:40:54.784772 [Main] {Main} Adding ObserverRecord: EndPoints
+I 2025-04-02 03:40:54.784775 [Main] {Main} Adding ObserverRecord: Scope:TraceRoute
+I 2025-04-02 03:40:54.784819 [Main] {Main} Adding ObserverRecord: XboxCommunicationOptIn
+D 2025-04-02 03:40:54.784830 [XboxIPCManager] {Main} Skipping enabled check as feature manager is not init yet
+I 2025-04-02 03:40:54.784881 [Main] {Main} Adding ObserverRecord: Enabled
+I 2025-04-02 03:40:54.784891 [Main] {Main} Adding ObserverRecord: GlobalDisable
+I 2025-04-02 03:40:54.784894 [Main] {Main} Adding ObserverRecord: ServerFlag
+I 2025-04-02 03:40:54.784901 [VoiceSessionBroker] {Main} Global voice is on
+I 2025-04-02 03:40:54.784952 [Main] {Main} Adding ObserverRecord: FilteredMarkdownLinkProtocols
+I 2025-04-02 03:40:54.784971 [Main] {Main} Adding ObserverRecord: ChatSendExpirationLimitsMin
+I 2025-04-02 03:40:54.784977 [Main] {Main} Adding ObserverRecord: ChatExpirationLimitsMin
+I 2025-04-02 03:40:54.785135 [Main] {Main} Execution environment changed. environment=EE_STANDARD
+I 2025-04-02 03:40:54.785358 [Main] {Main} Adding ObserverRecord: BetaAccessOverride
+I 2025-04-02 03:40:54.785368 [Main] {Main} Adding ObserverRecord: BetaBranchOverride
+I 2025-04-02 03:40:54.785790 [CatalogManager] {Main} Loaded catalog hash from the database cache. hash=ddbff5d25f2ab15a822a92d43d00ed40
+I 2025-04-02 03:40:54.786333 [CatalogManager] {Main} Built-in catalog hash (catalog/digesthash.txt): 06ebb7ef652dc73ca15f313491972e3a
+I 2025-04-02 03:40:54.786432 [CatalogManager] {Main} Built-in catalog hash (catalog/signaturehash.txt): 07a49ecb494792377408147c8ed1067b
+I 2025-04-02 03:40:54.786457 [CatalogLoader] {Main} *** LOAD STARTED default: Context(LocalCAS: ddbff5d25f2ab15a822a92d43d00ed40 I) ***
+I 2025-04-02 03:40:55.858847 [Agent] {Agent} Agent Version is now: 2.37.4.9054 (retail)
+D 2025-04-02 03:40:55.862953 [Agent] {Agent} GameResource created for uid: battle.net
+I 2025-04-02 03:40:55.862992 [Main] {Agent} Adding ObserverRecord: GameMessageIntervalMS
+W 2025-04-02 03:40:57.177941 [FeatureManager] {Main} Feature 'osi_limited_install_8f28fd5a' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.177967 [FeatureManager] {Main} Feature 'osi_noaltcontent_9c974b81' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.177976 [FeatureManager] {Main} Feature 'heroes_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.177981 [FeatureManager] {Main} Feature 'odin_noaltcontent_ce8c0f8d' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.177985 [FeatureManager] {Main} Feature 'starcraft_remastered_noaltcontent_1efefb6b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.177992 [FeatureManager] {Main} Feature 'lazarus_noaltcontent_d4cda575' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.177999 [FeatureManager] {Main} Feature 'diablo_iii_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178002 [FeatureManager] {Main} Feature 'viper_noaltcontent_0f11890c' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178007 [FeatureManager] {Main} Feature 'fenris_noaltcontent_35b640c8' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178012 [FeatureManager] {Main} Feature 'zeus_noaltcontent_c59539dc' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178018 [FeatureManager] {Main} Feature 'fore_noaltcontent_de1ef22b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178023 [FeatureManager] {Main} Feature 'hearthstone_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178028 [FeatureManager] {Main} Feature 'rtro_noaltcontent_51e6540b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178032 [FeatureManager] {Main} Feature 'starcraft_ii_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178036 [FeatureManager] {Main} Feature 'warcraft_iii_noaltcontent_f8563b8b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178039 [FeatureManager] {Main} Feature 'wlby_noaltcontent_1c629ae2' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178043 [FeatureManager] {Main} Feature 'world_of_warcraft_kr_alt_4829ad24' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178046 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_krtw_23f28c56' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178049 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_naeu_dd7973a4' depends on missing feature 'alt_content_for_starter'
+W 2025-04-02 03:40:57.178052 [FeatureManager] {Main} Feature 'world_of_warcraft_tw_alt_2c96fad3' depends on missing feature 'alt_content_for_starter'
+I 2025-04-02 03:40:57.178065 [FeatureManager] {Main} Moving feature record from active to inactive: whisper_voice
+I 2025-04-02 03:40:57.178068 [FeatureManager] {Main} Feature changed: starcraft_ii_noaltcontent_1fa42bb9=true
+I 2025-04-02 03:40:57.178076 [FeatureManager] {Main} Moving feature record from active to inactive: trace_route
+I 2025-04-02 03:40:57.178079 [FeatureManager] {Main} Moving feature record from active to inactive: mapped_urls
+I 2025-04-02 03:40:57.178083 [FeatureManager] {Main} Moving feature record from active to inactive: ms_game_catalog_extension
+I 2025-04-02 03:40:57.178088 [FeatureManager] {Main} Moving feature record from active to inactive: disable_voice_chat
+I 2025-04-02 03:40:57.178093 [FeatureManager] {Main} Feature changed: osi_noaltcontent_9c974b81=true
+I 2025-04-02 03:40:57.222915 [FeatureManager] {Main} Feature changed: odin_noaltcontent_ce8c0f8d=true
+I 2025-04-02 03:40:57.222950 [FeatureManager] {Main} Feature changed: heroes_noaltcontent_1fa42bb9=true
+I 2025-04-02 03:40:57.222959 [FeatureManager] {Main} Feature changed: odin_deprecate_event_87cae325=true
+I 2025-04-02 03:40:57.222966 [FeatureManager] {Main} Feature changed: auks_cia_limited_eadae65a=true
+I 2025-04-02 03:40:57.222971 [FeatureManager] {Main} Feature changed: lazarus_noaltcontent_d4cda575=true
+I 2025-04-02 03:40:57.222978 [FeatureManager] {Main} Feature changed: auks_quick_link_manage_content_a243d642=true
+I 2025-04-02 03:40:57.222984 [FeatureManager] {Main} Feature changed: battle.net_cn_cui_0e458f92=true
+I 2025-04-02 03:40:57.222991 [FeatureManager] {Main} Feature changed: viper_noaltcontent_0f11890c=true
+I 2025-04-02 03:40:57.222996 [FeatureManager] {Main} Feature changed: diablo_iii_noaltcontent_1fa42bb9=true
+I 2025-04-02 03:40:57.223003 [FeatureManager] {Main} Feature changed: fenris_noaltcontent_35b640c8=true
+I 2025-04-02 03:40:57.223010 [FeatureManager] {Main} Feature changed: zeus_noaltcontent_c59539dc=true
+I 2025-04-02 03:40:57.223014 [FeatureManager] {Main} Feature changed: fore_limited_alpha_77d92e2d=true
+I 2025-04-02 03:40:57.223020 [FeatureManager] {Main} Feature changed: fore_noaltcontent_de1ef22b=true
+I 2025-04-02 03:40:57.223023 [FeatureManager] {Main} Feature changed: fore_quick_link_manage_content_a243d642=true
+I 2025-04-02 03:40:57.223029 [FeatureManager] {Main} Feature changed: hearthstone_limited_event_b0bc24ed=true
+I 2025-04-02 03:40:57.223034 [FeatureManager] {Main} Feature changed: hearthstone_noaltcontent_1fa42bb9=true
+I 2025-04-02 03:40:57.223037 [FeatureManager] {Main} Feature changed: osi_limited_product_a451104f=true
+I 2025-04-02 03:40:57.223042 [FeatureManager] {Main} Feature changed: odin_quick_link_manage_content_a243d642=true
+I 2025-04-02 03:40:57.223049 [FeatureManager] {Main} Feature changed: rtro_noaltcontent_51e6540b=true
+I 2025-04-02 03:40:57.223056 [FeatureManager] {Main} Feature changed: starcraft_remastered_noaltcontent_1efefb6b=true
+I 2025-04-02 03:40:57.223063 [FeatureManager] {Main} Feature changed: warcraft_iii_noaltcontent_f8563b8b=true
+I 2025-04-02 03:40:57.223068 [FeatureManager] {Main} Feature changed: wlby_noaltcontent_1c629ae2=true
+I 2025-04-02 03:40:57.223076 [FeatureManager] {Main} Feature changed: world_of_warcraft_noaltcontent_naeu_dd7973a4=true
+I 2025-04-02 03:40:57.223082 [FeatureManager] {Main} Feature changed: zeus_quick_link_manage_content_a243d642=true
+I 2025-04-02 03:40:57.231225 [FeatureManager] {Main} Feature 'osi_limited_install_8f28fd5a' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231242 [FeatureManager] {Main} Feature 'osi_noaltcontent_9c974b81' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231248 [FeatureManager] {Main} Feature 'heroes_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231252 [FeatureManager] {Main} Feature 'odin_noaltcontent_ce8c0f8d' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231257 [FeatureManager] {Main} Feature 'starcraft_remastered_noaltcontent_1efefb6b' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231263 [FeatureManager] {Main} Feature 'lazarus_noaltcontent_d4cda575' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231271 [FeatureManager] {Main} Feature 'diablo_iii_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231274 [FeatureManager] {Main} Feature 'viper_noaltcontent_0f11890c' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231279 [FeatureManager] {Main} Feature 'fenris_noaltcontent_35b640c8' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231283 [FeatureManager] {Main} Feature 'zeus_noaltcontent_c59539dc' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231287 [FeatureManager] {Main} Feature 'fore_noaltcontent_de1ef22b' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231291 [FeatureManager] {Main} Feature 'hearthstone_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231344 [FeatureManager] {Main} Feature 'rtro_noaltcontent_51e6540b' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231352 [FeatureManager] {Main} Feature 'starcraft_ii_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231358 [FeatureManager] {Main} Feature 'warcraft_iii_noaltcontent_f8563b8b' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231362 [FeatureManager] {Main} Feature 'wlby_noaltcontent_1c629ae2' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231366 [FeatureManager] {Main} Feature 'world_of_warcraft_kr_alt_4829ad24' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231370 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_krtw_23f28c56' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231373 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_naeu_dd7973a4' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231376 [FeatureManager] {Main} Feature 'world_of_warcraft_tw_alt_2c96fad3' had dependency errors but has been resolved.
+I 2025-04-02 03:40:57.231400 [Main] {Main} Adding ObserverRecord: VoiceTranscriptionOptIn for Feature
+I 2025-04-02 03:40:57.231437 [FeatureManager] {Main} Feature changed: game_packages=true tags=game_packages_variant
+I 2025-04-02 03:40:57.231448 [FeatureManager] {Main} Feature changed: last_played=true tags=last_played_control
+I 2025-04-02 03:40:57.231455 [FeatureManager] {Main} Feature changed: clear_chat_history=true
+I 2025-04-02 03:40:57.231462 [FeatureManager] {Main} Feature changed: update_time_remaining=true
+I 2025-04-02 03:40:57.231479 [FeatureManager] {Main} Feature changed: group_privacy_settings=true
+I 2025-04-02 03:40:57.231483 [FeatureManager] {Main} Feature changed: cn_age_alert=true
+I 2025-04-02 03:40:57.231488 [FeatureManager] {Main} Feature changed: suggested_group_members=true
+I 2025-04-02 03:40:57.231494 [FeatureManager] {Main} Feature changed: shop_wish_list=true
+I 2025-04-02 03:40:57.231499 [FeatureManager] {Main} Feature changed: blizzard_profiles=true
+I 2025-04-02 03:40:57.231502 [FeatureManager] {Main} Feature changed: alt_content_for_starter=true
+I 2025-04-02 03:40:57.231508 [FeatureManager] {Main} Feature changed: browser_main_window=true
+I 2025-04-02 03:40:57.231514 [FeatureManager] {Main} Feature changed: activision_auto_account_creation=true
+I 2025-04-02 03:40:57.231516 [FeatureManager] {Main} Feature changed: all_games_new_badge=true
+I 2025-04-02 03:40:57.231519 [FeatureManager] {Main} Feature changed: all_games_v2=true
+I 2025-04-02 03:40:57.231523 [FeatureManager] {Main} Feature changed: cn_auto_login=true
+I 2025-04-02 03:40:57.231527 [FeatureManager] {Main} Feature changed: app_feedback_dialog=true
+I 2025-04-02 03:40:57.231569 [FeatureManager] {Main} Feature changed: refresh_toast=true
+I 2025-04-02 03:40:57.231576 [FeatureManager] {Main} Feature changed: appear_offline=true
+I 2025-04-02 03:40:57.231581 [FeatureManager] {Main} Feature changed: social_tab=true
+I 2025-04-02 03:40:57.231584 [FeatureManager] {Main} Feature changed: auto_update_optimization=true
+I 2025-04-02 03:40:57.231588 [FeatureManager] {Main} Feature changed: embedded_web_view=true
+I 2025-04-02 03:40:57.231594 [FeatureManager] {Main} Feature changed: cui_token=true tags=token_share_variant
+I 2025-04-02 03:40:57.231601 [FeatureManager] {Main} Feature changed: chat_giphy=true
+I 2025-04-02 03:40:57.231605 [FeatureManager] {Main} Feature changed: mentions=true
+I 2025-04-02 03:40:57.231609 [FeatureManager] {Main} Feature changed: content_ui_game_launch=true
+I 2025-04-02 03:40:57.231613 [FeatureManager] {Main} Feature changed: high_dpi=true
+I 2025-04-02 03:40:57.231616 [FeatureManager] {Main} Feature changed: collapsible_social_panel=true
+I 2025-04-02 03:40:57.231621 [FeatureManager] {Main} Feature changed: multichats=true
+I 2025-04-02 03:40:57.231625 [FeatureManager] {Main} Feature changed: content_ui=true
+I 2025-04-02 03:40:57.231629 [FeatureManager] {Main} Feature changed: first_time_experience=true
+I 2025-04-02 03:40:57.231633 [FeatureManager] {Main} Feature changed: content_ui_web_view=true
+I 2025-04-02 03:40:57.231637 [FeatureManager] {Main} Feature changed: cts_takeovers=true
+I 2025-04-02 03:40:57.231641 [FeatureManager] {Main} Feature changed: default_startup_screen=true
+I 2025-04-02 03:40:57.231645 [FeatureManager] {Main} Feature changed: friends_list_popout=true
+I 2025-04-02 03:40:57.231651 [FeatureManager] {Main} Feature changed: non_friend_whispers=true
+I 2025-04-02 03:40:57.231655 [FeatureManager] {Main} Feature changed: sms_protect_requirements=true
+I 2025-04-02 03:40:57.231659 [FeatureManager] {Main} Feature changed: link_previews=true
+I 2025-04-02 03:40:57.231664 [FeatureManager] {Main} Feature changed: friend_request_management=true
+I 2025-04-02 03:40:57.231669 [FeatureManager] {Main} Feature changed: gift_inventory=true
+I 2025-04-02 03:40:57.231673 [FeatureManager] {Main} Feature changed: refresh_friend_tooltip=true
+I 2025-04-02 03:40:57.231677 [FeatureManager] {Main} Feature changed: global_legendary_promos=true
+I 2025-04-02 03:40:57.231682 [FeatureManager] {Main} Feature changed: mapped_urls=true
+I 2025-04-02 03:40:57.233103 [FeatureManager] {Main} Feature changed: ms_game_catalog_extension=true
+D 2025-04-02 03:40:57.233118 [XboxIPCManager] {Main} Skipping enabled check as feature manager is not init yet
+I 2025-04-02 03:40:57.233124 [FeatureManager] {Main} Feature changed: notification_center=true
+I 2025-04-02 03:40:57.233133 [FeatureManager] {Main} Feature changed: per_account_browser_cache=false tags=per_account_browser_cache_control
+I 2025-04-02 03:40:57.233138 [FeatureManager] {Main} Feature changed: playscreen_migrate_cms=true
+I 2025-04-02 03:40:57.233143 [FeatureManager] {Main} Feature changed: suggested_facebook_friends=true
+I 2025-04-02 03:40:57.233148 [FeatureManager] {Main} Feature changed: quick_action=true
+I 2025-04-02 03:40:57.233153 [FeatureManager] {Main} Feature changed: quick_action_nfe=true
+I 2025-04-02 03:40:57.233157 [FeatureManager] {Main} Feature changed: shared_container_installs=true
+I 2025-04-02 03:40:57.233161 [FeatureManager] {Main} Feature changed: sc2_account_selection_dialog=true
+I 2025-04-02 03:40:57.233172 [FeatureManager] {Main} Feature changed: whisper_voice=true
+I 2025-04-02 03:40:57.233179 [FeatureManager] {Main} Feature changed: starcraft_ii_noaltcontent_1fa42bb9=false
+I 2025-04-02 03:40:57.233187 [FeatureManager] {Main} Feature changed: osi_limited_install_8f28fd5a=true
+I 2025-04-02 03:40:57.233194 [FeatureManager] {Main} Feature changed: osi_noaltcontent_9c974b81=false
+I 2025-04-02 03:40:57.233201 [FeatureManager] {Main} Feature changed: odin_noaltcontent_ce8c0f8d=false
+I 2025-04-02 03:40:57.233207 [FeatureManager] {Main} Feature changed: heroes_noaltcontent_1fa42bb9=false
+I 2025-04-02 03:40:57.233214 [FeatureManager] {Main} Feature changed: lazarus_noaltcontent_d4cda575=false
+I 2025-04-02 03:40:57.233220 [FeatureManager] {Main} Feature changed: last_played=false
+I 2025-04-02 03:40:57.233225 [FeatureManager] {Main} Feature changed: viper_noaltcontent_0f11890c=false
+I 2025-04-02 03:40:57.233231 [FeatureManager] {Main} Feature changed: diablo_iii_noaltcontent_1fa42bb9=false
+I 2025-04-02 03:40:57.233237 [FeatureManager] {Main} Feature changed: fenris_noaltcontent_35b640c8=false
+I 2025-04-02 03:40:57.233243 [FeatureManager] {Main} Feature changed: zeus_noaltcontent_c59539dc=false
+I 2025-04-02 03:40:57.233249 [FeatureManager] {Main} Feature changed: fore_noaltcontent_de1ef22b=false
+I 2025-04-02 03:40:57.233255 [FeatureManager] {Main} Feature changed: hearthstone_noaltcontent_1fa42bb9=false
+I 2025-04-02 03:40:57.233261 [FeatureManager] {Main} Feature changed: rtro_noaltcontent_51e6540b=false
+I 2025-04-02 03:40:57.233273 [FeatureManager] {Main} Feature changed: starcraft_remastered_noaltcontent_1efefb6b=false
+I 2025-04-02 03:40:57.233280 [FeatureManager] {Main} Feature changed: warcraft_iii_noaltcontent_f8563b8b=false
+I 2025-04-02 03:40:57.233286 [FeatureManager] {Main} Feature changed: wlby_noaltcontent_1c629ae2=false
+I 2025-04-02 03:40:57.233294 [FeatureManager] {Main} Feature changed: world_of_warcraft_noaltcontent_naeu_dd7973a4=false
+I 2025-04-02 03:40:57.233307 [FeatureManager] {Main} Feature changed: alt_content_enabled_not=true tags=starter_cui_control
+D 2025-04-02 03:40:57.233315 [XboxIPCManager] {Main} Feature manager init complete
+D 2025-04-02 03:40:57.233327 [XboxIPCManager] {Main} FixupRegistryState - SetGCEState Uninstalled
+D 2025-04-02 03:40:57.233482 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Battle.net.15299\Environments.yaml
+D 2025-04-02 03:40:57.233533 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Environments.yaml
+I 2025-04-02 03:40:57.233573 [EnvironmentManager] {Main} Login parameters changed: address=us.actual.battle.net:1119 region=US
+D 2025-04-02 03:40:57.250305 [CatalogVarStorage] {Main} Setting var from catalog Client.AccountHintRequiredProgramIds=ANBS,GRY
+D 2025-04-02 03:40:57.250336 [CatalogVarStorage] {Main} Setting var from catalog Client.ActivisionAutoAccountCreation.Games=ODIN,ZEUS,FORE,AUKS
+D 2025-04-02 03:40:57.250345 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationEnabled=false
+D 2025-04-02 03:40:57.250353 [CatalogVarStorage] {Main} Setting var from catalog Client.Browser.LoadSequenceStatsBrowserNameRegex=^(content_browser|shop|home_page_content|alt_content)(.*)
+D 2025-04-02 03:40:57.250358 [CatalogVarStorage] {Main} Setting var from catalog Client.TakeoverDisplayCooldownMS=0
+D 2025-04-02 03:40:57.250366 [CatalogVarStorage] {Main} Setting var from catalog Client.PromotedScreenVersion=3
+D 2025-04-02 03:40:57.250371 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationVersion=6
+D 2025-04-02 03:40:57.250380 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaAccessOverride=enabled
+I 2025-04-02 03:40:57.250393 [Main] {Main} Dispatch var changes
+I 2025-04-02 03:40:57.250397 [VersionManager] {Main} Beta Access: enabled
+D 2025-04-02 03:40:57.250402 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaBranchOverride=beta
+I 2025-04-02 03:40:57.250405 [Main] {Main} Dispatch var changes
+I 2025-04-02 03:40:57.256372 [CatalogLoader] {Main} *** LOAD COMPLETE default ***
+I 2025-04-02 03:40:57.256423 [CatalogManager] {Main} Loaded initial catalog: hash=ddbff5d25f2ab15a822a92d43d00ed40
+I 2025-04-02 03:40:57.256443 [Main] {Main} Adding ObserverRecord: Scope:NGDP
+I 2025-04-02 03:40:57.510770 [WebServer] {Backend:0} Listening on port 22885
+I 2025-04-02 03:40:57.808560 [Main] {Main} Adding ObserverRecord: SingleInstance
+D 2025-04-02 03:40:57.812735 [UI] {Main} Fixup allowed regions and locales. installedRegion=US allowedRegions= allowedLocales=
+I 2025-04-02 03:40:57.812944 [ToastManager] {Main} Toasts are enabled in ClientSettings
+D 2025-04-02 03:40:57.819510 [ProductState] {Main} Game product state created: uid=
+D 2025-04-02 03:40:57.819538 [ProductState] {Main} InstallState (): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:40:57.819593 [Main] {Main} Adding ObserverRecord: Games
+I 2025-04-02 03:40:57.819601 [Main] {Main} Adding ObserverRecord: ShowLastPlayed
+I 2025-04-02 03:40:57.843074 [Main] {Main} Application path is: C:\Program Files (x86)\Battle.net\Battle.net.exe
+I 2025-04-02 03:40:58.037440 [Main] {Main} Adding ObserverRecord: SaleNotificationEnabled
+I 2025-04-02 03:40:58.037464 [Main] {Main} Adding ObserverRecord: SaleNotificationVersion
+I 2025-04-02 03:40:58.037516 [Main] {Main} Adding ObserverRecord: LiveIndicatorEnabled
+I 2025-04-02 03:40:58.037529 [Main] {Main} Adding ObserverRecord: PromotedScreenName
+I 2025-04-02 03:40:58.037533 [Main] {Main} Adding ObserverRecord: PromotedScreenVersion
+D 2025-04-02 03:40:58.037741 [UrlManager] {Main} Resolved URL: key=client/App/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/app/live/us/en-us
+I 2025-04-02 03:40:58.040957 [ClientServiceAlertMonitor] {Main} Breaking News url has changed. url=https://breaking-news.support.blizzard.com/service/app/live/us/en-us
+D 2025-04-02 03:40:58.041458 [RemoteContentCache] {Main} Found cached remote content. url=https://breaking-news.support.blizzard.com/service/app/live/us/en-us
+I 2025-04-02 03:40:58.041504 [Main] {Main} Adding ObserverRecord: BreakingNewsURL
+D 2025-04-02 03:40:58.041666 [UrlManager] {Main} Resolved URL: key=client/App/maintenance; region=US; endpoint=https://breaking-news.support.blizzard.com/service/app/maintenance/us/en-us
+I 2025-04-02 03:40:58.043515 [ClientServiceAlertMonitor] {Main} Maintenance url has changed. url=https://breaking-news.support.blizzard.com/service/app/maintenance/us/en-us
+D 2025-04-02 03:40:58.043699 [RemoteContentCache] {Main} Found cached remote content. url=https://breaking-news.support.blizzard.com/service/app/maintenance/us/en-us
+I 2025-04-02 03:40:58.043775 [Main] {Main} Adding ObserverRecord: MaintenanceURL
+I 2025-04-02 03:40:58.043843 [Main] {Main} Adding ObserverRecord: GenericToast
+I 2025-04-02 03:40:58.043854 [Main] {Main} Adding ObserverRecord: FriendOnline
+I 2025-04-02 03:40:58.046809 [Main] {Main} Adding ObserverRecord: FriendOffline
+I 2025-04-02 03:40:58.046823 [Main] {Main} Adding ObserverRecord: FriendStartsGame
+I 2025-04-02 03:40:58.046832 [Main] {Main} Adding ObserverRecord: ChatInitiated
+I 2025-04-02 03:40:58.046851 [Main] {Main} Adding ObserverRecord: ChatMessageIncoming
+I 2025-04-02 03:40:58.046865 [Main] {Main} Adding ObserverRecord: ChatMessageIncomingActive
+I 2025-04-02 03:40:58.046880 [Main] {Main} Adding ObserverRecord: ChatMessageOutgoing
+I 2025-04-02 03:40:58.046897 [Main] {Main} Adding ObserverRecord: WhisperVoiceIncoming
+I 2025-04-02 03:40:58.046904 [Main] {Main} Adding ObserverRecord: VoiceJoin
+I 2025-04-02 03:40:58.046911 [Main] {Main} Adding ObserverRecord: VoiceLeave
+I 2025-04-02 03:40:58.046918 [Main] {Main} Adding ObserverRecord: VoiceJoinOther
+I 2025-04-02 03:40:58.046925 [Main] {Main} Adding ObserverRecord: VoiceLeaveOther
+I 2025-04-02 03:40:58.046931 [Main] {Main} Adding ObserverRecord: VoiceMuteOtherOn
+I 2025-04-02 03:40:58.046937 [Main] {Main} Adding ObserverRecord: VoiceMuteOtherOff
+I 2025-04-02 03:40:58.046945 [Main] {Main} Adding ObserverRecord: VoiceMuteMicOn
+I 2025-04-02 03:40:58.046952 [Main] {Main} Adding ObserverRecord: VoiceMuteMicOff
+I 2025-04-02 03:40:58.046958 [Main] {Main} Adding ObserverRecord: VoiceMuteSpeakerOn
+I 2025-04-02 03:40:58.046965 [Main] {Main} Adding ObserverRecord: VoiceMuteSpeakerOff
+I 2025-04-02 03:40:58.046973 [Main] {Main} Adding ObserverRecord: VoicePushToTalkOn
+I 2025-04-02 03:40:58.046980 [Main] {Main} Adding ObserverRecord: VoicePushToTalkOff
+I 2025-04-02 03:40:58.046986 [Main] {Main} Adding ObserverRecord: VoiceError
+I 2025-04-02 03:40:58.047076 [Main] {Main} Adding ObserverRecord: HasSeenFirstTimeExperience
+I 2025-04-02 03:40:58.050555 [Frontend] {Main} Public Computer state changed. is_public=false
+D 2025-04-02 03:40:58.050575 [Frontend] {Main} Session id changed. session_id=16130895338626811404
+D 2025-04-02 03:40:58.050628 [Frontend] {Main} Tracking info changed. client_id=7A0EC1B2-5856-4585-84F1-5C008869290C, user_agent=
+I 2025-04-02 03:40:58.088118 [HighDpiManager] {Main} High dpi support available changed: 1
+I 2025-04-02 03:40:58.088135 [Frontend] {Main} High dpi support: enabled
+D 2025-04-02 03:40:58.089371 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Setup depth=-1
+D 2025-04-02 03:40:58.091360 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Agent depth=1
+D 2025-04-02 03:40:58.093091 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Agent\Agent.9014 depth=1
+D 2025-04-02 03:40:58.093467 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Agent\Agent.9054 depth=1
+D 2025-04-02 03:40:58.093888 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Blizzard Entertainment depth=2
+I 2025-04-02 03:40:58.151463 [FeatureManager] {Main} Feature changed: install_packages=true
+I 2025-04-02 03:40:58.151485 [FeatureManager] {Main} Feature changed: modify_install=true
+I 2025-04-02 03:40:58.151533 [Agent] {Main} AgentManager is now initialized
+I 2025-04-02 03:40:58.151540 [InstallManager] {Main} Install manager is now initialized
+D 2025-04-02 03:40:58.151544 [InstallManager] {Main} Selecting best game install data for game battle.net: savedUid=battle.net originalUid=<none> newUid=battle.net
+D 2025-04-02 03:40:58.151553 [InstallInfo] {Main} InstallInfo agent association has been changed: uid=battle.net agentUid=battle.net
+D 2025-04-02 03:40:58.151569 [VersionManager] {Main} Branch change from Agent detected. activeBranch= branches={[0]=beta, [1]=cn, [2]=eu, [3]=kr, [4]=macos-10.12, [5]=sg, [6]=tw, [7]=us}
+D 2025-04-02 03:40:58.151580 [VersionManager] {Main} Beta branch is available: true
+D 2025-04-02 03:40:58.151587 [Agent] {Main} Versioning is now enabled
+D 2025-04-02 03:40:58.151594 [Agent] {Main} Triggering game versioning: battle.net
+I 2025-04-02 03:40:58.158633 [CatalogLoader] {Main} *** LOAD STARTED default: Context(LocalCAS: ddbff5d25f2ab15a822a92d43d00ed40 I) ***
+I 2025-04-02 03:40:58.160903 [Main] {Agent} Adding ObserverRecord: SelfUpdateIntervalMS
+I 2025-04-02 03:40:58.626972 [FeatureManager] {Main} Moving feature record from active to inactive: overwatch_league_tab
+I 2025-04-02 03:40:58.627006 [FeatureManager] {Main} Moving feature record from active to inactive: blizzcon_tab
+D 2025-04-02 03:40:58.639272 [ProductManager] {Main} Product modified: D3 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639341 [ProductManager] {Main} Product modified: D3X0 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639350 [ProductManager] {Main} Product modified: D3X1 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639354 [ProductManager] {Main} Product modified: FORE ProductChangeFlags(quick_links,starter_items)
+D 2025-04-02 03:40:58.639360 [ProductManager] {Main} Product modified: Fen ProductChangeFlags(quick_links,starter_items)
+D 2025-04-02 03:40:58.639365 [ProductManager] {Main} Product modified: FenDev ProductChangeFlags(quick_links,starter_items)
+D 2025-04-02 03:40:58.639369 [ProductManager] {Main} Product modified: FenX1 ProductChangeFlags(quick_links,starter_items)
+D 2025-04-02 03:40:58.639372 [ProductManager] {Main} Product modified: Hero ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639376 [ProductManager] {Main} Product modified: LAZR ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639380 [ProductManager] {Main} Product modified: ODIN ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639384 [ProductManager] {Main} Product modified: ODIN_MW ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639387 [ProductManager] {Main} Product modified: OSI ProductChangeFlags(install_disabled_message,quick_links,starter_items)
+D 2025-04-02 03:40:58.639392 [ProductManager] {Main} Product modified: RTRO ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639396 [ProductManager] {Main} Product modified: S1 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639400 [ProductManager] {Main} Product modified: S2 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639403 [ProductManager] {Main} Product modified: VIPR ProductChangeFlags(quick_links,starter_items)
+D 2025-04-02 03:40:58.639408 [ProductManager] {Main} Product modified: W3 ProductChangeFlags(quick_links,starter_items)
+D 2025-04-02 03:40:58.639413 [ProductManager] {Main} Product modified: WLBY ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639417 [ProductManager] {Main} Product modified: WTCG ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639421 [ProductManager] {Main} Product modified: WoW ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639425 [ProductManager] {Main} Product modified: WoWAsia ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639429 [ProductManager] {Main} Product modified: WoWC ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639432 [ProductManager] {Main} Product modified: WoWPTR ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639436 [ProductManager] {Main} Product modified: WoWX10 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639440 [ProductManager] {Main} Product modified: WoWX2 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639444 [ProductManager] {Main} Product modified: WoWX3 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639447 [ProductManager] {Main} Product modified: WoWX9 ProductChangeFlags(starter_items)
+D 2025-04-02 03:40:58.639450 [ProductManager] {Main} Product modified: ZEUS ProductChangeFlags(quick_links,starter_items)
+D 2025-04-02 03:40:58.639541 [ProductManager] {Main} Products updated
+D 2025-04-02 03:40:58.641270 [CatalogVarStorage] {Main} Setting var from catalog Client.AccountHintRequiredProgramIds=ANBS,GRY
+D 2025-04-02 03:40:58.641294 [CatalogVarStorage] {Main} Setting var from catalog Client.ActivisionAutoAccountCreation.Games=ODIN,ZEUS,FORE,AUKS
+D 2025-04-02 03:40:58.641306 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationEnabled=false
+D 2025-04-02 03:40:58.641314 [CatalogVarStorage] {Main} Setting var from catalog Client.Browser.LoadSequenceStatsBrowserNameRegex=^(content_browser|shop|home_page_content|alt_content)(.*)
+D 2025-04-02 03:40:58.641321 [CatalogVarStorage] {Main} Setting var from catalog Client.TakeoverDisplayCooldownMS=0
+D 2025-04-02 03:40:58.641332 [CatalogVarStorage] {Main} Setting var from catalog Client.PromotedScreenVersion=3
+D 2025-04-02 03:40:58.641338 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationVersion=6
+D 2025-04-02 03:40:58.641347 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaAccessOverride=enabled
+D 2025-04-02 03:40:58.641352 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaBranchOverride=beta
+I 2025-04-02 03:40:58.646507 [CatalogLoader] {Main} *** LOAD COMPLETE default ***
+I 2025-04-02 03:40:58.651565 [Main] {Main} Connecting to server. address=us.actual.battle.net port=1119
+I 2025-04-02 03:40:58.700046 [Main] {Main} Adding ObserverRecord: DisableLoginCredentialUIRegionList
+I 2025-04-02 03:40:58.729259 [UnifiedAuth] {Main} UAuth: setting url: resources://client/images/icon_error.png reason: missing tassadar url
+E 2025-04-02 03:40:58.729281 [UnifiedAuth] {Main} UAuth: tassadar Login URL is empty!
+D 2025-04-02 03:40:58.757396 [UrlManager] {Main} Resolved URL: key=/client/support/login-queue; region=US; endpoint=https://us.battle.net/support/en/article/login-queue?utm_source=app-battlenetdesktop&utm_medium=internal
+D 2025-04-02 03:40:58.832516 [ClientServiceAlertMonitor] {Main} Service alert monitor force update requested
+D 2025-04-02 03:40:58.832538 [ClientServiceAlertMonitor] {Main} Breaking News update requested
+D 2025-04-02 03:40:58.832543 [ClientServiceAlertMonitor] {Main} Maintenance update requested
+I 2025-04-02 03:40:58.946665 [CacheManager] {Main} CacheManager is now initialized
+I 2025-04-02 03:40:58.946697 [TactVersionWatcher] {Main} Fetched new tact metadata. productCode=catalogs region=us branch=PUB-30 version=2743 seq=93 buildConfig=0c413c80469a53ee0f787b34379fd417
+I 2025-04-02 03:40:58.961168 [DIAG_BuildConfig] {Main} no 'encoding' key in build configuration '0c413c80469a53ee0f787b34379fd417', selecting plain-data mode
+I 2025-04-02 03:40:58.961191 [CatalogLoader] {Main} *** LOAD STARTED default: Context(RemoteCAS: ddbff5d25f2ab15a822a92d43d00ed40|tpr/catalogs/data) ***
+I 2025-04-02 03:40:59.501890 [FeatureManager] {Main} Moving feature record from active to inactive: netease_login_flow
+D 2025-04-02 03:40:59.514387 [CatalogVarStorage] {Main} Setting var from catalog Client.AccountHintRequiredProgramIds=ANBS,GRY
+D 2025-04-02 03:40:59.514415 [CatalogVarStorage] {Main} Setting var from catalog Client.ActivisionAutoAccountCreation.Games=ODIN,ZEUS,FORE,AUKS
+D 2025-04-02 03:40:59.514422 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationEnabled=false
+D 2025-04-02 03:40:59.514430 [CatalogVarStorage] {Main} Setting var from catalog Client.Browser.LoadSequenceStatsBrowserNameRegex=^(content_browser|shop|home_page_content|alt_content)(.*)
+D 2025-04-02 03:40:59.514436 [CatalogVarStorage] {Main} Setting var from catalog Client.TakeoverDisplayCooldownMS=0
+D 2025-04-02 03:40:59.514445 [CatalogVarStorage] {Main} Setting var from catalog Client.PromotedScreenVersion=3
+D 2025-04-02 03:40:59.514450 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationVersion=6
+D 2025-04-02 03:40:59.514459 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaAccessOverride=enabled
+D 2025-04-02 03:40:59.514462 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaBranchOverride=beta
+I 2025-04-02 03:40:59.529464 [CatalogLoader] {Main} *** LOAD COMPLETE default ***
+D 2025-04-02 03:40:59.571545 [InstallManager] {Main} Game finished versioning battle.net
+D 2025-04-02 03:40:59.681591 [LoginController] {Main} Login_QueueUpdate (position=1,clientWaitTime=00:00:01.368603,skipLoginQueueUi=true)
+D 2025-04-02 03:40:59.831831 [LoginController] {Main} Login_QueueUpdate (position=1,clientWaitTime=00:00:00.218364,skipLoginQueueUi=true)
+I 2025-04-02 03:41:00.941340 [LoginController] {Main} External Challenge URL: https://us.account.battle.net/login/challenge/653b4a9c-3320-4546-b817-73e4e471746c?challengeType=token-security-checkpoint
+I 2025-04-02 03:41:00.942241 [UnifiedAuth] {Main} UAuth: setting url: https://account.battle.net/login/en/logout?ref=https://account.battle.net/login/en/login.app?app=app reason: reset from external challenge
+I 2025-04-02 03:41:01.077829 [UnifiedAuth] {Main} UAuth: setting url: https://us.account.battle.net/login/challenge/653b4a9c-3320-4546-b817-73e4e471746c?challengeType=token-security-checkpoint reason: external challenge
+I 2025-04-02 03:41:01.172279 [Main] {Main} Adding ObserverRecord: Scope:Root for Browser
+D 2025-04-02 03:41:01.581280 [UnifiedAuth] {} UAuth: browser state changed: Challenge
+D 2025-04-02 03:41:01.591400 [UnifiedAuth] {Main} UAuth: begin loading: https://us.account.battle.net/login/en/challenge/653b4a9c-3320-4546-b817-73e4e471746c?app&ref=https://us.account.battle.net/login/token-security-checkpoint?app%3Dapp%26challengeId%3D653b4a9c-3320-4546-b817-73e4e471746c
+D 2025-04-02 03:41:01.591446 [UnifiedAuth] {Main} UAuth: set size from headers: 376x344 popup=1
+D 2025-04-02 03:41:01.591457 [UnifiedAuth] {Main} UAuth: status changed: RequestingToken
+D 2025-04-02 03:41:01.887489 [UnifiedAuth] {Main} UAuth: browser state changed: None
+I 2025-04-02 03:41:01.963262 [GameSessionList] {Agent} Reporting process: TrackingInfo(uid=battle.net, type=game, opStatus=On, reqId=0, running=4, oldRunning=0)
+I 2025-04-02 03:41:01.971143 [InstallManager] {Main} Setting Process Running: true uid=battle.net binaryType=game any=true
+D 2025-04-02 03:41:01.971174 [InstallInfo] {Main} Operation status changed: opType=Execute oldStatus=Off newStatus=On agentUid=battle.net
+D 2025-04-02 03:41:02.116058 [UnifiedAuth] {Main} UAuth: status changed: ReceivedToken
+D 2025-04-02 03:41:02.117506 [UnifiedAuth] {Main} UAuth: external challenge complete, submitting credentials for verification
+D 2025-04-02 03:41:02.117535 [UnifiedAuth] {Main} UAuth: browser state changed: Done
+D 2025-04-02 03:41:02.165890 [UnifiedAuth] {Main} UAuth: finished loading. statusCode=200 state=Done
+I 2025-04-02 03:41:02.471347 [Main] {Main} Opened database at: C:\Users\Jamin\AppData\Local\Battle.net\Account\388672025\account.db
+I 2025-04-02 03:41:02.481633 [Main] {Main} Dispatch var changes
+I 2025-04-02 03:41:02.482619 [GSAccountProvider] {Main} Login triggered. entityId=1:0:172aaa19
+I 2025-04-02 03:41:02.482636 [GSStateTracker] {Main} State changed to: WaitingForAccountState
+I 2025-04-02 03:41:02.482655 [AccountManager] {Main} Account manager state has changed to: Loading
+D 2025-04-02 03:41:02.483065 [GSAccountProvider] {Main} Querying account level info for account: 1:0:172aaa19
+D 2025-04-02 03:41:02.483098 [GSAccountProvider] {Main} Querying parental control info for account: 1:0:172aaa19
+D 2025-04-02 03:41:02.483109 [GSAccountProvider] {Main} Querying game accounts for region: US
+D 2025-04-02 03:41:02.483126 [GSAccountProvider] {Main} Querying game accounts for region: EU
+D 2025-04-02 03:41:02.483132 [GSAccountProvider] {Main} Querying game accounts for region: KR
+D 2025-04-02 03:41:02.483135 [GSAccountProvider] {Main} Querying game accounts for region: XX
+D 2025-04-02 03:41:02.483137 [GSAccountProvider] {Main} Querying game accounts for region: GLOBAL
+D 2025-04-02 03:41:02.483142 [GSAccountProvider] {Main} Querying parental control info for account: 1:0:172aaa19
+D 2025-04-02 03:41:02.483163 [GSAccountProvider] {Main} Querying program level information for program: ARIS
+D 2025-04-02 03:41:02.483174 [GSAccountProvider] {Main} Querying program level information for program: D1
+D 2025-04-02 03:41:02.483178 [GSAccountProvider] {Main} Querying program level information for program: Fen
+D 2025-04-02 03:41:02.483183 [GSAccountProvider] {Main} Querying program level information for program: D3
+D 2025-04-02 03:41:02.483189 [GSAccountProvider] {Main} Querying program level information for program: S2
+D 2025-04-02 03:41:02.483194 [GSAccountProvider] {Main} Querying program level information for program: S1
+D 2025-04-02 03:41:02.483200 [GSAccountProvider] {Main} Querying program level information for program: W1
+D 2025-04-02 03:41:02.483204 [GSAccountProvider] {Main} Querying program level information for program: W2
+D 2025-04-02 03:41:02.483210 [GSAccountProvider] {Main} Querying program level information for program: FORE
+D 2025-04-02 03:41:02.483214 [GSAccountProvider] {Main} Querying program level information for program: W3
+D 2025-04-02 03:41:02.483219 [GSAccountProvider] {Main} Querying program level information for program: GRY
+D 2025-04-02 03:41:02.483225 [GSAccountProvider] {Main} Querying program level information for program: OSI
+D 2025-04-02 03:41:02.483228 [GSAccountProvider] {Main} Querying program level information for program: Pro
+D 2025-04-02 03:41:02.483232 [GSAccountProvider] {Main} Querying program level information for program: W1R
+D 2025-04-02 03:41:02.483236 [GSAccountProvider] {Main} Querying program level information for program: W2R
+D 2025-04-02 03:41:02.483240 [GSAccountProvider] {Main} Querying program level information for program: WoW
+D 2025-04-02 03:41:02.483245 [GSAccountProvider] {Main} Querying program level information for program: ODIN
+D 2025-04-02 03:41:02.483249 [GSAccountProvider] {Main} Querying program level information for program: ANBS
+D 2025-04-02 03:41:02.483253 [GSAccountProvider] {Main} Querying program level information for program: AQUA
+D 2025-04-02 03:41:02.483256 [GSAccountProvider] {Main} Querying program level information for program: Hero
+D 2025-04-02 03:41:02.483260 [GSAccountProvider] {Main} Querying program level information for program: D3CN
+D 2025-04-02 03:41:02.483264 [GSAccountProvider] {Main} Querying program level information for program: AUKS
+D 2025-04-02 03:41:02.483268 [GSAccountProvider] {Main} Querying program level information for program: LAZR
+D 2025-04-02 03:41:02.483273 [GSAccountProvider] {Main} Querying program level information for program: SCOR
+D 2025-04-02 03:41:02.483278 [GSAccountProvider] {Main} Querying program level information for program: LBRA
+D 2025-04-02 03:41:02.483283 [GSAccountProvider] {Main} Querying program level information for program: RTRO
+D 2025-04-02 03:41:02.483286 [GSAccountProvider] {Main} Querying program level information for program: SPOT
+D 2025-04-02 03:41:02.483290 [GSAccountProvider] {Main} Querying program level information for program: VIPR
+D 2025-04-02 03:41:02.483294 [GSAccountProvider] {Main} Querying program level information for program: WLBY
+D 2025-04-02 03:41:02.483298 [GSAccountProvider] {Main} Querying program level information for program: WTCG
+D 2025-04-02 03:41:02.483302 [GSAccountProvider] {Main} Querying program level information for program: ZEUS
+D 2025-04-02 03:41:02.496430 [GSAccountProvider] {Main} Received AccountLevelInfo for account. entityId=1:0:172aaa19 accountLevelInfo=|licenses:|id=274|id=845906|:licenses|default_currency=5591876|country=USA|preferred_region=1|account_paid_any=0
+I 2025-04-02 03:41:02.497038 [AccountManager] {Main} Account site region code changed: US
+I 2025-04-02 03:41:02.497045 [AccountManager] {Main} Account country changed: USA
+D 2025-04-02 03:41:02.497068 [GSAccountProvider] {Main} Parental control info for account (1:0:172aaa19) resulted in cache miss.
+D 2025-04-02 03:41:02.497086 [GSAccountProvider] {Main} Querying game level information for entity: (Game: US-WTCG-172922639)
+D 2025-04-02 03:41:02.497101 [GSAccountProvider] {Main} Querying game time info for entity Id: (Game: US-WTCG-172922639)
+D 2025-04-02 03:41:02.497108 [GSAccountProvider] {Main} Received 1 game accounts from region 'US'
+D 2025-04-02 03:41:02.497113 [GSAccountProvider] {Main} Game account list for region 'EU' resulted in cache miss.
+I 2025-04-02 03:41:02.497116 [GSStateTracker] {Main} State changed to: Loading
+D 2025-04-02 03:41:02.497120 [GSAccountProvider] {Main} Game account list for region 'KR' resulted in cache miss.
+D 2025-04-02 03:41:02.497123 [GSAccountProvider] {Main} Game account list for region 'XX' resulted in cache miss.
+D 2025-04-02 03:41:02.497130 [GSAccountProvider] {Main} Querying game level information for entity: (Game: GLOBAL-GRY-714211314)
+D 2025-04-02 03:41:02.497134 [GSAccountProvider] {Main} Querying game time info for entity Id: (Game: GLOBAL-GRY-714211314)
+D 2025-04-02 03:41:02.497140 [GSAccountProvider] {Main} Received 1 game accounts from region 'GLOBAL'
+D 2025-04-02 03:41:02.497143 [GSAccountProvider] {Main} Parental control info for account (1:0:172aaa19) resulted in cache miss.
+D 2025-04-02 03:41:02.497147 [GSAccountProvider] {Main} Cache miss for program level info. programId=ARIS
+D 2025-04-02 03:41:02.497151 [GSAccountProvider] {Main} Cache miss for program level info. programId=D1
+D 2025-04-02 03:41:02.497153 [GSAccountProvider] {Main} Cache miss for program level info. programId=Fen
+D 2025-04-02 03:41:02.497156 [GSAccountProvider] {Main} Cache miss for program level info. programId=D3
+D 2025-04-02 03:41:02.497159 [GSAccountProvider] {Main} Cache miss for program level info. programId=S2
+D 2025-04-02 03:41:02.497161 [GSAccountProvider] {Main} Cache miss for program level info. programId=S1
+D 2025-04-02 03:41:02.497164 [GSAccountProvider] {Main} Cache miss for program level info. programId=W1
+D 2025-04-02 03:41:02.497166 [GSAccountProvider] {Main} Cache miss for program level info. programId=W2
+D 2025-04-02 03:41:02.497169 [GSAccountProvider] {Main} Cache miss for program level info. programId=FORE
+D 2025-04-02 03:41:02.497171 [GSAccountProvider] {Main} Cache miss for program level info. programId=W3
+D 2025-04-02 03:41:02.497174 [GSAccountProvider] {Main} Received program level info. programId=GRY programLevelInfo=|program=4674137
+D 2025-04-02 03:41:02.497180 [GSAccountProvider] {Main} Cache miss for program level info. programId=OSI
+D 2025-04-02 03:41:02.497182 [GSAccountProvider] {Main} Cache miss for program level info. programId=Pro
+D 2025-04-02 03:41:02.497185 [GSAccountProvider] {Main} Cache miss for program level info. programId=W1R
+D 2025-04-02 03:41:02.497187 [GSAccountProvider] {Main} Cache miss for program level info. programId=W2R
+D 2025-04-02 03:41:02.497190 [GSAccountProvider] {Main} Cache miss for program level info. programId=WoW
+D 2025-04-02 03:41:02.497193 [GSAccountProvider] {Main} Cache miss for program level info. programId=ODIN
+D 2025-04-02 03:41:02.497195 [GSAccountProvider] {Main} Cache miss for program level info. programId=ANBS
+D 2025-04-02 03:41:02.497198 [GSAccountProvider] {Main} Cache miss for program level info. programId=AQUA
+D 2025-04-02 03:41:02.497201 [GSAccountProvider] {Main} Cache miss for program level info. programId=Hero
+D 2025-04-02 03:41:02.497203 [GSAccountProvider] {Main} Cache miss for program level info. programId=D3CN
+D 2025-04-02 03:41:02.497205 [GSAccountProvider] {Main} Cache miss for program level info. programId=AUKS
+D 2025-04-02 03:41:02.497207 [GSAccountProvider] {Main} Cache miss for program level info. programId=LAZR
+D 2025-04-02 03:41:02.497210 [GSAccountProvider] {Main} Cache miss for program level info. programId=SCOR
+D 2025-04-02 03:41:02.497212 [GSAccountProvider] {Main} Cache miss for program level info. programId=LBRA
+D 2025-04-02 03:41:02.497215 [GSAccountProvider] {Main} Cache miss for program level info. programId=RTRO
+D 2025-04-02 03:41:02.497217 [GSAccountProvider] {Main} Cache miss for program level info. programId=SPOT
+D 2025-04-02 03:41:02.497219 [GSAccountProvider] {Main} Cache miss for program level info. programId=VIPR
+D 2025-04-02 03:41:02.497222 [GSAccountProvider] {Main} Cache miss for program level info. programId=WLBY
+D 2025-04-02 03:41:02.497224 [GSAccountProvider] {Main} Received program level info. programId=WTCG programLevelInfo=|program=1465140039
+D 2025-04-02 03:41:02.497228 [GSAccountProvider] {Main} Cache miss for program level info. programId=ZEUS
+D 2025-04-02 03:41:02.501918 [GSAccountProvider] {Main} Received GameLevelInfo: (Game: US-WTCG-172922639) info=|name="WTCG1"|program=1465140039|realm_permissions=1
+D 2025-04-02 03:41:02.501981 [GSAccountProvider] {Main} Received GameTimeInfo: (Game: US-WTCG-172922639) info=
+D 2025-04-02 03:41:02.502000 [GSAccountProvider] {Main} Received GameLevelInfo: (Game: GLOBAL-GRY-714211314) info=|name="GRY1"|program=4674137|realm_permissions=1
+D 2025-04-02 03:41:02.502013 [GSAccountProvider] {Main} Received GameTimeInfo: (Game: GLOBAL-GRY-714211314) info=
+I 2025-04-02 03:41:02.661180 [FeatureManager] {Main} Feature changed: rose_4fa94c92=false
+I 2025-04-02 03:41:02.661211 [FeatureManager] {Main} Feature changed: btlr_b3bdb567=false
+I 2025-04-02 03:41:02.661221 [FeatureManager] {Main} Feature changed: moon_d7efa244=false
+I 2025-04-02 03:41:02.661227 [FeatureManager] {Main} Feature changed: sage_26eb386d=false
+D 2025-04-02 03:41:02.661271 [GSAccountProvider] {Main} Subscription has been activated. entityId=(Game: GLOBAL-GRY-714211314)
+D 2025-04-02 03:41:02.661283 [GSAccountProvider] {Main} Subscription has been activated. entityId=(Game: US-WTCG-172922639)
+D 2025-04-02 03:41:02.661290 [GSAccountProvider] {Main} Received GameTimeRemainingInfo: (Game: US-WTCG-172922639) info=
+I 2025-04-02 03:41:02.661309 [FeatureManager] {Main} Feature changed: rose_4fa94c92=false
+I 2025-04-02 03:41:02.661315 [FeatureManager] {Main} Feature changed: btlr_b3bdb567=false
+I 2025-04-02 03:41:02.661321 [FeatureManager] {Main} Feature changed: moon_d7efa244=false
+I 2025-04-02 03:41:02.661325 [FeatureManager] {Main} Feature changed: sage_26eb386d=false
+D 2025-04-02 03:41:02.661343 [GSAccountProvider] {Main} Subscription has been activated. entityId=(BNet: 1:0:172aaa19)
+D 2025-04-02 03:41:02.661354 [GSAccountProvider] {Main} Querying game accounts for region: EU
+D 2025-04-02 03:41:02.661361 [GSAccountProvider] {Main} Querying game accounts for region: KR
+D 2025-04-02 03:41:02.661364 [GSAccountProvider] {Main} Querying game accounts for region: XX
+I 2025-04-02 03:41:02.671675 [CatalogLoader] {Main} *** LOAD STARTED default: Context(RemoteCAS: ddbff5d25f2ab15a822a92d43d00ed40|tpr/catalogs/data) ***
+D 2025-04-02 03:41:02.671796 [GSAccountProvider] {Main} Region 'EU' has no game accounts.
+D 2025-04-02 03:41:02.671808 [GSAccountProvider] {Main} Region 'KR' has no game accounts.
+D 2025-04-02 03:41:02.671812 [GSAccountProvider] {Main} Region 'XX' has no game accounts.
+I 2025-04-02 03:41:02.671816 [GSStateTracker] {Main} All region requests have been completed!
+I 2025-04-02 03:41:02.671823 [GSStateTracker] {Main} State changed to: WaitingForEntitlements
+D 2025-04-02 03:41:02.671840 [GSAccountProvider] {Main} Completed initial load.
+D 2025-04-02 03:41:02.671844 [GSAccountProvider] {Main} Querying game status for program id: D1
+D 2025-04-02 03:41:02.671853 [GSAccountProvider] {Main} Querying game status for program id: D3
+D 2025-04-02 03:41:02.671857 [GSAccountProvider] {Main} Querying game status for program id: S1
+D 2025-04-02 03:41:02.671860 [GSAccountProvider] {Main} Querying game status for program id: S2
+D 2025-04-02 03:41:02.671864 [GSAccountProvider] {Main} Querying game status for program id: W1
+D 2025-04-02 03:41:02.671868 [GSAccountProvider] {Main} Querying game status for program id: W2
+D 2025-04-02 03:41:02.671871 [GSAccountProvider] {Main} Querying game status for program id: W3
+D 2025-04-02 03:41:02.671875 [GSAccountProvider] {Main} Querying game status for program id: Fen
+D 2025-04-02 03:41:02.671879 [GSAccountProvider] {Main} Querying game status for program id: GRY
+D 2025-04-02 03:41:02.671883 [GSAccountProvider] {Main} Querying game status for program id: OSI
+D 2025-04-02 03:41:02.671887 [GSAccountProvider] {Main} Querying game status for program id: Pro
+D 2025-04-02 03:41:02.671891 [GSAccountProvider] {Main} Querying game status for program id: W1R
+D 2025-04-02 03:41:02.671895 [GSAccountProvider] {Main} Querying game status for program id: W2R
+D 2025-04-02 03:41:02.671898 [GSAccountProvider] {Main} Querying game status for program id: WoW
+D 2025-04-02 03:41:02.671902 [GSAccountProvider] {Main} Querying game status for program id: ANBS
+D 2025-04-02 03:41:02.671906 [GSAccountProvider] {Main} Querying game status for program id: AQUA
+D 2025-04-02 03:41:02.671909 [GSAccountProvider] {Main} Querying game status for program id: ARIS
+D 2025-04-02 03:41:02.671914 [GSAccountProvider] {Main} Querying game status for program id: AUKS
+D 2025-04-02 03:41:02.671918 [GSAccountProvider] {Main} Querying game status for program id: D3CN
+D 2025-04-02 03:41:02.671921 [GSAccountProvider] {Main} Querying game status for program id: FORE
+D 2025-04-02 03:41:02.671924 [GSAccountProvider] {Main} Querying game status for program id: Hero
+D 2025-04-02 03:41:02.671928 [GSAccountProvider] {Main} Querying game status for program id: LAZR
+D 2025-04-02 03:41:02.671931 [GSAccountProvider] {Main} Querying game status for program id: LBRA
+D 2025-04-02 03:41:02.671934 [GSAccountProvider] {Main} Querying game status for program id: ODIN
+D 2025-04-02 03:41:02.671938 [GSAccountProvider] {Main} Querying game status for program id: RTRO
+D 2025-04-02 03:41:02.671941 [GSAccountProvider] {Main} Querying game status for program id: SCOR
+D 2025-04-02 03:41:02.671945 [GSAccountProvider] {Main} Querying game status for program id: SPOT
+D 2025-04-02 03:41:02.671948 [GSAccountProvider] {Main} Querying game status for program id: VIPR
+D 2025-04-02 03:41:02.671951 [GSAccountProvider] {Main} Querying game status for program id: WLBY
+D 2025-04-02 03:41:02.671954 [GSAccountProvider] {Main} Querying game status for program id: WTCG
+D 2025-04-02 03:41:02.671958 [GSAccountProvider] {Main} Querying game status for program id: ZEUS
+I 2025-04-02 03:41:02.681198 [GSStateTracker] {Main} State changed to: Ready
+I 2025-04-02 03:41:02.681232 [GSAccountProvider] {Main} Loaded accounts: 8
+I 2025-04-02 03:41:02.681242 [GSAccountProvider] {Main} [S1-S1:ptr]
+I 2025-04-02 03:41:02.681246 [GSAccountProvider] {Main} [FORE-FORE:beta]
+I 2025-04-02 03:41:02.681249 [GSAccountProvider] {Main} [WTCG-WTCG:retail]
+I 2025-04-02 03:41:02.681251 [GSAccountProvider] {Main} [GRY-GRY:retail]
+I 2025-04-02 03:41:02.681254 [GSAccountProvider] {Main} [Hero-Hero:ptr]
+I 2025-04-02 03:41:02.681256 [GSAccountProvider] {Main} [OSI-OSI:beta]
+I 2025-04-02 03:41:02.681259 [GSAccountProvider] {Main} [ODIN-ODIN_MW:beta]
+I 2025-04-02 03:41:02.681261 [GSAccountProvider] {Main} [ZEUS-ZEUS:beta]
+I 2025-04-02 03:41:02.681265 [AccountManager] {Main} Account manager state has changed to: Ready
+I 2025-04-02 03:41:02.681323 [GameProvider] {Main} Beginning GameProvider initialization.
+D 2025-04-02 03:41:02.681369 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=W1R_retail
+D 2025-04-02 03:41:02.681929 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=AQUA_retail
+D 2025-04-02 03:41:02.682392 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=ANBS_retail
+D 2025-04-02 03:41:02.682841 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=Fen_retail
+D 2025-04-02 03:41:02.683295 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=LBRA_retail
+D 2025-04-02 03:41:02.683773 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=ARIS_retail
+D 2025-04-02 03:41:02.684210 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=AUKS_retail
+D 2025-04-02 03:41:02.684607 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=S2_retail
+D 2025-04-02 03:41:02.684962 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=D1_retail
+D 2025-04-02 03:41:02.685286 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=D3_retail
+D 2025-04-02 03:41:02.685613 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=D3CN_retail
+D 2025-04-02 03:41:02.685938 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=FORE_retail
+D 2025-04-02 03:41:02.686268 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=S1_retail
+D 2025-04-02 03:41:02.686594 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=GRY_retail
+D 2025-04-02 03:41:02.687007 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=Hero_retail
+D 2025-04-02 03:41:02.687343 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=OSI_retail
+D 2025-04-02 03:41:02.687678 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=LAZR_retail
+D 2025-04-02 03:41:02.687996 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=ODIN_retail
+D 2025-04-02 03:41:02.688468 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=Pro_retail
+D 2025-04-02 03:41:02.688970 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=WoW_retail
+D 2025-04-02 03:41:02.689399 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=RTRO_retail
+D 2025-04-02 03:41:02.689895 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=SCOR_retail
+D 2025-04-02 03:41:02.690320 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=SPOT_retail
+D 2025-04-02 03:41:02.690635 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=VIPR_retail
+D 2025-04-02 03:41:02.691076 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=W1_retail
+D 2025-04-02 03:41:02.691552 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=ZEUS_retail
+D 2025-04-02 03:41:02.692064 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=W2_retail
+D 2025-04-02 03:41:02.692558 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=W2R_retail
+D 2025-04-02 03:41:02.693071 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=W3_retail
+D 2025-04-02 03:41:02.693572 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=WLBY_retail
+D 2025-04-02 03:41:02.694011 [GameProvider] {Main} Inserting new unbound entity because no suitable match was found. uniqueId=WTCG_retail
+D 2025-04-02 03:41:02.694434 [GameProvider] {Main} Tried to insert an unbound entity with no uid. productCode=WoWC_wow_classic
+I 2025-04-02 03:41:02.694497 [GameProvider] {Main} Inserting new bound entity because no suitable match was found. accountInfo=[S1-S1:ptr] productId=S1 productType=ptr
+I 2025-04-02 03:41:02.695011 [GameProvider] {Main} Inserting new bound entity because no suitable match was found. accountInfo=[FORE-FORE:beta] productId=FORE productType=beta
+D 2025-04-02 03:41:02.695527 [GameProvider] {Main} Binding account info to available unbound entity. productCode=WTCG_retail accountInfo=[WTCG-WTCG:retail]
+D 2025-04-02 03:41:02.695552 [GameProvider] {Main} Binding account info to available unbound entity. productCode=GRY_retail accountInfo=[GRY-GRY:retail]
+I 2025-04-02 03:41:02.695575 [GameProvider] {Main} Inserting new bound entity because no suitable match was found. accountInfo=[Hero-Hero:ptr] productId=Hero productType=ptr
+I 2025-04-02 03:41:02.696107 [GameProvider] {Main} Inserting new bound entity because no suitable match was found. accountInfo=[OSI-OSI:beta] productId=OSI productType=beta
+I 2025-04-02 03:41:02.696463 [GameProvider] {Main} Inserting new bound entity because no suitable match was found. accountInfo=[ODIN-ODIN_MW:beta] productId=ODIN_MW productType=beta
+I 2025-04-02 03:41:02.696798 [GameProvider] {Main} Inserting new bound entity because no suitable match was found. accountInfo=[ZEUS-ZEUS:beta] productId=ZEUS productType=beta
+I 2025-04-02 03:41:02.697166 [GameProvider] {Main} Game provider is now initialized
+I 2025-04-02 03:41:02.697332 [InstallFlow] {Main} FlowController is now initialized
+I 2025-04-02 03:41:02.697366 [GameController] {Main} Beginning GameController initialization
+D 2025-04-02 03:41:02.697439 [GameController] {Main} Game Family Added: id=Pro visible=0
+D 2025-04-02 03:41:02.697523 [ProductState] {Main} Game product state created: uid=prometheus
+D 2025-04-02 03:41:02.697536 [ProductState] {Main} InstallState (prometheus): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.697592 [GameController] {Main} GameAccount added to family: family=Pro account=GameAccount(Pro:retail region=US unbound)
+D 2025-04-02 03:41:02.697618 [GameController] {Main} Adding product state reference. uid=prometheus refCount=0
+D 2025-04-02 03:41:02.697652 [GameController] {Main} Visibility Changed. family=Pro visible=1
+D 2025-04-02 03:41:02.697842 [GameController] {Main} Game Family Added: id=ANBS visible=0
+D 2025-04-02 03:41:02.697896 [ProductState] {Main} Game product state created: uid=anbs
+D 2025-04-02 03:41:02.697906 [ProductState] {Main} InstallState (anbs): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.697933 [GameController] {Main} GameAccount added to family: family=ANBS account=GameAccount(ANBS:retail region=US unbound)
+D 2025-04-02 03:41:02.697955 [GameController] {Main} Adding product state reference. uid=anbs refCount=0
+D 2025-04-02 03:41:02.697980 [GameController] {Main} Visibility Changed. family=ANBS visible=1
+D 2025-04-02 03:41:02.698178 [GameController] {Main} Game Family Added: id=W1R visible=0
+D 2025-04-02 03:41:02.698220 [ProductState] {Main} Game product state created: uid=w1r
+D 2025-04-02 03:41:02.698230 [ProductState] {Main} InstallState (w1r): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.698254 [GameController] {Main} GameAccount added to family: family=W1R account=GameAccount(W1R:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.698267 [GameController] {Main} Adding product state reference. uid=w1r refCount=0
+D 2025-04-02 03:41:02.698289 [GameController] {Main} Visibility Changed. family=W1R visible=1
+D 2025-04-02 03:41:02.698443 [GameController] {Main} Game Family Added: id=D3CN visible=0
+D 2025-04-02 03:41:02.698474 [ProductState] {Main} Game product state created: uid=d3cn
+D 2025-04-02 03:41:02.698483 [ProductState] {Main} InstallState (d3cn): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.698501 [GameController] {Main} GameAccount added to family: family=D3CN account=GameAccount(D3CN:retail region=<none> unbound hidden)
+D 2025-04-02 03:41:02.698510 [GameController] {Main} Adding product state reference. uid=d3cn refCount=0
+D 2025-04-02 03:41:02.698662 [GameController] {Main} Game Family Added: id=AQUA visible=0
+D 2025-04-02 03:41:02.698695 [ProductState] {Main} Game product state created: uid=aqua
+D 2025-04-02 03:41:02.698703 [ProductState] {Main} InstallState (aqua): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.698723 [GameController] {Main} GameAccount added to family: family=AQUA account=GameAccount(AQUA:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.698737 [GameController] {Main} Adding product state reference. uid=aqua refCount=0
+D 2025-04-02 03:41:02.698753 [GameController] {Main} Visibility Changed. family=AQUA visible=1
+D 2025-04-02 03:41:02.698893 [GameController] {Main} Game Family Added: id=FORE visible=0
+D 2025-04-02 03:41:02.698927 [ProductState] {Main} Game product state created: uid=fore_beta
+D 2025-04-02 03:41:02.698936 [ProductState] {Main} InstallState (fore_beta): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.698976 [GameController] {Main} GameAccount added to family: family=FORE account=GameAccount(FORE:beta region=US hidden)
+D 2025-04-02 03:41:02.698986 [GameController] {Main} Adding product state reference. uid=fore_beta refCount=0
+D 2025-04-02 03:41:02.699133 [GameController] {Main} Game Family Added: id=Fen visible=0
+D 2025-04-02 03:41:02.699164 [ProductState] {Main} Game product state created: uid=fenris
+D 2025-04-02 03:41:02.699173 [ProductState] {Main} InstallState (fenris): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.699192 [GameController] {Main} GameAccount added to family: family=Fen account=GameAccount(Fen:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.699204 [GameController] {Main} Adding product state reference. uid=fenris refCount=0
+D 2025-04-02 03:41:02.699220 [GameController] {Main} Visibility Changed. family=Fen visible=1
+D 2025-04-02 03:41:02.699357 [GameController] {Main} Game Family Added: id=LBRA visible=0
+D 2025-04-02 03:41:02.699389 [ProductState] {Main} Game product state created: uid=lbra
+D 2025-04-02 03:41:02.699397 [ProductState] {Main} InstallState (lbra): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.699424 [GameController] {Main} GameAccount added to family: family=LBRA account=GameAccount(LBRA:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.699438 [GameController] {Main} Adding product state reference. uid=lbra refCount=0
+D 2025-04-02 03:41:02.699457 [GameController] {Main} Visibility Changed. family=LBRA visible=1
+D 2025-04-02 03:41:02.699596 [GameController] {Main} Game Family Added: id=S2 visible=0
+D 2025-04-02 03:41:02.699624 [ProductState] {Main} Game product state created: uid=s2
+D 2025-04-02 03:41:02.699633 [ProductState] {Main} InstallState (s2): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.699655 [GameController] {Main} GameAccount added to family: family=S2 account=GameAccount(S2:retail region=US unbound)
+D 2025-04-02 03:41:02.699667 [GameController] {Main} Adding product state reference. uid=s2 refCount=0
+D 2025-04-02 03:41:02.699681 [GameController] {Main} Visibility Changed. family=S2 visible=1
+D 2025-04-02 03:41:02.699816 [GameController] {Main} Game Family Added: id=Hero visible=0
+D 2025-04-02 03:41:02.699843 [ProductState] {Main} Game product state created: uid=heroes
+D 2025-04-02 03:41:02.699851 [ProductState] {Main} InstallState (heroes): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.699872 [GameController] {Main} GameAccount added to family: family=Hero account=GameAccount(Hero:retail region=US unbound)
+D 2025-04-02 03:41:02.699884 [GameController] {Main} Adding product state reference. uid=heroes refCount=0
+D 2025-04-02 03:41:02.699898 [GameController] {Main} Visibility Changed. family=Hero visible=1
+D 2025-04-02 03:41:02.700033 [GameController] {Main} Game Family Added: id=AUKS visible=0
+D 2025-04-02 03:41:02.700067 [ProductState] {Main} Game product state created: uid=auks
+D 2025-04-02 03:41:02.700076 [ProductState] {Main} InstallState (auks): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.700095 [GameController] {Main} GameAccount added to family: family=AUKS account=GameAccount(AUKS:retail region=US unbound)
+D 2025-04-02 03:41:02.700108 [GameController] {Main} Adding product state reference. uid=auks refCount=0
+D 2025-04-02 03:41:02.700123 [GameController] {Main} Visibility Changed. family=AUKS visible=1
+D 2025-04-02 03:41:02.700306 [GameController] {Main} Game Family Added: id=WoW visible=0
+D 2025-04-02 03:41:02.700336 [ProductState] {Main} Game product state created: uid=wow
+D 2025-04-02 03:41:02.700345 [ProductState] {Main} InstallState (wow): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.700366 [GameController] {Main} GameAccount added to family: family=WoW account=GameAccount(WoW:retail region=US unbound)
+D 2025-04-02 03:41:02.700378 [GameController] {Main} Adding product state reference. uid=wow refCount=0
+D 2025-04-02 03:41:02.700392 [GameController] {Main} Visibility Changed. family=WoW visible=1
+D 2025-04-02 03:41:02.700530 [GameController] {Main} Game Family Added: id=ARIS visible=0
+D 2025-04-02 03:41:02.700559 [ProductState] {Main} Game product state created: uid=aris
+D 2025-04-02 03:41:02.700567 [ProductState] {Main} InstallState (aris): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.700585 [GameController] {Main} GameAccount added to family: family=ARIS account=GameAccount(ARIS:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.700604 [GameController] {Main} Adding product state reference. uid=aris refCount=0
+D 2025-04-02 03:41:02.700627 [GameController] {Main} Visibility Changed. family=ARIS visible=1
+D 2025-04-02 03:41:02.700778 [GameController] {Main} Game Family Added: id=D1 visible=0
+D 2025-04-02 03:41:02.700818 [ProductState] {Main} Game product state created: uid=d1
+D 2025-04-02 03:41:02.700830 [ProductState] {Main} InstallState (d1): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.700860 [GameController] {Main} GameAccount added to family: family=D1 account=GameAccount(D1:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.700877 [GameController] {Main} Adding product state reference. uid=d1 refCount=0
+D 2025-04-02 03:41:02.700896 [GameController] {Main} Visibility Changed. family=D1 visible=1
+D 2025-04-02 03:41:02.701040 [GameController] {Main} Game Family Added: id=WLBY visible=0
+D 2025-04-02 03:41:02.701076 [ProductState] {Main} Game product state created: uid=wlby
+D 2025-04-02 03:41:02.701085 [ProductState] {Main} InstallState (wlby): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.701105 [GameController] {Main} GameAccount added to family: family=WLBY account=GameAccount(WLBY:retail region=US unbound)
+D 2025-04-02 03:41:02.701119 [GameController] {Main} Adding product state reference. uid=wlby refCount=0
+D 2025-04-02 03:41:02.701134 [GameController] {Main} Visibility Changed. family=WLBY visible=1
+D 2025-04-02 03:41:02.701269 [GameController] {Main} Game Family Added: id=D3 visible=0
+D 2025-04-02 03:41:02.701305 [ProductState] {Main} Game product state created: uid=diablo3
+D 2025-04-02 03:41:02.701318 [ProductState] {Main} InstallState (diablo3): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.701349 [GameController] {Main} GameAccount added to family: family=D3 account=GameAccount(D3:retail region=US unbound)
+D 2025-04-02 03:41:02.701365 [GameController] {Main} Adding product state reference. uid=diablo3 refCount=0
+D 2025-04-02 03:41:02.701389 [GameController] {Main} Visibility Changed. family=D3 visible=1
+D 2025-04-02 03:41:02.701574 [ProductState] {Main} Game product state created: uid=fore
+D 2025-04-02 03:41:02.701586 [ProductState] {Main} InstallState (fore): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.701608 [GameController] {Main} GameAccount added to family: family=FORE account=GameAccount(FORE:retail region=US unbound)
+D 2025-04-02 03:41:02.701619 [GameController] {Main} Adding product state reference. uid=fore refCount=0
+D 2025-04-02 03:41:02.701634 [GameController] {Main} Visibility Changed. family=FORE visible=1
+D 2025-04-02 03:41:02.701771 [GameController] {Main} Game Family Added: id=S1 visible=0
+D 2025-04-02 03:41:02.701810 [ProductState] {Main} Game product state created: uid=s1
+D 2025-04-02 03:41:02.701819 [ProductState] {Main} InstallState (s1): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.701839 [GameController] {Main} GameAccount added to family: family=S1 account=GameAccount(S1:retail region=US unbound)
+D 2025-04-02 03:41:02.701851 [GameController] {Main} Adding product state reference. uid=s1 refCount=0
+D 2025-04-02 03:41:02.701866 [GameController] {Main} Visibility Changed. family=S1 visible=1
+D 2025-04-02 03:41:02.702015 [ProductState] {Main} Game product state created: uid=s1_ptr
+D 2025-04-02 03:41:02.702023 [ProductState] {Main} InstallState (s1_ptr): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.702042 [GameController] {Main} GameAccount added to family: family=S1 account=GameAccount(S1:ptr region=XX)
+D 2025-04-02 03:41:02.702055 [GameController] {Main} Adding product state reference. uid=s1_ptr refCount=0
+D 2025-04-02 03:41:02.702206 [GameController] {Main} Game Family Added: id=GRY visible=0
+D 2025-04-02 03:41:02.702243 [ProductState] {Main} Game product state created: uid=gryphon
+D 2025-04-02 03:41:02.702254 [ProductState] {Main} InstallState (gryphon): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.702273 [GameController] {Main} GameAccount added to family: family=GRY account=GameAccount(GRY:retail region=GLOBAL)
+D 2025-04-02 03:41:02.702289 [GameController] {Main} Adding product state reference. uid=gryphon refCount=0
+D 2025-04-02 03:41:02.702306 [GameController] {Main} Visibility Changed. family=GRY visible=1
+D 2025-04-02 03:41:02.702447 [GameController] {Main} Game Family Added: id=OSI visible=0
+D 2025-04-02 03:41:02.702477 [ProductState] {Main} Game product state created: uid=osi
+D 2025-04-02 03:41:02.702485 [ProductState] {Main} InstallState (osi): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.702504 [GameController] {Main} GameAccount added to family: family=OSI account=GameAccount(OSI:retail region=US unbound)
+D 2025-04-02 03:41:02.702515 [GameController] {Main} Adding product state reference. uid=osi refCount=0
+D 2025-04-02 03:41:02.702532 [GameController] {Main} Visibility Changed. family=OSI visible=1
+D 2025-04-02 03:41:02.702668 [GameController] {Main} Game Family Added: id=LAZR visible=0
+D 2025-04-02 03:41:02.702701 [ProductState] {Main} Game product state created: uid=lazarus
+D 2025-04-02 03:41:02.702713 [ProductState] {Main} InstallState (lazarus): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.702734 [GameController] {Main} GameAccount added to family: family=LAZR account=GameAccount(LAZR:retail region=US unbound)
+D 2025-04-02 03:41:02.702745 [GameController] {Main} Adding product state reference. uid=lazarus refCount=0
+D 2025-04-02 03:41:02.702760 [GameController] {Main} Visibility Changed. family=LAZR visible=1
+D 2025-04-02 03:41:02.702931 [GameController] {Main} Game Family Added: id=ODIN visible=0
+D 2025-04-02 03:41:02.702965 [ProductState] {Main} Game product state created: uid=odin
+D 2025-04-02 03:41:02.702976 [ProductState] {Main} InstallState (odin): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.702999 [GameController] {Main} GameAccount added to family: family=ODIN account=GameAccount(ODIN:retail region=US unbound)
+D 2025-04-02 03:41:02.703010 [GameController] {Main} Adding product state reference. uid=odin refCount=0
+D 2025-04-02 03:41:02.703025 [GameController] {Main} Visibility Changed. family=ODIN visible=1
+D 2025-04-02 03:41:02.703162 [GameController] {Main} Game Family Added: id=RTRO visible=0
+D 2025-04-02 03:41:02.703189 [ProductState] {Main} Game product state created: uid=rtro
+D 2025-04-02 03:41:02.703197 [ProductState] {Main} InstallState (rtro): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.703215 [GameController] {Main} GameAccount added to family: family=RTRO account=GameAccount(RTRO:retail region=US unbound)
+D 2025-04-02 03:41:02.703227 [GameController] {Main} Adding product state reference. uid=rtro refCount=0
+D 2025-04-02 03:41:02.703241 [GameController] {Main} Visibility Changed. family=RTRO visible=1
+D 2025-04-02 03:41:02.703377 [GameController] {Main} Game Family Added: id=SCOR visible=0
+D 2025-04-02 03:41:02.703411 [ProductState] {Main} Game product state created: uid=scor
+D 2025-04-02 03:41:02.703420 [ProductState] {Main} InstallState (scor): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.703445 [GameController] {Main} GameAccount added to family: family=SCOR account=GameAccount(SCOR:retail region=GLOBAL unbound hidden)
+D 2025-04-02 03:41:02.703457 [GameController] {Main} Adding product state reference. uid=scor refCount=0
+D 2025-04-02 03:41:02.703597 [GameController] {Main} Game Family Added: id=SPOT visible=0
+D 2025-04-02 03:41:02.703623 [ProductState] {Main} Game product state created: uid=spot
+D 2025-04-02 03:41:02.703631 [ProductState] {Main} InstallState (spot): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.703651 [GameController] {Main} GameAccount added to family: family=SPOT account=GameAccount(SPOT:retail region=US unbound hidden)
+D 2025-04-02 03:41:02.703663 [GameController] {Main} Adding product state reference. uid=spot refCount=0
+D 2025-04-02 03:41:02.703806 [GameController] {Main} Game Family Added: id=VIPR visible=0
+D 2025-04-02 03:41:02.703835 [ProductState] {Main} Game product state created: uid=viper
+D 2025-04-02 03:41:02.703843 [ProductState] {Main} InstallState (viper): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.703864 [GameController] {Main} GameAccount added to family: family=VIPR account=GameAccount(VIPR:retail region=US unbound)
+D 2025-04-02 03:41:02.703874 [GameController] {Main} Adding product state reference. uid=viper refCount=0
+D 2025-04-02 03:41:02.703888 [GameController] {Main} Visibility Changed. family=VIPR visible=1
+D 2025-04-02 03:41:02.704022 [GameController] {Main} Game Family Added: id=W1 visible=0
+D 2025-04-02 03:41:02.704049 [ProductState] {Main} Game product state created: uid=w1
+D 2025-04-02 03:41:02.704057 [ProductState] {Main} InstallState (w1): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.704076 [GameController] {Main} GameAccount added to family: family=W1 account=GameAccount(W1:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.704091 [GameController] {Main} Adding product state reference. uid=w1 refCount=0
+D 2025-04-02 03:41:02.704105 [GameController] {Main} Visibility Changed. family=W1 visible=1
+D 2025-04-02 03:41:02.704242 [GameController] {Main} Game Family Added: id=ZEUS visible=0
+D 2025-04-02 03:41:02.704269 [ProductState] {Main} Game product state created: uid=zeus
+D 2025-04-02 03:41:02.704277 [ProductState] {Main} InstallState (zeus): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.704296 [GameController] {Main} GameAccount added to family: family=ZEUS account=GameAccount(ZEUS:retail region=US unbound)
+D 2025-04-02 03:41:02.704306 [GameController] {Main} Adding product state reference. uid=zeus refCount=0
+D 2025-04-02 03:41:02.704320 [GameController] {Main} Visibility Changed. family=ZEUS visible=1
+D 2025-04-02 03:41:02.704486 [GameController] {Main} Game Family Added: id=W2 visible=0
+D 2025-04-02 03:41:02.704519 [ProductState] {Main} Game product state created: uid=w2
+D 2025-04-02 03:41:02.704528 [ProductState] {Main} InstallState (w2): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.704548 [GameController] {Main} GameAccount added to family: family=W2 account=GameAccount(W2:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.704562 [GameController] {Main} Adding product state reference. uid=w2 refCount=0
+D 2025-04-02 03:41:02.704577 [GameController] {Main} Visibility Changed. family=W2 visible=1
+D 2025-04-02 03:41:02.704724 [GameController] {Main} Game Family Added: id=W2R visible=0
+D 2025-04-02 03:41:02.704751 [ProductState] {Main} Game product state created: uid=w2r
+D 2025-04-02 03:41:02.704760 [ProductState] {Main} InstallState (w2r): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.704780 [GameController] {Main} GameAccount added to family: family=W2R account=GameAccount(W2R:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.704792 [GameController] {Main} Adding product state reference. uid=w2r refCount=0
+D 2025-04-02 03:41:02.704806 [GameController] {Main} Visibility Changed. family=W2R visible=1
+D 2025-04-02 03:41:02.704940 [GameController] {Main} Game Family Added: id=W3 visible=0
+D 2025-04-02 03:41:02.704969 [ProductState] {Main} Game product state created: uid=w3
+D 2025-04-02 03:41:02.704977 [ProductState] {Main} InstallState (w3): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.704999 [GameController] {Main} GameAccount added to family: family=W3 account=GameAccount(W3:retail region=US unbound)
+D 2025-04-02 03:41:02.705011 [GameController] {Main} Adding product state reference. uid=w3 refCount=0
+D 2025-04-02 03:41:02.705024 [GameController] {Main} Visibility Changed. family=W3 visible=1
+D 2025-04-02 03:41:02.705160 [GameController] {Main} Game Family Added: id=WTCG visible=0
+D 2025-04-02 03:41:02.705189 [ProductState] {Main} Game product state created: uid=hs_beta
+D 2025-04-02 03:41:02.705199 [ProductState] {Main} InstallState (hs_beta): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.705270 [GameController] {Main} GameAccount added to family: family=WTCG account=GameAccount(WTCG:retail region=US)
+D 2025-04-02 03:41:02.705284 [GameController] {Main} Adding product state reference. uid=hs_beta refCount=0
+D 2025-04-02 03:41:02.705302 [GameController] {Main} Visibility Changed. family=WTCG visible=1
+D 2025-04-02 03:41:02.705478 [ProductState] {Main} Game product state created: uid=heroes_ptr
+D 2025-04-02 03:41:02.705495 [ProductState] {Main} InstallState (heroes_ptr): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.705522 [GameController] {Main} GameAccount added to family: family=Hero account=GameAccount(Hero:ptr region=XX)
+D 2025-04-02 03:41:02.705538 [GameController] {Main} Adding product state reference. uid=heroes_ptr refCount=0
+D 2025-04-02 03:41:02.705711 [ProductState] {Main} Game product state created: uid=osi_beta
+D 2025-04-02 03:41:02.705721 [ProductState] {Main} InstallState (osi_beta): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.705760 [GameController] {Main} GameAccount added to family: family=OSI account=GameAccount(OSI:beta region=US hidden)
+D 2025-04-02 03:41:02.705771 [GameController] {Main} Adding product state reference. uid=osi_beta refCount=0
+D 2025-04-02 03:41:02.705932 [ProductState] {Main} Game product state created: uid=odin_beta
+D 2025-04-02 03:41:02.705942 [ProductState] {Main} InstallState (odin_beta): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.705976 [GameController] {Main} GameAccount added to family: family=ODIN account=GameAccount(ODIN:beta region=US hidden)
+D 2025-04-02 03:41:02.705986 [GameController] {Main} Adding product state reference. uid=odin_beta refCount=0
+D 2025-04-02 03:41:02.706144 [ProductState] {Main} Game product state created: uid=zeus_beta
+D 2025-04-02 03:41:02.706154 [ProductState] {Main} InstallState (zeus_beta): currentOperation=Install currentOperationStatus=New
+I 2025-04-02 03:41:02.706187 [GameController] {Main} GameAccount added to family: family=ZEUS account=GameAccount(ZEUS:beta region=US hidden)
+D 2025-04-02 03:41:02.706198 [GameController] {Main} Adding product state reference. uid=zeus_beta refCount=0
+I 2025-04-02 03:41:02.706336 [GameController] {Main} Setting default selections for game controller
+D 2025-04-02 03:41:02.706349 [GameController] {Main} Picked default selection by type for product group: LBRA account=GameAccount(LBRA:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.706363 [GameController] {Main} New selection for product group LBRA: account=GameAccount(LBRA:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.706377 [GameController] {Main} Picked default selection by type for product group: SPOT account=GameAccount(null)
+D 2025-04-02 03:41:02.706386 [GameController] {Main} Picked default selection by type for product group: LAZR account=GameAccount(LAZR:retail region=US unbound)
+D 2025-04-02 03:41:02.706400 [GameController] {Main} New selection for product group LAZR: account=GameAccount(LAZR:retail region=US unbound)
+D 2025-04-02 03:41:02.706649 [UrlManager] {Main} Resolved URL: key=client/codmw2cr/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/codmw2cr/live/us/en-us
+D 2025-04-02 03:41:02.709438 [GameController] {Main} Picked default selection by type for product group: WTCG account=GameAccount(WTCG:retail region=US)
+D 2025-04-02 03:41:02.709474 [GameController] {Main} New selection for product group WTCG: account=GameAccount(WTCG:retail region=US)
+D 2025-04-02 03:41:02.709621 [UrlManager] {Main} Resolved URL: key=client/hearthstone/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/hearthstone/live/us/en-us
+D 2025-04-02 03:41:02.711860 [RemoteContentCache] {Main} Found cached remote content. url=https://breaking-news.support.blizzard.com/service/hearthstone/live/us/en-us
+D 2025-04-02 03:41:02.711932 [GameController] {Main} Picked default selection by type for product group: Hero account=GameAccount(Hero:retail region=US unbound)
+D 2025-04-02 03:41:02.711964 [GameController] {Main} New selection for product group Hero: account=GameAccount(Hero:retail region=US unbound)
+D 2025-04-02 03:41:02.712149 [UrlManager] {Main} Resolved URL: key=client/heroes/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/heroes/live/us/en-us
+D 2025-04-02 03:41:02.714141 [GameController] {Main} Picked default selection by type for product group: W1 account=GameAccount(W1:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.714169 [GameController] {Main} New selection for product group W1: account=GameAccount(W1:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.714317 [UrlManager] {Main} Resolved URL: key=client/warcraftstrategy-war1/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/warcraftstrategy-war1/live/us/en-us
+D 2025-04-02 03:41:02.716898 [GameController] {Main} Picked default selection by type for product group: ARIS account=GameAccount(ARIS:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.716939 [GameController] {Main} New selection for product group ARIS: account=GameAccount(ARIS:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.716963 [GameController] {Main} Picked default selection by type for product group: RTRO account=GameAccount(RTRO:retail region=US unbound)
+D 2025-04-02 03:41:02.716980 [GameController] {Main} New selection for product group RTRO: account=GameAccount(RTRO:retail region=US unbound)
+D 2025-04-02 03:41:02.717179 [UrlManager] {Main} Resolved URL: key=client/arcade/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/arcade/live/us/en-us
+D 2025-04-02 03:41:02.719460 [GameController] {Main} Picked default selection by type for product group: W2R account=GameAccount(W2R:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.719484 [GameController] {Main} New selection for product group W2R: account=GameAccount(W2R:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.719627 [UrlManager] {Main} Resolved URL: key=client/warcraftstrategy-war2r/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/warcraftstrategy-war2r/live/us/en-us
+D 2025-04-02 03:41:02.721715 [GameController] {Main} Picked default selection by type for product group: D3CN account=GameAccount(null)
+D 2025-04-02 03:41:02.721768 [GameController] {Main} Picked default selection by type for product group: S1 account=GameAccount(S1:retail region=US unbound)
+D 2025-04-02 03:41:02.721801 [GameController] {Main} New selection for product group S1: account=GameAccount(S1:retail region=US unbound)
+D 2025-04-02 03:41:02.721998 [UrlManager] {Main} Resolved URL: key=client/starcraft/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/starcraft/live/us/en-us
+D 2025-04-02 03:41:02.724915 [GameController] {Main} Picked default selection by type for product group: ZEUS account=GameAccount(ZEUS:retail region=US unbound)
+D 2025-04-02 03:41:02.724944 [GameController] {Main} New selection for product group ZEUS: account=GameAccount(ZEUS:retail region=US unbound)
+D 2025-04-02 03:41:02.725109 [UrlManager] {Main} Resolved URL: key=client/codbo5/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/codbo5/live/us/en-us
+D 2025-04-02 03:41:02.727545 [GameController] {Main} Picked default selection by type for product group: W2 account=GameAccount(W2:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.727575 [GameController] {Main} New selection for product group W2: account=GameAccount(W2:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.727738 [UrlManager] {Main} Resolved URL: key=client/warcraftstrategy-war2bnet/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/warcraftstrategy-war2bnet/live/us/en-us
+D 2025-04-02 03:41:02.730143 [GameController] {Main} Picked default selection by type for product group: S2 account=GameAccount(S2:retail region=US unbound)
+D 2025-04-02 03:41:02.730182 [GameController] {Main} New selection for product group S2: account=GameAccount(S2:retail region=US unbound)
+D 2025-04-02 03:41:02.730385 [UrlManager] {Main} Resolved URL: key=client/starcraft2/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/starcraft2/live/us/en-us
+D 2025-04-02 03:41:02.733092 [GameController] {Main} Picked default selection by type for product group: GRY account=GameAccount(GRY:retail region=GLOBAL)
+D 2025-04-02 03:41:02.733127 [GameController] {Main} New selection for product group GRY: account=GameAccount(GRY:retail region=GLOBAL)
+D 2025-04-02 03:41:02.733287 [UrlManager] {Main} Resolved URL: key=client/rumble/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/rumble/live/us/en-us
+D 2025-04-02 03:41:02.735385 [GameController] {Main} Picked default selection by type for product group: D1 account=GameAccount(D1:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.735420 [GameController] {Main} New selection for product group D1: account=GameAccount(D1:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.735446 [GameController] {Main} Picked default selection by type for product group: WLBY account=GameAccount(WLBY:retail region=US unbound)
+D 2025-04-02 03:41:02.735461 [GameController] {Main} New selection for product group WLBY: account=GameAccount(WLBY:retail region=US unbound)
+D 2025-04-02 03:41:02.735638 [UrlManager] {Main} Resolved URL: key=client/crash4/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/crash4/live/us/en-us
+D 2025-04-02 03:41:02.738413 [GameController] {Main} Picked default selection by type for product group: AUKS account=GameAccount(AUKS:retail region=US unbound)
+D 2025-04-02 03:41:02.738458 [GameController] {Main} New selection for product group AUKS: account=GameAccount(AUKS:retail region=US unbound)
+D 2025-04-02 03:41:02.738676 [UrlManager] {Main} Resolved URL: key=client/codmw2/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/codmw2/live/us/en-us
+D 2025-04-02 03:41:02.740905 [GameController] {Main} Picked default selection by type for product group: W3 account=GameAccount(W3:retail region=US unbound)
+D 2025-04-02 03:41:02.740933 [GameController] {Main} New selection for product group W3: account=GameAccount(W3:retail region=US unbound)
+D 2025-04-02 03:41:02.741102 [UrlManager] {Main} Resolved URL: key=client/war3r/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/war3r/live/us/en-us
+D 2025-04-02 03:41:02.743065 [GameController] {Main} Picked default selection by type for product group: Pro account=GameAccount(Pro:retail region=US unbound)
+D 2025-04-02 03:41:02.743099 [GameController] {Main} New selection for product group Pro: account=GameAccount(Pro:retail region=US unbound)
+D 2025-04-02 03:41:02.743276 [UrlManager] {Main} Resolved URL: key=client/overwatch/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/overwatch/live/us/en-us
+D 2025-04-02 03:41:02.745331 [GameController] {Main} Picked default selection by type for product group: WoW account=GameAccount(WoW:retail region=US unbound)
+D 2025-04-02 03:41:02.745356 [GameController] {Main} New selection for product group WoW: account=GameAccount(WoW:retail region=US unbound)
+D 2025-04-02 03:41:02.745494 [UrlManager] {Main} Resolved URL: key=client/wow/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/wow/live/us/en-us
+D 2025-04-02 03:41:02.747388 [GameController] {Main} Picked default selection by type for product group: FORE account=GameAccount(FORE:retail region=US unbound)
+D 2025-04-02 03:41:02.747412 [GameController] {Main} New selection for product group FORE: account=GameAccount(FORE:retail region=US unbound)
+D 2025-04-02 03:41:02.747431 [GameController] {Main} Picked default selection by type for product group: Fen account=GameAccount(Fen:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.747458 [GameController] {Main} New selection for product group Fen: account=GameAccount(Fen:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.747617 [UrlManager] {Main} Resolved URL: key=client/diablo4/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/diablo4/live/us/en-us
+D 2025-04-02 03:41:02.750315 [GameController] {Main} Picked default selection by type for product group: D3 account=GameAccount(D3:retail region=US unbound)
+D 2025-04-02 03:41:02.750367 [GameController] {Main} New selection for product group D3: account=GameAccount(D3:retail region=US unbound)
+D 2025-04-02 03:41:02.750565 [UrlManager] {Main} Resolved URL: key=client/diablo3/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/diablo3/live/us/en-us
+D 2025-04-02 03:41:02.753760 [GameController] {Main} Picked default selection by type for product group: AQUA account=GameAccount(AQUA:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.753801 [GameController] {Main} New selection for product group AQUA: account=GameAccount(AQUA:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.754008 [UrlManager] {Main} Resolved URL: key=client/avowed/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/avowed/live/us/en-us
+D 2025-04-02 03:41:02.756393 [RemoteContentCache] {Main} Found cached remote content. url=https://breaking-news.support.blizzard.com/service/avowed/live/us/en-us
+D 2025-04-02 03:41:02.756452 [GameController] {Main} Picked default selection by type for product group: W1R account=GameAccount(W1R:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.756472 [GameController] {Main} New selection for product group W1R: account=GameAccount(W1R:retail region=GLOBAL unbound)
+D 2025-04-02 03:41:02.756641 [UrlManager] {Main} Resolved URL: key=client/warcraftstrategy-war1r/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/warcraftstrategy-war1r/live/us/en-us
+D 2025-04-02 03:41:02.759028 [GameController] {Main} Picked default selection by type for product group: VIPR account=GameAccount(VIPR:retail region=US unbound)
+D 2025-04-02 03:41:02.759060 [GameController] {Main} New selection for product group VIPR: account=GameAccount(VIPR:retail region=US unbound)
+D 2025-04-02 03:41:02.759252 [UrlManager] {Main} Resolved URL: key=client/codbo4/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/codbo4/live/us/en-us
+D 2025-04-02 03:41:02.761524 [GameController] {Main} Picked default selection by type for product group: ODIN account=GameAccount(ODIN:retail region=US unbound)
+D 2025-04-02 03:41:02.761554 [GameController] {Main} New selection for product group ODIN: account=GameAccount(ODIN:retail region=US unbound)
+D 2025-04-02 03:41:02.761702 [UrlManager] {Main} Resolved URL: key=client/codmw/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/codmw/live/us/en-us
+D 2025-04-02 03:41:02.764178 [GameController] {Main} Picked default selection by type for product group: ANBS account=GameAccount(ANBS:retail region=US unbound)
+D 2025-04-02 03:41:02.764212 [GameController] {Main} New selection for product group ANBS: account=GameAccount(ANBS:retail region=US unbound)
+D 2025-04-02 03:41:02.764425 [UrlManager] {Main} Resolved URL: key=client/immortal/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/immortal/live/us/en-us
+D 2025-04-02 03:41:02.766771 [GameController] {Main} Picked default selection by type for product group: OSI account=GameAccount(OSI:retail region=US unbound)
+D 2025-04-02 03:41:02.766800 [GameController] {Main} New selection for product group OSI: account=GameAccount(OSI:retail region=US unbound)
+D 2025-04-02 03:41:02.766949 [UrlManager] {Main} Resolved URL: key=client/d2r/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/d2r/live/us/en-us
+D 2025-04-02 03:41:02.769530 [GameController] {Main} Picked default selection by type for product group: SCOR account=GameAccount(null)
+D 2025-04-02 03:41:02.769683 [GameController] {Main} Selecting game family by id: WTCG
+D 2025-04-02 03:41:02.769697 [GameController] {Main} Active family set to: WTCG
+D 2025-04-02 03:41:02.772925 [GameController] {Main} Active product set to: WTCG_retail
+I 2025-04-02 03:41:02.773005 [GameController] {Main} GameController initialization complete
+D 2025-04-02 03:41:02.774601 [GSAccountProvider] {Main} Completed final load.
+D 2025-04-02 03:41:02.919854 [ProductManager] {Main} Product modified: ANBS ProductChangeFlags(81)
+D 2025-04-02 03:41:02.919910 [ProductManager] {Main} Product modified: AQUA ProductChangeFlags(81)
+D 2025-04-02 03:41:02.919921 [ProductManager] {Main} Product modified: ARIS ProductChangeFlags(81)
+D 2025-04-02 03:41:02.919928 [ProductManager] {Main} Product modified: AUKS ProductChangeFlags(81)
+D 2025-04-02 03:41:02.919935 [ProductManager] {Main} Product modified: AUKSDEV ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919942 [ProductManager] {Main} Product modified: AUKS_BO6 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919948 [ProductManager] {Main} Product modified: AUKS_MW ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919953 [ProductManager] {Main} Product modified: AUKS_MWII ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919957 [ProductManager] {Main} Product modified: AUKS_MWIII ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919962 [ProductManager] {Main} Product modified: AUKS_MW_BO ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919967 [ProductManager] {Main} Product modified: D1 ProductChangeFlags(81)
+D 2025-04-02 03:41:02.919973 [ProductManager] {Main} Product modified: D3 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919979 [ProductManager] {Main} Product modified: D3CN ProductChangeFlags(81)
+D 2025-04-02 03:41:02.919985 [ProductManager] {Main} Product modified: D3X0 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919990 [ProductManager] {Main} Product modified: D3X1 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.919995 [ProductManager] {Main} Product modified: FORE ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920003 [ProductManager] {Main} Product modified: Fen ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920010 [ProductManager] {Main} Product modified: FenDev ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920015 [ProductManager] {Main} Product modified: FenX1 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920020 [ProductManager] {Main} Product modified: GRY ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920027 [ProductManager] {Main} Product modified: Hero ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920035 [ProductManager] {Main} Product modified: LAZR ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920041 [ProductManager] {Main} Product modified: LBRA ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920047 [ProductManager] {Main} Product modified: ODIN ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920054 [ProductManager] {Main} Product modified: ODIN_MW ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920060 [ProductManager] {Main} Product modified: OSI ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920067 [ProductManager] {Main} Product modified: Pro ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920074 [ProductManager] {Main} Product modified: ProDemo3 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920079 [ProductManager] {Main} Product modified: RTRO ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920085 [ProductManager] {Main} Product modified: S1 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920092 [ProductManager] {Main} Product modified: S2 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920099 [ProductManager] {Main} Product modified: SCOR ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920105 [ProductManager] {Main} Product modified: SPOT ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920111 [ProductManager] {Main} Product modified: VIPR ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920118 [ProductManager] {Main} Product modified: W1 ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920124 [ProductManager] {Main} Product modified: W1R ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920130 [ProductManager] {Main} Product modified: W2 ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920137 [ProductManager] {Main} Product modified: W2R ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920142 [ProductManager] {Main} Product modified: W3 ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920148 [ProductManager] {Main} Product modified: WLBY ProductChangeFlags(81)
+D 2025-04-02 03:41:02.920154 [ProductManager] {Main} Product modified: WTCG ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920162 [ProductManager] {Main} Product modified: WoW ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920169 [ProductManager] {Main} Product modified: WoWAsia ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920174 [ProductManager] {Main} Product modified: WoWC ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920180 [ProductManager] {Main} Product modified: WoWPTR ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920184 [ProductManager] {Main} Product modified: WoWX10 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920189 [ProductManager] {Main} Product modified: WoWX2 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920193 [ProductManager] {Main} Product modified: WoWX3 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920197 [ProductManager] {Main} Product modified: WoWX9 ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920201 [ProductManager] {Main} Product modified: ZEUS ProductChangeFlags(supports_starter_mode,81)
+D 2025-04-02 03:41:02.920238 [ProductManager] {Main} Products updated
+D 2025-04-02 03:41:02.920316 [CatalogVarStorage] {Main} Setting var from catalog Client.AccountHintRequiredProgramIds=ANBS,GRY
+D 2025-04-02 03:41:02.920325 [CatalogVarStorage] {Main} Setting var from catalog Client.ActivisionAutoAccountCreation.Games=ODIN,ZEUS,FORE,AUKS
+D 2025-04-02 03:41:02.920331 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationEnabled=false
+D 2025-04-02 03:41:02.920338 [CatalogVarStorage] {Main} Setting var from catalog Client.Browser.LoadSequenceStatsBrowserNameRegex=^(content_browser|shop|home_page_content|alt_content)(.*)
+D 2025-04-02 03:41:02.920344 [CatalogVarStorage] {Main} Setting var from catalog Client.TakeoverDisplayCooldownMS=0
+D 2025-04-02 03:41:02.920352 [CatalogVarStorage] {Main} Setting var from catalog Client.PromotedScreenVersion=3
+D 2025-04-02 03:41:02.920357 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationVersion=6
+D 2025-04-02 03:41:02.920365 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaAccessOverride=enabled
+D 2025-04-02 03:41:02.920369 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaBranchOverride=beta
+D 2025-04-02 03:41:02.929920 [Main] {Main} bnet::internal::TimerInstance::Start - Timer already running
+I 2025-04-02 03:41:02.929961 [CatalogLoader] {Main} *** LOAD COMPLETE default ***
+I 2025-04-02 03:41:03.246100 [Frontend] {Main} Attempting to show main window. isMinimizedOnStartup=true shouldMainWindowShowMinimizedAtAutoStartup=true varAutoStarted=true hasBattlePlatformProductCode=false needToMinimize=true hasActiveXboxConnection=false varLaunchedByXbox=false isExpectingLogin=false wasMainWindowInTray=false
+I 2025-04-02 03:41:03.246203 [ScreenController] {Main} Changing screen to: HomeNav
+I 2025-04-02 03:41:03.246254 [StartupGameSearch] {Main} Skipping automated search for unregistered games
+W 2025-04-02 03:41:03.246265 [InstallManager] {Main} Skipping search for unregistered games.
+I 2025-04-02 03:41:03.246268 [InstallManager] {Main} Searching for unregistered games finished.
+I 2025-04-02 03:41:03.246293 [StartupGameSearch] {Main} Completed automated search for unregistered games
+I 2025-04-02 03:41:03.246298 [InstallFlow] {Main} No longer waiting for game registration search to complete.
+D 2025-04-02 03:41:03.247334 [InventoryController] {Main} Updating inventory
+D 2025-04-02 03:41:03.247346 [InventoryController] {Main} GetInventoryInfo request
+D 2025-04-02 03:41:03.247368 [BAPIGateway] {Main} API request: https://us.api.blizzard.com/AccountInventoryService/v1/GetNewInventoryItemCount, tokenType=Default
+I 2025-04-02 03:41:03.249429 [Clubs] {Main} Subscribing to club membership.
+I 2025-04-02 03:41:03.249506 [ChannelV2] {Main} Subscribing to channelv2 membership service. |agentId=|id=857832449|program=4288624|region=1
+I 2025-04-02 03:41:03.249555 [BNLogin] {Main} Logged into Battle.net successfully. |bnet=1:0:172aaa19|game=2:100417070:33217c01
+I 2025-04-02 03:41:03.254839 [Main] {Main} Destroying ObserverRecord: DisableLoginCredentialUIRegionList
+I 2025-04-02 03:41:03.264265 [Main] {Main} Destroying ObserverRecord: Scope:Root for Browser
+E 2025-04-02 03:41:03.283423 [Main] {Main} ObjectIds are not tracked for browserId: 1
+I 2025-04-02 03:41:03.391008 [ChannelV2] {Main} ChannelV2 membership subscription created.
+I 2025-04-02 03:41:03.471888 [Clubs] {Main} Club membership subscription created: |accountId=|id=388672025
+D 2025-04-02 03:41:03.711400 [BAPIGateway] {Main} API response: OK size=42 content={"error":null,"newCount":0,"totalCount":0}
+D 2025-04-02 03:41:03.711446 [InventoryController] {Main} Inventory changed, new: 0 total: 0

@@ -1,0 +1,1628 @@
+2026-02-09 19:12:06.108; CRITICAL; User Session Main; 9956; 9960] WMain Begin
+2026-02-09 19:12:06.109; CRITICAL; User Session Main; 9956; 9960] Before manager initializing
+2026-02-09 19:12:06.109; CRITICAL; User Session Manager; 9956; 9960] /------------User Session Helper start to initialize------------/
+2026-02-09 19:12:06.112; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged Start
+2026-02-09 19:12:06.113; INFO; User Session Manager; 9956; 10216] PowerRegisterSuspendResumeNotification 0
+2026-02-09 19:12:06.113; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged mode=2
+2026-02-09 19:12:06.113; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged End
+2026-02-09 19:12:06.113; CRITICAL; User Session Manager; 9956; 9960] /------------User Session Helper initialized: 0x00000000------------/
+2026-02-09 19:12:06.227; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:06.227; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:06.240; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:06.240; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:06.383; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.383; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.467; ERROR; AEF Core; 9956; 10224] InitAttributes: 15 milliseconds
+2026-02-09 19:12:06.467; INFO; AEF Core; 9956; 10224] Loaded library v5.9.10.0 successfully in ush
+2026-02-09 19:12:06.467; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.467; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.480; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.480; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.490; INFO; Loopback Stream; 9956; 10224] Loaded library v5.9.14.0 successfully in ush
+2026-02-09 19:12:06.490; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.490; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.533; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.533; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.544; INFO; ACStore Plugin; 9956; 10224] Loaded library v5.7.0.3 successfully in ush
+2026-02-09 19:12:06.544; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.544; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.561; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.561; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.572; INFO; AC_FDSPlugIn; 9956; 10224] Loaded library v5.8.6.0 successfully in ush
+2026-02-09 19:12:06.572; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.572; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.575; INFO; AC_FDSPlugIn; 9956; 10740] [ForegroundAppRecordHandle] ReadFile: 53F7C280-FBD0-412C-AF96-275A74270D8D
+2026-02-09 19:12:06.581; INFO; AC_FDSPlugIn; 9956; 10740] [ForegroundAppRecordHandle] Read Cache size: 323
+2026-02-09 19:12:06.611; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.611; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.625; INFO; Aura Pluing; 9956; 10224] Loaded library v5.9.13.1 successfully in ush
+2026-02-09 19:12:06.625; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.625; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.640; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.640; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.649; INFO; DeviceServicePlugin; 9956; 10224] Loaded library v5.9.0.3 successfully in ush
+2026-02-09 19:12:06.649; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.649; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.684; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.684; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.697; INFO; Free Up Memory Plugin; 9956; 10224] Loaded library v5.8.2.0 successfully in ush
+2026-02-09 19:12:06.697; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.697; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.716; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.716; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.727; INFO; GameBoxPlugIn; 9956; 10224] Loaded library v5.9.11.0 successfully in ush
+2026-02-09 19:12:06.728; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.728; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.741; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.741; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.749; INFO; GameLibrary Pluing; 9956; 10224] Loaded library v5.9.7.0 successfully in ush
+2026-02-09 19:12:06.749; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.749; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.768; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.768; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.776; WARNING; GridPlugin; 9956; 10224] [Join] winreg::RegKey TryOpen IsOk
+2026-02-09 19:12:06.778; INFO; GridPlugin; 9956; 10224] [Join] GetProcessAccountName: Jamin
+2026-02-09 19:12:06.778; INFO; GridPlugin; 9956; 10224] Loaded library v5.9.10.0 successfully in ush
+2026-02-09 19:12:06.778; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.778; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.813; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.813; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.822; INFO; HW Pluing; 9956; 10224] Loaded library v5.9.6.0 successfully in ush
+2026-02-09 19:12:06.822; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.822; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.832; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.832; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:06.839; INFO; Macro Key Plugin; 9956; 10224] Loaded library v5.8.9.0 successfully in ush
+2026-02-09 19:12:06.839; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:06.839; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:06.853; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:06.853; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:08.110; INFO; MB_Home; 9956; 10224] Loaded library v5.9.10.0 successfully in ush
+2026-02-09 19:12:08.110; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:08.110; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:08.185; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:08.185; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:08.247; INFO; ScenarioProfilePlugIn; 9956; 10224] Loaded library v5.8.8.0 successfully in ush
+2026-02-09 19:12:08.247; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:08.247; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:08.281; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:08.281; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:08.303; INFO; WebSocketClientPlugin; 9956; 10224] Loaded library v1.5.3.0 successfully in ush
+2026-02-09 19:12:08.303; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:08.303; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:08.423; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:08.423; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:08.434; INFO; UserCenterPlugin; 9956; 10224] Loaded library v5.2.4.0 successfully in ush
+2026-02-09 19:12:08.434; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:08.434; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:08.509; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 1
+2026-02-09 19:12:08.509; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN Start
+2026-02-09 19:12:08.583; INFO; User Experience Improvement Plugin; 9956; 10224] Loaded library v5.9.13.1 successfully in ush
+2026-02-09 19:12:08.583; INFO; User Session Manager; 9956; 10224] USH_COMMAND_JOIN End
+2026-02-09 19:12:08.583; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 1
+2026-02-09 19:12:08.584; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 5
+2026-02-09 19:12:08.584; INFO; User Session Manager; 9956; 10224] Start Registering
+2026-02-09 19:12:08.584; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 5
+2026-02-09 19:12:08.607; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.607; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.607; INFO; User Session Manager; 9956; 10224] StartRunning, Name: AEF Core, RunningThread 00000000000009A8
+2026-02-09 19:12:08.607; INFO; User Session Manager; 9956; 10224] ---Started to run library AEF Core OK---
+2026-02-09 19:12:08.607; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.607; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.608; INFO; User Session Manager; 9956; 11908] Before Library AEF Core initialize
+2026-02-09 19:12:08.609; WARNING; AEF Core; 9956; 11908] is rdx:0, is admin:1
+2026-02-09 19:12:08.609; INFO; AEF Core; 9956; 11908] CheckOSVersion : Begin
+2026-02-09 19:12:08.609; INFO; AEF Core; 9956; 11908] CheckOSVersion : OS Version = 10.0.26200
+2026-02-09 19:12:08.609; INFO; AEF Core; 9956; 11908] CheckOSVersion : greater than 19045
+2026-02-09 19:12:08.609; INFO; AEF Core; 9956; 11908] CheckOSVersion : End
+2026-02-09 19:12:08.649; WARNING; User Session Manager; 9956; 11908] WMI_DSTS(0x00130021) with invalid return value:0x00000000
+2026-02-09 19:12:08.715; WARNING; User Session Manager; 9956; 11908] (BIOSInfoLib)GetProductLine:Motherboard.
+2026-02-09 19:12:08.723; WARNING; User Session Manager; 9956; 11908] (BIOSInfoLib)GetProductSKU:PRIME.
+2026-02-09 19:12:08.746; WARNING; User Session Manager; 9956; 11908] WMI_DSTS(0x00130021) with invalid return value:0x00000000
+2026-02-09 19:12:08.787; ERROR; User Session Manager; 9956; 11908] (BIOSInfoLib)GetSubBrand:ASUS.
+2026-02-09 19:12:08.788; INFO; AEF Core; 9956; 11908] (UWPInfoMonitor(ArmouryCrate))ROG System:False
+2026-02-09 19:12:08.794; INFO; AEF Core; 9956; 11908] (UWPInfoMonitor(ArmouryCrate))UWP Info:{
+  IsInstalled:1,
+  PPAgreed:1,
+  PPRead:1,
+  Version:6.4.7.0,
+}
+2026-02-09 19:12:08.796; INFO; AEF Core; 9956; 11908] (UWPInfoMonitor(MyASUS))App(MyASUS) is not found.
+2026-02-09 19:12:08.796; INFO; AEF Core; 9956; 11908] (UWPInfoMonitor(MyASUS))UWP Info:{
+  IsInstalled:0,
+  Version:,
+}
+2026-02-09 19:12:08.797; INFO; AEF Core; 9956; 11908] Core Attributes:([ModelName]:PRIME B550M-A WIFI II) ([ProductLine]:16) ([SerialNumber]:System Serial Number) ([SubBrand]:8) ([SubBrandStyle]:0) ([SystemDeviceUUID]:30E7B49738F143B48984F515D085643D) ([SystemFamilyName]:To be filled by O.E.M.) 
+2026-02-09 19:12:08.797; INFO; User Session Manager; 9956; 11908] (189)Library AEF Core initialize OK
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: Macro Key Plugin, RunningThread 0000000000000A80
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library Macro Key Plugin OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: UserCenterPlugin, RunningThread 0000000000000A90
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library UserCenterPlugin OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: ACStore Plugin, RunningThread 0000000000000A9C
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library ACStore Plugin OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: GameBoxPlugIn, RunningThread 0000000000000AA8
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library GameBoxPlugIn OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: WebSocketClientPlugin, RunningThread 0000000000000AB4
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library WebSocketClientPlugin OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: AC_FDSPlugIn, RunningThread 0000000000000AC0
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library AC_FDSPlugIn OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: Aura Pluing, RunningThread 0000000000000AD0
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library Aura Pluing OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: GameLibrary Pluing, RunningThread 0000000000000ADC
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library GameLibrary Pluing OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] StartRunning, Name: Loopback Stream, RunningThread 0000000000000AE8
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] ---Started to run library Loopback Stream OK---
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.798; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] StartRunning, Name: GridPlugin, RunningThread 0000000000000AF4
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] ---Started to run library GridPlugin OK---
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] StartRunning, Name: ScenarioProfilePlugIn, RunningThread 0000000000000B00
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] ---Started to run library ScenarioProfilePlugIn OK---
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.799; WARNING; AEF Core; 9956; 12060] CheckIfNeedOnePackage start
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] StartRunning, Name: User Experience Improvement Plugin, RunningThread 0000000000000B10
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] ---Started to run library User Experience Improvement Plugin OK---
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.799; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.800; INFO; User Session Manager; 9956; 12064] Before Library Macro Key Plugin into AddChildLibrary
+2026-02-09 19:12:08.800; INFO; Macro Key Plugin; 9956; 12064] CAEFMacroKeyPlugin::Initialize(): Initialize in UserSession.
+2026-02-09 19:12:08.800; INFO; Macro Key Plugin; 9956; 12064] CAEFMacroKeyPlugin::Initialize(): Initialized.
+2026-02-09 19:12:08.800; INFO; User Session Manager; 9956; 12064] (0)Macro Key Plugin into AddChildLibrary OK
+2026-02-09 19:12:08.800; INFO; User Session Manager; 9956; 12116] Before Library User Experience Improvement Plugin into AddChildLibrary
+2026-02-09 19:12:08.800; INFO; User Experience Improvement Plugin; 9956; 12116] CallLibrary Start
+2026-02-09 19:12:08.800; INFO; User Experience Improvement Plugin; 9956; 12116] CallLibrary End
+2026-02-09 19:12:08.800; INFO; User Experience Improvement Plugin; 9956; 12116] AC UWP Info: isInstalled:True, Version:6.4.7.0, PPRead:True, PPAgreed:True
+2026-02-09 19:12:08.800; INFO; User Experience Improvement Plugin; 9956; 12116] CallLibrary Start
+2026-02-09 19:12:08.800; INFO; User Experience Improvement Plugin; 9956; 12116] CallLibrary End
+2026-02-09 19:12:08.800; INFO; User Experience Improvement Plugin; 9956; 12116] CallLibrary Start
+2026-02-09 19:12:08.801; INFO; User Experience Improvement Plugin; 9956; 12116] CallLibrary End
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12116] (0)User Experience Improvement Plugin into AddChildLibrary OK
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] Before Library GameBoxPlugIn into AddChildLibrary
+2026-02-09 19:12:08.801; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary Start
+2026-02-09 19:12:08.801; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary End
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49462
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49462 for id: {ABF503CF-C357-4A68-B3F2-03551FE38D14}
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49463
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49463 for id: {ABF503CF-C357-4A68-B3F2-03551FE38D14}
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49464
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49464 for id: {ABF503CF-C357-4A68-B3F2-03551FE38D14}
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49465
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49465 for id: {ABF503CF-C357-4A68-B3F2-03551FE38D14}
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49466
+2026-02-09 19:12:08.801; INFO; User Session Manager; 9956; 12084] ChangeWindowMessageFilter, add message: 49466 for id: {ABF503CF-C357-4A68-B3F2-03551FE38D14}
+2026-02-09 19:12:08.802; INFO; GameBoxPlugIn; 9956; 12084] class CAEFPluginSample::LogWriteLine GetThirdPartyLibPath: Path = C:\ProgramData\ASUS\GamingCenterLib\
+2026-02-09 19:12:08.802; INFO; User Session Manager; 9956; 12076] Before Library ACStore Plugin into AddChildLibrary
+2026-02-09 19:12:08.802; INFO; GameBoxPlugIn; 9956; 12084] class CAEFPluginSample::LogWriteLine CreateThirdPartyLibPath: Result = Success
+2026-02-09 19:12:08.802; WARNING; GameBoxPlugIn; 9956; 12084] class CAEFPluginSample::LogWriteLine GetThirdPartyList: Invalid Handle Value, Error = 0x2
+2026-02-09 19:12:08.802; INFO; User Session Manager; 9956; 12088] Before Library WebSocketClientPlugin into AddChildLibrary
+2026-02-09 19:12:08.803; INFO; WebSocketClientPlugin; 9956; 12088] DoReconnectWebSocketServer Creating Connecting Thread
+2026-02-09 19:12:08.803; INFO; User Session Manager; 9956; 12088] (0)WebSocketClientPlugin into AddChildLibrary OK
+2026-02-09 19:12:08.803; INFO; User Session Manager; 9956; 12092] Before Library AC_FDSPlugIn into AddChildLibrary
+2026-02-09 19:12:08.803; WARNING; ACStore Plugin; 9956; 12076] RegQueryUserInfoVals: Error reading user uuid: 2.
+2026-02-09 19:12:08.803; INFO; User Session Manager; 9956; 12076] (1)ACStore Plugin into AddChildLibrary OK
+2026-02-09 19:12:08.804; INFO; User Session Manager; 9956; 12092] (0)AC_FDSPlugIn into AddChildLibrary OK
+2026-02-09 19:12:08.804; INFO; User Session Manager; 9956; 12100] Before Library GameLibrary Pluing into AddChildLibrary
+2026-02-09 19:12:08.804; INFO; GameLibrary Pluing; 9956; 12100] CallLibrary Start
+2026-02-09 19:12:08.804; INFO; GameLibrary Pluing; 9956; 12100] CallLibrary End
+2026-02-09 19:12:08.805; INFO; User Session Manager; 9956; 12096] Before Library Aura Pluing into AddChildLibrary
+2026-02-09 19:12:08.805; WARNING; Aura Pluing; 9956; 12096] [AuraPlugin][Initial] Start
+2026-02-09 19:12:08.807; INFO; User Session Manager; 9956; 12112] Before Library ScenarioProfilePlugIn into AddChildLibrary
+2026-02-09 19:12:08.807; INFO; ScenarioProfilePlugIn; 9956; 12112] Initialize UserSession: Start
+2026-02-09 19:12:08.807; INFO; ScenarioProfilePlugIn; 9956; 12112] Register ThirdParty App Callback : Start
+2026-02-09 19:12:08.807; INFO; ScenarioProfilePlugIn; 9956; 12112] CallLibrary Start
+2026-02-09 19:12:08.807; INFO; GameBoxPlugIn; 9956; 12112] class CAEFPluginSample::DoTPAppFunction RegisterAppCallback: Start
+2026-02-09 19:12:08.807; INFO; GameBoxPlugIn; 9956; 12112] class CAEFPluginSample::DoTPAppFunction Register {4DC2157A-9687-45EB-982E-E5328E617509} to AppCallback Receiver List Success
+2026-02-09 19:12:08.807; INFO; ScenarioProfilePlugIn; 9956; 12112] CallLibrary End
+2026-02-09 19:12:08.807; INFO; ScenarioProfilePlugIn; 9956; 12112] Register ThirdParty App Callback : End
+2026-02-09 19:12:08.807; INFO; ScenarioProfilePlugIn; 9956; 12112] Init the system volume function : Start
+2026-02-09 19:12:08.808; INFO; User Session Manager; 9956; 12104] Before Library Loopback Stream into AddChildLibrary
+2026-02-09 19:12:08.810; INFO; User Session Manager; 9956; 12108] Before Library GridPlugin into AddChildLibrary
+2026-02-09 19:12:08.810; INFO; GridPlugin; 9956; 12108] [Initialize] m_inUserSession = 1
+2026-02-09 19:12:08.810; INFO; GridPlugin; 9956; 12108] [Initialize] Type 40 = 0
+2026-02-09 19:12:08.810; INFO; GridPlugin; 9956; 12108] [Initialize] PRODUCT_LINE = 0
+2026-02-09 19:12:08.810; INFO; GridPlugin; 9956; 12108] [Initialize] UWPLoopback
+2026-02-09 19:12:08.811; INFO; User Session Manager; 9956; 12068] Before Library UserCenterPlugin into AddChildLibrary
+2026-02-09 19:12:08.811; INFO; User Session Manager; 9956; 12068] (0)UserCenterPlugin into AddChildLibrary OK
+2026-02-09 19:12:08.813; INFO; User Session Manager; 9956; 12100] (8)GameLibrary Pluing into AddChildLibrary OK
+2026-02-09 19:12:08.814; INFO; Macro Key Plugin; 9956; 12120] MacroKey Plugin: Hidden Window Creation OK!
+2026-02-09 19:12:08.815; INFO; WebSocketClientPlugin; 9956; 12124] DoConnectWebSocketServer Connect to URI: wss://127.0.0.1:9012
+2026-02-09 19:12:08.822; INFO; GameLibrary Pluing; 9956; 12140] [GameLibraryPlugin] (WaitableTimerNotify) Startup
+2026-02-09 19:12:08.830; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.830; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.830; INFO; User Session Manager; 9956; 10224] StartRunning, Name: MB_Home, RunningThread 00000000000008FC
+2026-02-09 19:12:08.830; INFO; User Session Manager; 9956; 10224] ---Started to run library MB_Home OK---
+2026-02-09 19:12:08.830; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.830; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.843; INFO; User Session Manager; 9956; 12204] Before Library MB_Home into AddChildLibrary
+2026-02-09 19:12:08.843; INFO; MB_Home; 9956; 12204] [MB_HOME][Initialize] m_inUserSession = 1
+2026-02-09 19:12:08.846; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:08.846; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:08.846; INFO; User Session Manager; 9956; 10224] StartRunning, Name: DeviceServicePlugin, RunningThread 0000000000000C1C
+2026-02-09 19:12:08.846; INFO; User Session Manager; 9956; 10224] ---Started to run library DeviceServicePlugin OK---
+2026-02-09 19:12:08.846; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:08.846; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:08.850; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary Start
+2026-02-09 19:12:08.850; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary End
+2026-02-09 19:12:08.850; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary Start
+2026-02-09 19:12:08.852; INFO; User Session Manager; 9956; 12272] Before Library DeviceServicePlugin into AddChildLibrary
+2026-02-09 19:12:08.879; INFO; MB_Home; 9956; 12204] [MB_HOME][Initialize] check SetupAsusServices signature
+2026-02-09 19:12:08.884; INFO; ScenarioProfilePlugIn; 9956; 12112] Init the system volume function : End
+2026-02-09 19:12:08.884; INFO; ScenarioProfilePlugIn; 9956; 12112] Get local path : Start
+2026-02-09 19:12:08.884; INFO; ScenarioProfilePlugIn; 9956; 12112] Get local path : End
+2026-02-09 19:12:08.884; INFO; ScenarioProfilePlugIn; 9956; 12112] Get AutoApplyOnOffStatus : Start
+2026-02-09 19:12:08.905; INFO; MB_Home; 9956; 12204] [MB_HOME][Initialize] check signature OK, before installSetupService
+2026-02-09 19:12:08.920; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary End
+2026-02-09 19:12:08.920; WARNING; GameBoxPlugIn; 9956; 12084] class CAEFPluginSample::LogWriteLine [DevicesQueryHandler] GetRegString RegOpenKeyEx Fail: 0
+2026-02-09 19:12:08.920; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary Start
+2026-02-09 19:12:08.920; INFO; GameBoxPlugIn; 9956; 12084] CallLibrary End
+2026-02-09 19:12:08.920; INFO; GameBoxPlugIn; 9956; 12084] GetAsusDeviceList: Count=0
+2026-02-09 19:12:08.920; INFO; GameBoxPlugIn; 9956; 12084] class CAEFPluginSample::LogWriteLine [DevicesQueryHandler] GetAsusDeviceInformation: no device availiable.
+2026-02-09 19:12:08.922; INFO; User Session Manager; 9956; 12272] (70)DeviceServicePlugin into AddChildLibrary OK
+2026-02-09 19:12:08.930; INFO; User Session Manager; 9956; 12084] (128)GameBoxPlugIn into AddChildLibrary OK
+2026-02-09 19:12:08.990; INFO; AEF Core; 9956; 11452] Enter GetPacket loop - Service.
+2026-02-09 19:12:09.050; INFO; User Session Manager; 9956; 12104] (241)Loopback Stream into AddChildLibrary OK
+2026-02-09 19:12:09.050; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:09.050; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:09.050; INFO; User Session Manager; 9956; 10224] StartRunning, Name: HW Pluing, RunningThread 0000000000000FF8
+2026-02-09 19:12:09.050; INFO; User Session Manager; 9956; 10224] ---Started to run library HW Pluing OK---
+2026-02-09 19:12:09.050; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:09.050; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:09.051; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 3
+2026-02-09 19:12:09.051; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT Start
+2026-02-09 19:12:09.051; INFO; User Session Manager; 9956; 10224] StartRunning, Name: Free Up Memory Plugin, RunningThread 0000000000000E7C
+2026-02-09 19:12:09.051; INFO; User Session Manager; 9956; 10224] ---Started to run library Free Up Memory Plugin OK---
+2026-02-09 19:12:09.051; INFO; User Session Manager; 9956; 10224] USH_COMMAND_INIT End
+2026-02-09 19:12:09.051; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 3
+2026-02-09 19:12:09.052; INFO; User Session Manager; 9956; 7440] Before Library HW Pluing into AddChildLibrary
+2026-02-09 19:12:09.052; INFO; User Session Manager; 9956; 7440] (0)HW Pluing into AddChildLibrary OK
+2026-02-09 19:12:09.053; INFO; User Session Manager; 9956; 6924] Before Library Free Up Memory Plugin into AddChildLibrary
+2026-02-09 19:12:09.074; INFO; ScenarioProfilePlugIn; 9956; 12112] Get AutoApplyOnOffStatus : End
+2026-02-09 19:12:09.074; INFO; ScenarioProfilePlugIn; 9956; 12112] Init Current status cache : Start
+2026-02-09 19:12:09.074; INFO; ScenarioProfilePlugIn; 9956; 12112] Init Current status cache : End
+2026-02-09 19:12:09.074; INFO; ScenarioProfilePlugIn; 9956; 12112] Init linked app : Start
+2026-02-09 19:12:09.078; INFO; User Session Manager; 9956; 6924] ChangeWindowMessageFilter, add message: 49376
+2026-02-09 19:12:09.078; INFO; User Session Manager; 9956; 6924] ChangeWindowMessageFilter, add message: 49376 for id: {3B9D1AB2-1F72-4B7D-BF93-B92627943D2B}
+2026-02-09 19:12:09.078; INFO; User Session Manager; 9956; 6924] (24)Free Up Memory Plugin into AddChildLibrary OK
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] No linked app. Not register the foreground event
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] Init linked app : End
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] Get Soulkey status : Start
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] CallLibrary Start
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] CallLibrary End
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] Get Soulkey status : End
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] Get the environment variable : Start
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] CallLibrary Start
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] CallLibrary End
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] PRODUCT_LINE : 16
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] UWPversion : 2.6.3.0
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] Get the environment variable : End
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] PushNotification GetHyperFanLockModeStatus : Start
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] PushNotification GetHyperFanLockModeStatus : End
+2026-02-09 19:12:09.127; INFO; ScenarioProfilePlugIn; 9956; 12112] Initialize UserSession: End
+2026-02-09 19:12:09.127; INFO; User Session Manager; 9956; 12112] (320)ScenarioProfilePlugIn into AddChildLibrary OK
+2026-02-09 19:12:09.152; WARNING; Aura Pluing; 9956; 12096] [AuraPlugin][Initial] !!!!!!!!! AuraPlugin START !!!!!!!!! version = 5.9.13.1
+2026-02-09 19:12:09.153; INFO; Aura Pluing; 9956; 12096] Didn't support Modern Standby
+2026-02-09 19:12:09.153; INFO; Aura Pluing; 9956; 12096] CallLibrary Start
+2026-02-09 19:12:09.153; INFO; Aura Pluing; 9956; 12096] CallLibrary End
+2026-02-09 19:12:09.247; ERROR; Aura Pluing; 9956; 12096] [AuraDlg][ResetParameter] Reset Parameter
+2026-02-09 19:12:09.250; INFO; User Session Manager; 9956; 12108] (440)GridPlugin into AddChildLibrary OK
+2026-02-09 19:12:09.258; INFO; Loopback Stream; 9956; 11332] CallLibrary Start
+2026-02-09 19:12:09.258; INFO; ScenarioProfilePlugIn; 9956; 11332] Update data from HyperFan : AITweakerStatus 0, AISuiteInstalled 0
+2026-02-09 19:12:09.258; INFO; Loopback Stream; 9956; 11332] CallLibrary End
+2026-02-09 19:12:09.269; INFO; Aura Pluing; 9956; 12096] [HIDHelp][NkeyWDLStatusCommand] Start
+2026-02-09 19:12:09.269; INFO; Aura Pluing; 9956; 12096] [HIDHelp][NkeyWDLStatusCommand] End, Early Return, Keyboard_Years = 0 is DT = 0 
+2026-02-09 19:12:09.269; ERROR; Aura Pluing; 9956; 12096] [AuraDlg][CheckKeyboardIsDisconnected] Start
+2026-02-09 19:12:09.269; INFO; Aura Pluing; 9956; 12096] CallLibrary Start
+2026-02-09 19:12:09.283; WARNING; Aura Pluing; 9956; 12276] [ROGAuraInterface][GetDeviceListFromLightingService] from GetMatrixLEDDevice Start
+2026-02-09 19:12:09.283; WARNING; Aura Pluing; 9956; 12276] [ROGAuraInterface][GetDeviceListFromLightingService] GetDeviceListFromLightingService FunctionKey LOCK from GetMatrixLEDDevice
+2026-02-09 19:12:09.290; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][GetDeviceStatus] in
+2026-02-09 19:12:09.390; INFO; Aura Pluing; 9956; 12096] CallLibrary End
+2026-02-09 19:12:09.390; OFF; Aura Pluing; 9956; 12096] [AuraPlugin][Initial] Subbrand number = 8
+2026-02-09 19:12:09.390; OFF; Aura Pluing; 9956; 12096] [AuraPlugin][Initial] Productline number = 16
+2026-02-09 19:12:09.391; WARNING; Aura Pluing; 9956; 12096] [AuraDlgLog][GetHidDevice] UNKNOWN Product
+2026-02-09 19:12:09.395; INFO; Aura Pluing; 9956; 12096] [AuraDlg][InitializeAURA] InitializeAURA In 
+2026-02-09 19:12:09.396; INFO; Aura Pluing; 9956; 12096] [AuraDlgLog][GetBIOSVersion] BIOS Version = 3607
+2026-02-09 19:12:09.404; INFO; Aura Pluing; 9956; 12096] AuraWallpaper's Registry is not Exist !!!
+2026-02-09 19:12:09.404; INFO; Aura Pluing; 9956; 12096] AC_Wallpaper's Registry is Exist !!!
+2026-02-09 19:12:09.404; INFO; Aura Pluing; 9956; 12096] Aura Wallpaper Creator 's Registry is not Exist !!!
+2026-02-09 19:12:09.422; ERROR; Aura Pluing; 9956; 12096] [AuraDlg][ACPIWMICommandFromBIOS] Command = 0x00060077 FAILED!!!!!
+2026-02-09 19:12:09.424; INFO; Aura Pluing; 9956; 12096] [OOBEActionClass][Init] Init OOBE Register
+2026-02-09 19:12:09.425; INFO; Aura Pluing; 9956; 12096] [OOBEActionClass][Init] OOBE Complete
+2026-02-09 19:12:09.425; WARNING; Aura Pluing; 9956; 12096] [AuraDlgLog][InitializeAURA] SupportDefaultColor = 0, FirstAuraApplyFlag = 0
+2026-02-09 19:12:09.437; ERROR; Aura Pluing; 9956; 12096] [AuraDlg][ACPIWMICommandFromBIOS] Command = 0x00120094 FAILED!!!!!
+2026-02-09 19:12:09.437; INFO; Aura Pluing; 9956; 12096] [AuraDlg][InitializeAURA] ACPIWMICommandFromBIOS Done 
+2026-02-09 19:12:09.439; INFO; Aura Pluing; 9956; 12096] [AuraDlg][LoadBasicEffectsFromIni] LoadBasicEffectsFromIni start 
+2026-02-09 19:12:09.591; INFO; Aura Pluing; 9956; 12096] [AuraDlg][LoadBasicEffectsFromIni] LoadBasicEffectsFromIni end 
+2026-02-09 19:12:09.591; INFO; Aura Pluing; 9956; 12096] [AuraDlg][LoadBasicECEffectsFromIni] LoadBasicECEffectsFromIni start 
+2026-02-09 19:12:09.613; INFO; Aura Pluing; 9956; 12096] [AuraDlg][LoadBasicECEffectsFromIni] LoadBasicECEffectsFromIni end 
+2026-02-09 19:12:09.613; INFO; Aura Pluing; 9956; 12096] [AuraDlg][CheckServiceVersion] In
+2026-02-09 19:12:09.613; INFO; Aura Pluing; 9956; 12096] [AuraCreatorManager][SetCreatorVersion] Creator Version = 0
+2026-02-09 19:12:09.619; INFO; Aura Pluing; 9956; 12096] [AuraDlg][CheckServiceVersion] Out
+2026-02-09 19:12:09.625; INFO; Aura Pluing; 9956; 12876] [AuraDlg][InitializeAURA_LightingServiceActionThreadFunc] start
+2026-02-09 19:12:09.681; ERROR; Aura Pluing; 9956; 12096] [AuraDlg][ACPIWMICommandFromBIOS] Command = 0x000600c2 FAILED!!!!!
+2026-02-09 19:12:09.681; INFO; Aura Pluing; 9956; 12096] [AuraDlg][InitializeSwitch] BIOS didn't support Indicator Switch
+2026-02-09 19:12:09.686; OFF; Aura Pluing; 9956; 12096] [AuraDlg][InitializeSwitch] Sleeping switch read from ini is: 1.
+2026-02-09 19:12:09.686; ERROR; Aura Pluing; 9956; 12096] [HIDHelp][NBFWRunmodeReadback] CreateFile return INVALID_HANDLE_VALUE !!
+2026-02-09 19:12:09.686; INFO; Aura Pluing; 9956; 12096] [HIDHelp][ChooseHidpathForECRunmodeReadback] From LightingHidPath
+2026-02-09 19:12:09.686; INFO; Aura Pluing; 9956; 12096] [AuraCreatorManager][LoadCreatorXml] In
+2026-02-09 19:12:09.686; INFO; Aura Pluing; 9956; 12096] [AuraCreatorManager][LoadCreatorXml] Mutex on
+2026-02-09 19:12:09.686; INFO; Aura Pluing; 9956; 12096] [AuraCreatorManager][LoadCreatorXml] Out and release Mutex
+2026-02-09 19:12:09.686; INFO; Aura Pluing; 9956; 12096] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] Start
+2026-02-09 19:12:09.692; INFO; Aura Pluing; 9956; 12096] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] Get Reg value = Y
+2026-02-09 19:12:09.692; INFO; Aura Pluing; 9956; 12096] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] return true
+2026-02-09 19:12:09.695; INFO; Aura Pluing; 9956; 12096] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] End
+2026-02-09 19:12:09.695; INFO; Aura Pluing; 9956; 12096] [AuraDlg][InitializeAURA] InitializeAURA Out 
+2026-02-09 19:12:09.695; WARNING; Aura Pluing; 9956; 12096] [AuraPlugin][Initial] ROG_ModelName = PRIME B550M-A WIFI II, ModelType = 255
+2026-02-09 19:12:09.695; INFO; Aura Pluing; 9956; 12096] [AudioDeviceClassLog][GetDefaultAudioDevice] Get default audio device from startup/devicechange START
+2026-02-09 19:12:09.699; INFO; Aura Pluing; 9956; 12936] [AuraDlg][InitializeLEDSwitchThreadFunc] start
+2026-02-09 19:12:09.699; INFO; Aura Pluing; 9956; 12936] [AuraDlg][InitializeLEDSwitchThreadFunc] end
+2026-02-09 19:12:09.701; INFO; Aura Pluing; 9956; 12096] [AudioDeviceClassLog][GetDefaultAudioDevice] Default audio device = Sceptre Y27 (NVIDIA High Definition Audio)
+2026-02-09 19:12:09.701; INFO; Aura Pluing; 9956; 12096] [AudioDeviceClass][WheelLEDCheck] In
+2026-02-09 19:12:09.701; INFO; Aura Pluing; 9956; 12096] [AudioDeviceClass][WheelLEDCheck] Out
+2026-02-09 19:12:09.701; WARNING; Aura Pluing; 9956; 12096] [AuraPlugin][Initial] Start MatrixLed MultiDevice SystemMode.
+2026-02-09 19:12:09.701; INFO; Aura Pluing; 9956; 12096] [AuraListener][StartAuraListener] In
+2026-02-09 19:12:09.721; WARNING; Aura Pluing; 9956; 12960] Check old version ASUS KB hotkey ATK Package
+2026-02-09 19:12:09.721; WARNING; Aura Pluing; 9956; 12960] Old version ASUS KB hotkey GetPackageRegPath
+2026-02-09 19:12:09.730; WARNING; Aura Pluing; 9956; 12956] [AuraListener] <ACDC_POWER_SOURCE>
+2026-02-09 19:12:09.734; INFO; Aura Pluing; 9956; 12960] [AuraListener][RegistryHookThread] Find Ambient HAL UWP Startup
+2026-02-09 19:12:09.738; INFO; Aura Pluing; 9956; 12996] [AuraListener][RegistryHookThread] Find Ambient HAL UWP Already Startup
+2026-02-09 19:12:09.738; INFO; Aura Pluing; 9956; 12996] [AuraListener][RegistryHookThread] Force EC mode Apply!
+2026-02-09 19:12:09.738; INFO; Aura Pluing; 9956; 12096] [AuraListener][StartAuraListener] Out
+2026-02-09 19:12:09.738; INFO; Aura Pluing; 9956; 12096] [SocketServer][Start] In
+2026-02-09 19:12:09.739; INFO; Aura Pluing; 9956; 12096] [SocketServer][Start] End
+2026-02-09 19:12:09.739; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Start
+2026-02-09 19:12:09.739; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][RecheckBirthDateEffect] Start
+2026-02-09 19:12:09.739; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][RecheckBirthDateEffect] Check ini_BirthDate : 0 
+2026-02-09 19:12:09.739; ERROR; Aura Pluing; 9956; 12096] [RogEasterEggManager][RecheckBirthDateEffect] ERROR! BirthDate is None or User Logout
+2026-02-09 19:12:09.740; INFO; Aura Pluing; 9956; 12960] Ambient HAL Notify
+2026-02-09 19:12:09.743; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][RecheckBirthDateEffect] End
+2026-02-09 19:12:09.744; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:12:09.744; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Christmas... 
+2026-02-09 19:12:09.749; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Christmas PASS!
+2026-02-09 19:12:09.749; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Christmas... 
+2026-02-09 19:12:09.782; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Christmas PASS!
+2026-02-09 19:12:09.782; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Christmas... 
+2026-02-09 19:12:09.782; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2026-12-21 00-00-00, EndTime: 2026-12-26 23-59-59
+2026-02-09 19:12:09.783; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2026-12-21 00-00-00, EndTime: 2026-12-26 23-59-59
+2026-02-09 19:12:09.787; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Christmas PASS!
+2026-02-09 19:12:09.788; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:12:09.788; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of CountDown... 
+2026-02-09 19:12:09.790; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of CountDown PASS!
+2026-02-09 19:12:09.790; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of CountDown... 
+2026-02-09 19:12:09.820; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of CountDown PASS!
+2026-02-09 19:12:09.820; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of CountDown... 
+2026-02-09 19:12:09.820; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, Raw StartTime: None, EndTime: None
+2026-02-09 19:12:09.821; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, New StartTime: None, EndTime: None
+2026-02-09 19:12:09.821; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Raw Task_StartTime: 2026-12-31 23-59-00
+2026-02-09 19:12:09.821; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] New Task_StartTime: 2026-12-31 23-59-00
+2026-02-09 19:12:09.822; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of CountDown PASS!
+2026-02-09 19:12:09.822; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:12:09.822; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Halloween... 
+2026-02-09 19:12:09.827; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Halloween PASS!
+2026-02-09 19:12:09.827; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Halloween... 
+2026-02-09 19:12:09.860; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Halloween PASS!
+2026-02-09 19:12:09.860; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Halloween... 
+2026-02-09 19:12:09.860; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2026-10-27 00-00-00, EndTime: 2026-11-01 23-59-59
+2026-02-09 19:12:09.861; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2026-10-27 00-00-00, EndTime: 2026-11-01 23-59-59
+2026-02-09 19:12:09.861; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Halloween PASS!
+2026-02-09 19:12:09.862; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:12:09.862; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HappyNewYear... 
+2026-02-09 19:12:09.864; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HappyNewYear PASS!
+2026-02-09 19:12:09.864; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HappyNewYear... 
+2026-02-09 19:12:09.905; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:09.906; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:09.906; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HappyNewYear PASS!
+2026-02-09 19:12:09.906; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HappyNewYear... 
+2026-02-09 19:12:09.906; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2027-01-01 00-00-20, EndTime: 2027-01-03 23-59-59
+2026-02-09 19:12:09.907; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2027-01-01 00-00-20, EndTime: 2027-01-03 23-59-59
+2026-02-09 19:12:09.908; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HappyNewYear PASS!
+2026-02-09 19:12:09.908; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:12:09.908; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HBD_Matrix... 
+2026-02-09 19:12:09.910; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HBD_Matrix PASS!
+2026-02-09 19:12:09.910; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HBD_Matrix... 
+2026-02-09 19:12:09.930; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:09.930; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:09.932; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:09.932; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:09.945; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HBD_Matrix PASS!
+2026-02-09 19:12:09.945; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HBD_Matrix... 
+2026-02-09 19:12:09.945; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, Raw StartTime: None, EndTime: None
+2026-02-09 19:12:09.946; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, New StartTime: None, EndTime: None
+2026-02-09 19:12:09.946; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HBD_Matrix PASS!
+2026-02-09 19:12:09.947; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:12:09.947; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Valentine... 
+2026-02-09 19:12:09.951; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Valentine PASS!
+2026-02-09 19:12:09.951; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Valentine... 
+2026-02-09 19:12:09.979; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Valentine PASS!
+2026-02-09 19:12:09.979; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Valentine... 
+2026-02-09 19:12:09.979; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2026-02-10 00-00-00, EndTime: 2026-02-15 23-59-59
+2026-02-09 19:12:09.980; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2026-02-10 00-00-00, EndTime: 2026-02-15 23-59-59
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Valentine PASS!
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] -----------------------END-----------------------
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][rescanEggAndAddToCollection] End
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][Workaround] Start
+2026-02-09 19:12:09.981; ERROR; Aura Pluing; 9956; 12096] [RogTaskScheduler][TasksQuery] Failed to initialize COM !
+2026-02-09 19:12:09.981; ERROR; Aura Pluing; 9956; 12096] [RogTaskScheduler][TasksDelete] Failed to initialize COM !
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][Workaround] End
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Start
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Enter lock
+2026-02-09 19:12:09.981; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Trigger BY ACS_launch
+2026-02-09 19:12:09.981; WARNING; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Check Festival_Lighting switch => 1
+2026-02-09 19:12:09.981; ERROR; Aura Pluing; 9956; 12096] [RogTaskScheduler][TasksQuery] Failed to initialize COM !
+2026-02-09 19:12:09.981; ERROR; Aura Pluing; 9956; 12096] [RogTaskScheduler][TasksDelete] Failed to initialize COM !
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : Christmas
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch,ACS_launch
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : 2026-12-21 00-00-00, EndTime : 2026-12-26 23-59-59, Task_StartTime : None
+2026-02-09 19:12:09.982; WARNING; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Not in the launch-time interval : Christmas
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : CountDown
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : None
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : None, EndTime : None, Task_StartTime : 2026-12-31 23-59-00
+2026-02-09 19:12:09.982; ERROR; Aura Pluing; 9956; 12096] [RogTaskScheduler][TasksCreate] Failed to initialize COM !
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : HBD_Matrix
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] HBD_Matrix can't trigger by ACS_launch
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : Halloween
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Halloween can't trigger by ACS_launch
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : HappyNewYear
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch,ACS_launch
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : 2027-01-01 00-00-20, EndTime : 2027-01-03 23-59-59, Task_StartTime : None
+2026-02-09 19:12:09.982; WARNING; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Not in the launch-time interval : HappyNewYear
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : Valentine
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch,ACS_launch
+2026-02-09 19:12:09.982; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : 2026-02-10 00-00-00, EndTime : 2026-02-15 23-59-59, Task_StartTime : None
+2026-02-09 19:12:09.983; WARNING; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] Not in the launch-time interval : Valentine
+2026-02-09 19:12:09.983; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:12:09.983; WARNING; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] No matching EXE could be execute!!!
+2026-02-09 19:12:09.983; INFO; Aura Pluing; 9956; 12096] [RogEasterEggManager][activateFestivalsEffect] End
+2026-02-09 19:12:09.983; WARNING; Aura Pluing; 9956; 12096] [AuraPlugin][Initial] End
+2026-02-09 19:12:09.983; INFO; User Session Manager; 9956; 12096] (1177)Aura Pluing into AddChildLibrary OK
+2026-02-09 19:12:10.010; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:10.010; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:10.014; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:10.014; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:10.025; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:10.025; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:10.026; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:10.026; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:10.052; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:10.053; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:10.058; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:10.058; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:10.848; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.848; INFO; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::DoDllFunction GetDllList: Start
+2026-02-09 19:12:10.848; WARNING; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::LogWriteLine GetThirdPartyList: Invalid Handle Value, Error = 0x2
+2026-02-09 19:12:10.848; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.850; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.850; INFO; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::DoDllFunction GetAppData: Start
+2026-02-09 19:12:10.850; INFO; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::LogWriteLine DllLoadLibraryImplement: lib = 
+2026-02-09 19:12:10.851; WARNING; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::LogWriteLine DllLoadLibraryImplement: is not asus sign file. C:\ProgramData\ASUS\GamingCenterLib\
+2026-02-09 19:12:10.851; WARNING; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::DoDllFunction : Load Fail
+2026-02-09 19:12:10.851; ERROR; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::DoDllFunction GetAppData: Fatal Exception - Load Dll Fail
+2026-02-09 19:12:10.851; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.851; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.851; INFO; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::DoUwpFunction GetAllAppData: Start
+2026-02-09 19:12:10.851; INFO; GameBoxPlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.851; WARNING; GameBoxPlugIn; 9956; 5480] AppService is not ready currently.
+2026-02-09 19:12:10.851; INFO; GameBoxPlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.851; WARNING; GameBoxPlugIn; 9956; 5480] class CAEFPluginSample::DoUwpFunction GetAllAppData: Fail
+2026-02-09 19:12:10.851; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.853; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.853; INFO; Aura Pluing; 9956; 5480] [AuraPlugin][ProcessRequest] Command = GetAppProfile
+2026-02-09 19:12:10.854; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.857; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.857; INFO; Aura Pluing; 9956; 5480] [AuraPlugin][ProcessRequest] Command = GetAppProfile
+2026-02-09 19:12:10.857; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.857; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.857; INFO; Aura Pluing; 9956; 5480] [AuraPlugin][ProcessRequest] Command = GetAppProfile
+2026-02-09 19:12:10.857; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.859; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.859; INFO; Aura Pluing; 9956; 5480] [AuraPlugin][ProcessRequest] Command = GetAppProfile
+2026-02-09 19:12:10.859; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.859; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.859; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.859; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.859; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.876; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary Start
+2026-02-09 19:12:10.876; INFO; ScenarioProfilePlugIn; 9956; 5480] CallLibrary End
+2026-02-09 19:12:10.956; INFO; WebSocketClientPlugin; 9956; 14664] PushUpdateWebSocketStatus Update Status: Connect Fail
+2026-02-09 19:12:10.956; WARNING; WebSocketClientPlugin; 9956; 12124] DoConnectWebSocketServer Connect Fail: 29
+2026-02-09 19:12:11.051; WARNING; Aura Pluing; 9956; 12996] [HIDHelp][ForceECMode] Start
+2026-02-09 19:12:11.051; WARNING; Aura Pluing; 9956; 12996] [HIDHelp][ForceECMode] This is not WDL Device, Early return
+2026-02-09 19:12:11.663; ERROR; Aura Pluing; 9956; 12956] [SocketServer][SendAuraMessage] Client is not exist.
+2026-02-09 19:12:11.677; INFO; User Session Manager; 9956; 10216] OnSessionChange Start
+2026-02-09 19:12:11.677; ERROR; Free Up Memory Plugin; 9956; 6924] UserSession:1, OnSessionChange: Event:15
+2026-02-09 19:12:11.677; ERROR; GameLibrary Pluing; 9956; 12100] UserSession:1, OnSessionChange: Event:15
+2026-02-09 19:12:11.677; INFO; User Session Manager; 9956; 10216] OnSessionChange End
+2026-02-09 19:12:11.677; ERROR; AC_FDSPlugIn; 9956; 12092] UserSession:1, OnSessionChange: Event:15
+2026-02-09 19:12:11.677; INFO; ScenarioProfilePlugIn; 9956; 12112] UserSession:1, OnSessionChange: Event:15
+2026-02-09 19:12:11.677; ERROR; WebSocketClientPlugin; 9956; 12088] UserSession:1, OnSessionChange: Event:15
+2026-02-09 19:12:11.699; ERROR; GameBoxPlugIn; 9956; 12084] UserSession:1, OnSessionChange: Event:15
+2026-02-09 19:12:11.699; INFO; ACStore Plugin; 9956; 12076] OnSessionChange(): Type = 15
+2026-02-09 19:12:11.699; ERROR; DeviceServicePlugin; 9956; 12272] [DeviceServicePlugin] UserSession:1, OnSessionChange: Event:15
+2026-02-09 19:12:12.166; INFO; Aura Pluing; 9956; 12956] [AudioDeviceClassLog][GetDefaultAudioDevice] Get default audio device from startup/devicechange START
+2026-02-09 19:12:12.223; INFO; Aura Pluing; 9956; 12956] [AudioDeviceClassLog][GetDefaultAudioDevice] Default audio device = Sceptre Y27 (NVIDIA High Definition Audio)
+2026-02-09 19:12:13.510; INFO; MB_Home; 9956; 12204] [MB_HOME][Initialize] SetupAsusServices.exe Running ,IsASUSSignature = true
+2026-02-09 19:12:13.510; INFO; User Session Manager; 9956; 12204] (4667)MB_Home into AddChildLibrary OK
+2026-02-09 19:12:13.520; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 5
+2026-02-09 19:12:13.520; INFO; User Session Manager; 9956; 10224] Stop Registering
+2026-02-09 19:12:13.520; INFO; User Session Manager; 9956; 10224] Registered Power Setting: {5D3E9A59-E9D5-4B00-A6BD-FF34FF516548}, hPowerNotify: 000001FC63102620
+2026-02-09 19:12:13.520; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 5
+2026-02-09 19:12:13.520; INFO; User Session Manager; 9956; 10216] OnPowerChange Start
+2026-02-09 19:12:13.520; INFO; User Session Manager; 9956; 10216] OnPowerChange dwEventType=32787, lpEventData=000001FC631B47F0
+2026-02-09 19:12:13.520; INFO; User Session Manager; 9956; 10216] OnPowerChange End
+2026-02-09 19:12:13.544; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 5
+2026-02-09 19:12:13.544; INFO; User Session Manager; 9956; 10224] NotifyServiceInitialized Start, isFull:0
+2026-02-09 19:12:13.562; INFO; AEF Core; 9956; 10224] AsusDeviceMonitor is started.
+2026-02-09 19:12:13.567; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,36,00,00,00
+2026-02-09 19:12:13.567; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:54): BkFjdGlvbgUEAAAAAwAAAApEZXZpY2VJbmZvIAAAAAAEVHlwZRAMAAAARABlAHYAaQBjAGUA
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] UWP Loopback count = 1
+2026-02-09 19:12:13.616; INFO; MB_Home; 9956; 10224] CallLibrary Start
+2026-02-09 19:12:13.616; INFO; MB_Home; 9956; 10224] CallLibrary End
+2026-02-09 19:12:13.616; INFO; MB_Home; 9956; 10224] AC UWP Info: isInstalled:True, Version:6.4.7.0, PPRead:True, PPAgreed:True
+2026-02-09 19:12:13.616; INFO; ScenarioProfilePlugIn; 9956; 10224] CallLibrary Start
+2026-02-09 19:12:13.616; INFO; ScenarioProfilePlugIn; 9956; 10224] CallLibrary End
+2026-02-09 19:12:13.616; INFO; ScenarioProfilePlugIn; 9956; 10224] AC UWP Info: isInstalled:True, Version:6.4.7.0, PPRead:True, PPAgreed:True
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] OnEffectivePowerModeChanged Start
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] OnEffectivePowerModeChanged mode=2
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] OnEffectivePowerModeChanged End
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] NotifyServiceInitialized End
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 5
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead Start, Command = 5
+2026-02-09 19:12:13.616; INFO; User Session Manager; 9956; 10224] NotifyServiceInitialized Start, isFull:1
+2026-02-09 19:12:13.616; INFO; GameBoxPlugIn; 9956; 10224] Full Initialized.
+2026-02-09 19:12:13.620; INFO; AEF Core; 9956; 16656] PopDiagnosisRemindToast Begin
+2026-02-09 19:12:13.688; INFO; User Session Manager; 9956; 10224] OnEffectivePowerModeChanged Start
+2026-02-09 19:12:13.688; INFO; User Session Manager; 9956; 10224] OnEffectivePowerModeChanged mode=2
+2026-02-09 19:12:13.688; INFO; User Session Manager; 9956; 10224] OnEffectivePowerModeChanged End
+2026-02-09 19:12:13.688; INFO; User Session Manager; 9956; 10224] NotifyServiceInitialized End
+2026-02-09 19:12:13.688; INFO; User Session Manager; 9956; 10224] UserSessionPipeStreamServer OnRead End, Command = 5
+2026-02-09 19:12:15.745; INFO; Aura Pluing; 9956; 12960] Ambient HAL Notify
+2026-02-09 19:12:15.745; INFO; Aura Pluing; 9956; 12960] Force EC mode trigger by Ambient HAL!
+2026-02-09 19:12:15.745; WARNING; Aura Pluing; 9956; 12960] [HIDHelp][ForceECMode] Start
+2026-02-09 19:12:15.745; WARNING; Aura Pluing; 9956; 12960] [HIDHelp][ForceECMode] This is not WDL Device, Early return
+2026-02-09 19:12:15.746; INFO; Aura Pluing; 9956; 12960] Ambient HAL Notify
+2026-02-09 19:12:17.083; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,57,00,00,00
+2026-02-09 19:12:17.083; INFO; MB_Home; 9956; 16552] OnRLSMessage => 4097:
+2026-02-09 19:12:17.083; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:87): BkFjdGlvbhAGAAAATQBzAGcAB01zZ0luZm8gIgAAAAEwIBsAAAAEVHlwZQUEAAAAARAAAAdtc2dkYXRhEAAAAAAEVHlwZRAMAAAAUgBMAFMAbQBzAGcA
+2026-02-09 19:12:17.084; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,36,00,00,00
+2026-02-09 19:12:17.084; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:54): BkFjdGlvbgUEAAAAAwAAAApEZXZpY2VJbmZvIAAAAAAEVHlwZRAMAAAARABlAHYAaQBjAGUA
+2026-02-09 19:12:17.511; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,2b,01,00,00
+2026-02-09 19:12:17.511; INFO; GameBoxPlugIn; 9956; 16552] OnRLSMessage => 22:{
+    "Version": "1.0.0",
+    "Devices": [
+        {
+            "ProductLine": "PRIME"
+        }
+    ]
+}
+
+2026-02-09 19:12:17.553; INFO; MB_Home; 9956; 16552] OnRLSMessage => 22:{
+    "Version": "1.0.0",
+    "Devices": [
+        {
+            "ProductLine": "PRIME"
+        }
+    ]
+}
+
+2026-02-09 19:12:17.553; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:299): BkFjdGlvbhAGAAAATQBzAGcAB01zZ0luZm8g9gAAAAEwIO8AAAAEVHlwZQUEAAAAFgAAAAdtc2dkYXRhENQAAAB7AAoAIAAgACAAIAAiAFYAZQByAHMAaQBvAG4AIgA6ACAAIgAxAC4AMAAuADAAIgAsAAoAIAAgACAAIAAiAEQAZQB2AGkAYwBlAHMAIgA6ACAAWwAKACAAIAAgACAAIAAgACAAIAB7AAoAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIgBQAHIAbwBkAHUAYwB0AEwAaQBuAGUAIgA6ACAAIgBQAFIASQBNAEUAIgAKACAAIAAgACAAIAAgACAAIAB9AAoAIAAgACAAIABdAAoAfQAKAARUeXBlEAwAAABSAEwAUwBtAHMAZwA=
+2026-02-09 19:12:17.553; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,26,00,00,00
+2026-02-09 19:12:17.553; WARNING; AEF Core; 9956; 16552] Get Asus Device Change Message msg:9, device:0, modelname:, id:
+2026-02-09 19:12:17.553; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:38): BkFjdGlvbgUEAAAACQAAAARUeXBlEAwAAABEAGUAdgBpAGMAZQA=
+2026-02-09 19:12:18.831; INFO; WebSocketClientPlugin; 9956; 12124] DoReconnectWebSocketServer Creating Connecting Thread
+2026-02-09 19:12:18.832; INFO; WebSocketClientPlugin; 9956; 18112] DoConnectWebSocketServer Connect to URI: wss://127.0.0.1:9012
+2026-02-09 19:12:18.941; INFO; WebSocketClientPlugin; 9956; 18136] PushUpdateWebSocketStatus Update Status: Connect Success
+2026-02-09 19:12:18.941; INFO; WebSocketClientPlugin; 9956; 18112] DoConnectWebSocketServer Connect Success: 28
+2026-02-09 19:12:23.797; WARNING; AEF Core; 9956; 12060] onePcakageStatusChecked: True
+2026-02-09 19:12:23.797; WARNING; AEF Core; 9956; 12060] CheckIfNeedOnePackage end
+2026-02-09 19:12:25.206; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=1012a, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:12:25.207; INFO; AC_FDSPlugIn; 9956; 19088] CallLibrary Start
+2026-02-09 19:12:25.207; INFO; AC_FDSPlugIn; 9956; 19088] CallLibrary End
+2026-02-09 19:12:26.554; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][GetDeviceStatus] GetDeviceStatus SUCCESS
+2026-02-09 19:12:26.556; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][GetDeviceStatus] QueryStatusInfo Parsing !
+2026-02-09 19:12:26.556; WARNING; Aura Pluing; 9956; 6816] [AuraServiceHelper][QueryStatusInfo_Iter] CheckMotherboard Device !
+2026-02-09 19:12:26.556; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][GetDeviceStatus] end
+2026-02-09 19:12:26.586; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][GetDeviceCap] GetDeviceCap SUCCESS
+2026-02-09 19:12:26.587; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][GetDeviceCap] QueryCapInfo Parsing !
+2026-02-09 19:12:26.587; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][QueryAllDevice] in
+2026-02-09 19:12:26.589; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][QueryAllDevice] QueryAllDevice SUCCESS
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][QueryAllDevice] QueryAlldeviceInfo Parsing !
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][QueryAllDevice] end
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [AuraServiceHelper][GetDeviceCap] GetDevList SUCCESS
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings] In
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] In
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] RLS Provide MODEL Count : 0
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide TYPE  Count : 2
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 0 : Mainboard_Master (16)
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 1 : AddressableStrip (4096)
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Mainboard_Master (16) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] AddressableStrip (4096) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Every type can be found in the devinfo provided by RLS.
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:26.590; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Creating fake device condition : 0, 1, 1
+2026-02-09 19:12:26.591; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] End
+2026-02-09 19:12:26.591; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] In
+2026-02-09 19:12:26.591; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] End
+2026-02-09 19:12:26.591; INFO; Aura Pluing; 9956; 6816] [ROGAuraInterface][UpdateDeviceOtherSettings] End
+2026-02-09 19:12:26.592; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][GetDeviceListFromLightingService] OBJECT Success
+2026-02-09 19:12:26.598; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][GetDeviceListFromLightingService] from InitializeAURA Start
+2026-02-09 19:12:26.598; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][GetDeviceListFromLightingService] GetDeviceListFromLightingService FunctionKey LOCK from InitializeAURA
+2026-02-09 19:12:26.598; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][GetDeviceListFromLightingService] Already get device or suspend, skip and unlock from InitializeAURA
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings] In
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] In
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] RLS Provide MODEL Count : 0
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide TYPE  Count : 2
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 0 : Mainboard_Master (16)
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 1 : AddressableStrip (4096)
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Mainboard_Master (16) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] AddressableStrip (4096) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Every type can be found in the devinfo provided by RLS.
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:26.598; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Creating fake device condition : 0, 1, 1
+2026-02-09 19:12:26.599; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] End
+2026-02-09 19:12:26.599; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] In
+2026-02-09 19:12:26.599; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] End
+2026-02-09 19:12:26.599; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings] End
+2026-02-09 19:12:27.032; WARNING; Aura Pluing; 9956; 12276] [ROGAuraInterface][GetDeviceListFromLightingService] from GetMatrixLEDDevice End
+2026-02-09 19:12:27.033; WARNING; Aura Pluing; 9956; 12276] [AuraSyncDeviceClass][GetMatrixLEDDevice] UnLock
+2026-02-09 19:12:27.067; INFO; Aura Pluing; 9956; 12876] [AuraDlg][InitializeAURA_LightingServiceActionThreadFunc] ThereUsedToBeMatrix: 0 
+2026-02-09 19:12:27.067; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][GetDeviceListFromLightingService] from GetMatrixLEDDevice Start
+2026-02-09 19:12:27.067; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][GetDeviceListFromLightingService] GetDeviceListFromLightingService FunctionKey LOCK from GetMatrixLEDDevice
+2026-02-09 19:12:27.067; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][GetDeviceListFromLightingService] Already get device or suspend, skip and unlock from GetMatrixLEDDevice
+2026-02-09 19:12:27.067; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings] In
+2026-02-09 19:12:27.067; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] In
+2026-02-09 19:12:27.067; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] RLS Provide MODEL Count : 0
+2026-02-09 19:12:27.067; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide TYPE  Count : 2
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 0 : Mainboard_Master (16)
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 1 : AddressableStrip (4096)
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Mainboard_Master (16) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] AddressableStrip (4096) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Every type can be found in the devinfo provided by RLS.
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:27.068; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Creating fake device condition : 0, 1, 1
+2026-02-09 19:12:27.069; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] End
+2026-02-09 19:12:27.069; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] In
+2026-02-09 19:12:27.069; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] End
+2026-02-09 19:12:27.069; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][UpdateDeviceOtherSettings] End
+2026-02-09 19:12:27.069; INFO; Aura Pluing; 9956; 12276] [AuraSyncDeviceLog][GetMatrixLEDDevice] Set Matrix Attributes done
+2026-02-09 19:12:27.069; WARNING; Aura Pluing; 9956; 12276] [ROGAuraInterface][GetDeviceListFromLightingService] from LSServiceNotifyCallback Start
+2026-02-09 19:12:27.069; WARNING; Aura Pluing; 9956; 12276] [ROGAuraInterface][GetDeviceListFromLightingService] GetDeviceListFromLightingService FunctionKey LOCK from LSServiceNotifyCallback
+2026-02-09 19:12:27.273; WARNING; Aura Pluing; 9956; 12276] [ROGAuraInterface][GetDeviceListFromLightingService] Already get device or suspend, skip and unlock from LSServiceNotifyCallback
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings] In
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] In
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] RLS Provide MODEL Count : 0
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide TYPE  Count : 2
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 0 : Mainboard_Master (16)
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] LS  Provide 1 : AddressableStrip (4096)
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Mainboard_Master (16) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] AddressableStrip (4096) can't be found in the devinfo provided by RLS, push back LS default devinfo.
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Every type can be found in the devinfo provided by RLS.
+2026-02-09 19:12:27.273; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] --------------------
+2026-02-09 19:12:27.274; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] Creating fake device condition : 0, 1, 1
+2026-02-09 19:12:27.274; WARNING; Aura Pluing; 9956; 12876] [AuraSyncDeviceClass][GetMatrixLEDDevice] UnLock
+2026-02-09 19:12:27.275; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_AURA] End
+2026-02-09 19:12:27.275; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] In
+2026-02-09 19:12:27.275; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings_Matrix] End
+2026-02-09 19:12:27.275; INFO; Aura Pluing; 9956; 12276] [ROGAuraInterface][UpdateDeviceOtherSettings] End
+2026-02-09 19:12:27.358; INFO; Aura Pluing; 9956; 12876] [AuraSyncDeviceLog][GetMatrixLEDDevice] Set Matrix Attributes done
+2026-02-09 19:12:27.358; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][SetMatrixScriptToService] Start
+2026-02-09 19:12:27.358; INFO; Aura Pluing; 9956; 12876] [ROGAuraInterface][SetMatrixScriptToService] from MLSMApplyMatrixAll Start FunctionKey Lock
+2026-02-09 19:12:27.358; ERROR; Aura Pluing; 9956; 12876] [ROGAuraInterface][SetMatrixScriptToService] fail to lock the fxk lighting service ctrl lock. Skip this apply.
+2026-02-09 19:12:27.358; ERROR; Aura Pluing; 9956; 12876] [ROGAuraInterface][SetMatrixScriptToService] End with skip apply
+2026-02-09 19:12:27.358; WARNING; Aura Pluing; 9956; 12876] [ROGAuraInterface][ApplyMatrixLED] Device count = 0
+2026-02-09 19:12:27.461; INFO; Aura Pluing; 9956; 12876] [AuraDlg][InitializeAURA_LightingServiceActionThreadFunc] end
+2026-02-09 19:12:30.304; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10160, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:12:30.304; INFO; AC_FDSPlugIn; 9956; 20516] CallLibrary Start
+2026-02-09 19:12:30.304; INFO; AC_FDSPlugIn; 9956; 20516] CallLibrary End
+2026-02-09 19:12:34.406; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:34.406; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:34.409; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:34.409; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:34.412; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:34.412; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:34.413; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:34.413; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:35.552; INFO; GameLibrary Pluing; 9956; 22464] CallLibrary Start
+2026-02-09 19:12:36.559; INFO; WebSocketClientPlugin; 9956; 9412] PushReceiveWebSocketMessage Receiving Message, Receiver: {4DC2157A-9687-45EB-982E-E5328E617509}
+2026-02-09 19:12:36.559; INFO; WebSocketClientPlugin; 9956; 9412] PushReceiveWebSocketMessage Bypassing Message, Hash: 103778281556330168
+2026-02-09 19:12:36.559; INFO; WebSocketClientPlugin; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:36.559; INFO; ScenarioProfilePlugIn; 9956; 9412] ProcessRequest : ReceiveWebSocketMessage
+2026-02-09 19:12:36.559; INFO; WebSocketClientPlugin; 9956; 9492] PushReceiveWebSocketMessage Receiving Message, Receiver: {4A47B00C-D8DA-4178-965B-F62CD40886B1}
+2026-02-09 19:12:36.559; INFO; WebSocketClientPlugin; 9956; 9492] PushReceiveWebSocketMessage Bypassing Message, Hash: 12093011883575769051
+2026-02-09 19:12:36.559; INFO; WebSocketClientPlugin; 9956; 9492] CallLibrary Start
+2026-02-09 19:12:36.559; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:36.560; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:36.560; INFO; WebSocketClientPlugin; 9956; 9492] CallLibrary End
+2026-02-09 19:12:36.560; INFO; WebSocketClientPlugin; 9956; 9492] PushReceiveWebSocketMessage Bypass Success
+2026-02-09 19:12:36.762; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:36.762; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:36.968; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:36.968; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:37.180; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:37.180; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:37.390; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:37.390; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:37.606; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:37.606; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:37.819; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:37.819; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:38.033; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:38.033; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:38.233; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:38.234; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:38.441; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary Start
+2026-02-09 19:12:38.441; INFO; ScenarioProfilePlugIn; 9956; 9412] CallLibrary End
+2026-02-09 19:12:38.658; INFO; ScenarioProfilePlugIn; 9956; 9412] (CLR_SetCacheXml) AppTag : , GUID : , Mode : , ModeKey : , Type : Peripheral
+2026-02-09 19:12:38.676; INFO; WebSocketClientPlugin; 9956; 9412] CallLibrary End
+2026-02-09 19:12:38.676; INFO; WebSocketClientPlugin; 9956; 9412] PushReceiveWebSocketMessage Bypass Success
+2026-02-09 19:12:39.700; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,16,07,00,00
+2026-02-09 19:12:39.700; WARNING; AEF Core; 9956; 16552] Get Asus Device Change Message msg:3, device:16, modelname:PRIME B550M-A WIFI II, id:none
+2026-02-09 19:12:39.700; INFO; Macro Key Plugin; 9956; 16552] OnAsusDeviceChanged => Attached Device - DeviceType=16, DeviceName:PRIME B550M-A WIFI II, DeviceId=none
+2026-02-09 19:12:39.700; INFO; Aura Pluing; 9956; 16552] CallLibrary Start
+2026-02-09 19:12:39.700; INFO; Aura Pluing; 9956; 16552] CallLibrary End
+2026-02-09 19:12:39.730; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] Start
+2026-02-09 19:12:39.763; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] Get Reg value = Y
+2026-02-09 19:12:39.763; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] return true
+2026-02-09 19:12:39.901; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] End
+2026-02-09 19:12:39.901; INFO; GameBoxPlugIn; 9956; 16552] OnAsusDeviceChanged: DeviceName=PRIME B550M-A WIFI II, DeviceType=16
+2026-02-09 19:12:39.901; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:12:39.901; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:12:39.901; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:12:39.911; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:12:39.911; WARNING; GameBoxPlugIn; 9956; 16552] class CAEFPluginSample::LogWriteLine [DevicesQueryHandler] GetRegString RegOpenKeyEx Fail: 0
+2026-02-09 19:12:39.911; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:12:39.911; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:12:39.911; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: Count=1
+2026-02-09 19:12:39.911; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: no contain SN
+2026-02-09 19:12:39.911; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: name=PRIME B550M-A WIFI II, type=16, ppid=240132660301080, sn=
+2026-02-09 19:12:39.912; INFO; ScenarioProfilePlugIn; 9956; 16552] OnAsusDeviceChanged => Attached Device - DeviceType=16, DeviceName:PRIME B550M-A WIFI II, DeviceId=none
+2026-02-09 19:12:39.916; INFO; ScenarioProfilePlugIn; 9956; 16552] OnAsusDeviceChanged => Attached Device - Device(none) not in the cache file, query device current profile
+2026-02-09 19:12:39.916; INFO; ScenarioProfilePlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:12:39.917; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Get Sending Request, Sender: {4DC2157A-9687-45EB-982E-E5328E617509}, Timeout: 500
+2026-02-09 19:12:39.917; INFO; WebSocketClientPlugin; 9956; 16552] DoGenerateWebSocketMessage Retrieve Message from Request Success, Hash: 6906038082256437056
+2026-02-09 19:12:39.917; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageImpl Sending Message
+2026-02-09 19:12:39.917; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageImpl Send Success
+2026-02-09 19:12:39.917; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Waiting Response
+2026-02-09 19:12:40.425; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Waited Response
+2026-02-09 19:12:40.425; WARNING; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Generate XML Message: 1, Send Message: 1, Receive Message: 2
+2026-02-09 19:12:40.425; INFO; ScenarioProfilePlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:12:40.425; INFO; ScenarioProfilePlugIn; 9956; 16552] DoSendWebSocketMessage, Send Result: Success
+2026-02-09 19:12:40.425; INFO; ScenarioProfilePlugIn; 9956; 16552] OnAsusDeviceChanged => Attached Device - Device(none) not in the cache file, update the cache file
+2026-02-09 19:12:40.425; INFO; ScenarioProfilePlugIn; 9956; 16552] (CLR_SetCacheXml) AppTag : PRIME B550M-A WIFI II, GUID : PRIME B550M-A WIFI II, Mode : , ModeKey : , Type : Peripheral
+2026-02-09 19:12:40.426; WARNING; AEF Core; 9956; 16552] Get Asus Device Change Message msg:3, device:4096, modelname:AddressableHeader, id:none
+2026-02-09 19:12:40.426; INFO; Macro Key Plugin; 9956; 16552] OnAsusDeviceChanged => Attached Device - DeviceType=4096, DeviceName:AddressableHeader, DeviceId=none
+2026-02-09 19:12:40.426; INFO; Aura Pluing; 9956; 16552] CallLibrary Start
+2026-02-09 19:12:40.426; INFO; Aura Pluing; 9956; 16552] CallLibrary End
+2026-02-09 19:12:40.427; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] Start
+2026-02-09 19:12:40.429; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] Get Reg value = Y
+2026-02-09 19:12:40.429; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] return true
+2026-02-09 19:12:40.488; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] End
+2026-02-09 19:12:40.488; INFO; ScenarioProfilePlugIn; 9956; 16552] OnAsusDeviceChanged => Attached Device - DeviceType=4096, DeviceName:AddressableHeader, DeviceId=none
+2026-02-09 19:12:40.489; INFO; ScenarioProfilePlugIn; 9956; 16552] OnAsusDeviceChanged => Attached Device - Device(none) not in the cache file, query device current profile
+2026-02-09 19:12:40.489; INFO; ScenarioProfilePlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:12:40.489; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Get Sending Request, Sender: {4DC2157A-9687-45EB-982E-E5328E617509}, Timeout: 500
+2026-02-09 19:12:40.489; INFO; WebSocketClientPlugin; 9956; 16552] DoGenerateWebSocketMessage Retrieve Message from Request Success, Hash: 6906038082256437056
+2026-02-09 19:12:40.489; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageImpl Sending Message
+2026-02-09 19:12:40.489; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageImpl Send Success
+2026-02-09 19:12:40.489; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Waiting Response
+2026-02-09 19:12:40.997; INFO; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Waited Response
+2026-02-09 19:12:40.997; WARNING; WebSocketClientPlugin; 9956; 16552] DoSendWebSocketMessageSync Generate XML Message: 1, Send Message: 1, Receive Message: 2
+2026-02-09 19:12:40.997; INFO; ScenarioProfilePlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:12:40.997; INFO; ScenarioProfilePlugIn; 9956; 16552] DoSendWebSocketMessage, Send Result: Success
+2026-02-09 19:12:40.997; INFO; ScenarioProfilePlugIn; 9956; 16552] OnAsusDeviceChanged => Attached Device - Device(none) not in the cache file, update the cache file
+2026-02-09 19:12:40.998; INFO; ScenarioProfilePlugIn; 9956; 16552] (CLR_SetCacheXml) AppTag : AddressableHeader, GUID : AddressableHeader, Mode : , ModeKey : , Type : Peripheral
+2026-02-09 19:12:40.999; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:1814): BkFjdGlvbgUEAAAAAwAAAApEZXZpY2VJbmZvIOAGAAABMCDaAwAABUJyYW5kEAoAAABQAFIASQBNAEUADkNoZWNrQm94RW5hYmxlEAIAAAAyABJEZXBlbmRlbnRBcHBTdGF0dXMQAgAAADAAC0RldmljZUNvdW50EAIAAAAxAApEZXZpY2VHVUlEEEgAAABFADcAQwA4AEQAQQA3ADYALQBDADkAQgA5AC0ANAAyADkANwAtADgANgA4ADEALQBEAEQAOAA3ADgAMwAzADAAQQBGAEUANwALRGV2aWNlSW5kZXgQAgAAADAADERpYWxvZ1N0cmluZxAcAAAAQwBhAG4AdABVAG4AcwB5AG4AYwBIAGkAbgB0AAtEaXNwbGF5TmFtZRAqAAAAUABSAEkATQBFACAAQgA1ADUAMABNAC0AQQAgAFcASQBGAEkAIABJAEkAFUZpcnN0UGx1Z2luTmVlZFVwZGF0ZRACAAAAMAACSWQQCAAAAG4AbwBuAGUADkluZm9JY29uRW5hYmxlEAIAAAAwAAxMaWdodGluZ01vZGUQFgAAAEQASQBTAEEAQgBMAEUATABJAE4ASwASTGlua1RvRGV2aWNlRW5hYmxlEAIAAAAwABVMb2NhbEZyYW1ld29ya1ZlcnNpb24QDAAAADIALgAwAC4AMQAyABBMb2NhbEh0bWxWZXJzaW9uEA4AAAA0AC4AMAAyAC4AMwAyABNMb2NhbE1haW5TREtWZXJzaW9uEA4AAAAyAC4AMAAxAC4AMgA5AA9Mb2NhbFNES1ZlcnNpb24QDgAAADMALgAwADAALgAzADQADE1vZGVsQXBwSFRNTBACAAAAMAAETmFtZRAqAAAAUABSAEkATQBFACAAQgA1ADUAMABNAC0AQQAgAFcASQBGAEkAIABJAEkAC05lZWRSZXN0YXJ0EAoAAABmAGEAbABzAGUAB1BJRE1vZGUQCAAAAG4AbwBuAGUABFBQSUQQHgAAADIANAAwADEAMwAyADYANgAwADMAMAAxADAAOAAwAA1QYXJ0TnVtYmVyXzkwEB4AAAA5ADAATQBCADEAOQBYADAALQBNADAAQQBBAFkAMAAWU2VydmVyRnJhbWV3b3JrVmVyc2lvbhAKAAAAMgAuADEALgAxABFTZXJ2ZXJIdG1sVmVyc2lvbhAOAAAANQAuADAAMwAuADAANAAUU2VydmVyTWFpblNES1ZlcnNpb24QDgAAADIALgAwADEALgA1ADIAEFNlcnZlclNES1ZlcnNpb24QDgAAADMALgAwADEALgAwADkADlN1cHBvcnRDcmVhdG9yEAoAAABmAGEAbABzAGUABFR5cGUFBAAAABAAAAABMSD4AgAADkNoZWNrQm94RW5hYmxlEAIAAAAxABJEZXBlbmRlbnRBcHBTdGF0dXMQAgAAADAAC0RldmljZUNvdW50EAIAAAAxAApEZXZpY2VHVUlEEEgAAABFADcAQwA4AEQAQQA3ADYALQBDADkAQgA5AC0ANAAyADkANwAtADgANgA4ADEALQBEAEQAOAA3ADgAMwAzADAAQQBGAEUANwALRGV2aWNlSW5kZXgQAgAAADAAC0Rpc3BsYXlOYW1lECoAAABBAGQAZAByAGUAcwBzAGEAYgBsAGUAIABMAEUARAAgAFMAdAByAGkAcAAVRmlyc3RQbHVnaW5OZWVkVXBkYXRlEAIAAAAwAAJJZBAIAAAAbgBvAG4AZQAOSW5mb0ljb25FbmFibGUQAgAAADAADExpZ2h0aW5nTW9kZRAWAAAAUwBVAFAAUABPAFIAVABBAFUAUgBBABJMaW5rVG9EZXZpY2VFbmFibGUQAgAAADAAFUxvY2FsRnJhbWV3b3JrVmVyc2lvbhAOAAAANAAuADIALgAwAC4ANAAQTG9jYWxIdG1sVmVyc2lvbhACAAAAMAATTG9jYWxNYWluU0RLVmVyc2lvbhAOAAAAMgAuADAAMQAuADIAOQAPTG9jYWxTREtWZXJzaW9uEAIAAAAwAAROYW1lECIAAABBAGQAZAByAGUAcwBzAGEAYgBsAGUASABlAGEAZABlAHIAC05lZWRSZXN0YXJ0EAoAAABmAGEAbABzAGUAB1BJRE1vZGUQCAAAAG4AbwBuAGUAFlNlcnZlckZyYW1ld29ya1ZlcnNpb24QDgAAADQALgAyAC4ANAAuADgAEVNlcnZlckh0bWxWZXJzaW9uEAIAAAAwABRTZXJ2ZXJNYWluU0RLVmVyc2lvbhAOAAAAMgAuADAAMQAuADUAMgAQU2VydmVyU0RLVmVyc2lvbhACAAAAMAAOU3VwcG9ydENyZWF0b3IQCgAAAGYAYQBsAHMAZQAEVHlwZQUEAAAAABAAAARUeXBlEAwAAABEAGUAdgBpAGMAZQA=
+2026-02-09 19:12:52.546; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:52.546; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:52.549; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:52.549; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:52.551; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:52.551; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:12:52.552; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:12:52.552; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:13:01.903; INFO; User Session Manager; 9956; 17044] OnEffectivePowerModeChanged Start
+2026-02-09 19:13:01.903; INFO; User Session Manager; 9956; 17044] OnEffectivePowerModeChanged mode=4
+2026-02-09 19:13:01.903; INFO; User Session Manager; 9956; 17044] OnEffectivePowerModeChanged End
+2026-02-09 19:13:02.007; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10568, pid=8180, type=WIN32, path=C:\Program Files\Epic Games\rocketleague\Binaries\Win64\RocketLeague.exe, origin_path=C:\Program Files\Epic Games\rocketleague\Binaries\Win64\RocketLeague.exe
+2026-02-09 19:13:02.049; INFO; AC_FDSPlugIn; 9956; 23228] CallLibrary Start
+2026-02-09 19:13:02.049; INFO; AC_FDSPlugIn; 9956; 23228] CallLibrary End
+2026-02-09 19:13:02.831; ERROR; GameLibrary Pluing; 9956; 22464] DoRequestAppService End, Result: 0xA1000081
+2026-02-09 19:13:02.831; INFO; GameLibrary Pluing; 9956; 22464] CallLibrary End
+2026-02-09 19:13:02.831; INFO; GameLibrary Pluing; 9956; 22464] [GameLibraryPlugin] (IsRegistryChangedNotify) Query AppService: -1593835391
+2026-02-09 19:13:03.027; INFO; User Session Manager; 9956; 17044] OnEffectivePowerModeChanged Start
+2026-02-09 19:13:03.027; INFO; User Session Manager; 9956; 17044] OnEffectivePowerModeChanged mode=2
+2026-02-09 19:13:03.028; INFO; User Session Manager; 9956; 17044] OnEffectivePowerModeChanged End
+2026-02-09 19:13:03.433; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=40260, pid=13232, type=WIN32, path=C:\Program Files (x86)\Steam\steam.exe, origin_path=C:\Program Files (x86)\Steam\steam.exe
+2026-02-09 19:13:03.434; INFO; AC_FDSPlugIn; 9956; 23896] CallLibrary Start
+2026-02-09 19:13:03.434; INFO; AC_FDSPlugIn; 9956; 23896] CallLibrary End
+2026-02-09 19:13:08.807; INFO; Loopback Stream; 9956; 25144] CallLibrary Start
+2026-02-09 19:13:08.824; INFO; GameLibrary Pluing; 9956; 12136] CallLibrary Start
+2026-02-09 19:13:08.914; INFO; Loopback Stream; 9956; 25144] CallLibrary End
+2026-02-09 19:13:08.919; INFO; GameLibrary Pluing; 9956; 12136] CallLibrary End
+2026-02-09 19:13:08.919; INFO; GameLibrary Pluing; 9956; 12136] [GameLibraryPlugin] (GetGameListInitial) IS_FOUND
+2026-02-09 19:13:08.919; INFO; GameLibrary Pluing; 9956; 12136] [GameLibraryPlugin] (GetGameListInitial) 
+2026-02-09 19:13:09.221; INFO; HW Pluing; 9956; 25184] HWPlugin::SendNotificationThrdEx(): Send SendMonitorInfoJson @ USERSESSION.
+2026-02-09 19:13:09.233; INFO; HW Pluing; 9956; 25184] HWPlugin::SendNotificationThrdEx(): Send SendMonitorInfoJson END! @ USERSESSION.
+2026-02-09 19:13:09.776; INFO; Aura Pluing; 9956; 12972] [DataCollection][DailyDataCollection] DataCollection 24hr Trigger data collection !!
+2026-02-09 19:13:09.786; WARNING; Aura Pluing; 9956; 12972] [DataCollection][DailyDataCollection] CreatorVersion = 1.0 
+2026-02-09 19:13:09.786; INFO; Aura Pluing; 9956; 12972] [DataCollection][DailyDataCollection] CreatorVersion is too OLD !!!
+2026-02-09 19:13:10.808; INFO; Aura Pluing; 9956; 12972] [DataCollection][DailyDataCollection] End !!
+2026-02-09 19:13:11.853; INFO; Aura Pluing; 9956; 12956] [AuraListener] ChillDataCollectionTimer !!
+2026-02-09 19:13:11.855; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] Start
+2026-02-09 19:13:11.857; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] Caller : ListenerTimer
+2026-02-09 19:13:11.857; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] Enter lock
+2026-02-09 19:13:11.858; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Start
+2026-02-09 19:13:11.859; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][RecheckBirthDateEffect] Start
+2026-02-09 19:13:11.862; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][RecheckBirthDateEffect] Check ini_BirthDate : 0 
+2026-02-09 19:13:11.862; ERROR; Aura Pluing; 9956; 12956] [RogEasterEggManager][RecheckBirthDateEffect] ERROR! BirthDate is None or User Logout
+2026-02-09 19:13:11.890; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][RecheckBirthDateEffect] End
+2026-02-09 19:13:11.901; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:13:11.901; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Christmas... 
+2026-02-09 19:13:11.919; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Christmas PASS!
+2026-02-09 19:13:11.919; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Christmas... 
+2026-02-09 19:13:11.940; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Christmas PASS!
+2026-02-09 19:13:11.940; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Christmas... 
+2026-02-09 19:13:11.940; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2026-12-21 00-00-00, EndTime: 2026-12-26 23-59-59
+2026-02-09 19:13:11.943; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2026-12-21 00-00-00, EndTime: 2026-12-26 23-59-59
+2026-02-09 19:13:11.955; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Christmas PASS!
+2026-02-09 19:13:11.955; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:13:11.955; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of CountDown... 
+2026-02-09 19:13:11.966; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of CountDown PASS!
+2026-02-09 19:13:11.966; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of CountDown... 
+2026-02-09 19:13:11.982; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of CountDown PASS!
+2026-02-09 19:13:11.982; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of CountDown... 
+2026-02-09 19:13:11.982; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, Raw StartTime: None, EndTime: None
+2026-02-09 19:13:11.996; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, New StartTime: None, EndTime: None
+2026-02-09 19:13:11.996; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Raw Task_StartTime: 2026-12-31 23-59-00
+2026-02-09 19:13:11.996; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] New Task_StartTime: 2026-12-31 23-59-00
+2026-02-09 19:13:11.996; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of CountDown PASS!
+2026-02-09 19:13:11.997; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:13:11.997; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Halloween... 
+2026-02-09 19:13:12.009; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Halloween PASS!
+2026-02-09 19:13:12.009; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Halloween... 
+2026-02-09 19:13:12.026; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Halloween PASS!
+2026-02-09 19:13:12.026; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Halloween... 
+2026-02-09 19:13:12.026; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2026-10-27 00-00-00, EndTime: 2026-11-01 23-59-59
+2026-02-09 19:13:12.026; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2026-10-27 00-00-00, EndTime: 2026-11-01 23-59-59
+2026-02-09 19:13:12.038; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Halloween PASS!
+2026-02-09 19:13:12.038; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:13:12.038; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HappyNewYear... 
+2026-02-09 19:13:12.049; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HappyNewYear PASS!
+2026-02-09 19:13:12.049; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HappyNewYear... 
+2026-02-09 19:13:12.066; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HappyNewYear PASS!
+2026-02-09 19:13:12.066; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HappyNewYear... 
+2026-02-09 19:13:12.066; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2027-01-01 00-00-20, EndTime: 2027-01-03 23-59-59
+2026-02-09 19:13:12.066; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2027-01-01 00-00-20, EndTime: 2027-01-03 23-59-59
+2026-02-09 19:13:12.078; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HappyNewYear PASS!
+2026-02-09 19:13:12.078; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:13:12.078; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HBD_Matrix... 
+2026-02-09 19:13:12.080; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of HBD_Matrix PASS!
+2026-02-09 19:13:12.080; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HBD_Matrix... 
+2026-02-09 19:13:12.096; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of HBD_Matrix PASS!
+2026-02-09 19:13:12.096; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HBD_Matrix... 
+2026-02-09 19:13:12.096; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, Raw StartTime: None, EndTime: None
+2026-02-09 19:13:12.098; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] The time is None, New StartTime: None, EndTime: None
+2026-02-09 19:13:12.098; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of HBD_Matrix PASS!
+2026-02-09 19:13:12.098; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] --------------------Find File--------------------
+2026-02-09 19:13:12.098; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Valentine... 
+2026-02-09 19:13:12.114; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Scanning config ini of Valentine PASS!
+2026-02-09 19:13:12.114; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Valentine... 
+2026-02-09 19:13:12.134; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Checking ASUS Signature of Valentine PASS!
+2026-02-09 19:13:12.134; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Valentine... 
+2026-02-09 19:13:12.134; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Raw StartTime: 2026-02-10 00-00-00, EndTime: 2026-02-15 23-59-59
+2026-02-09 19:13:12.135; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] New StartTime: 2026-02-10 00-00-00, EndTime: 2026-02-15 23-59-59
+2026-02-09 19:13:12.152; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] Adjusting StartTime, EndTime, TaskTime of Valentine PASS!
+2026-02-09 19:13:12.152; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] -----------------------END-----------------------
+2026-02-09 19:13:12.152; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][rescanEggAndAddToCollection] End
+2026-02-09 19:13:12.152; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][Workaround] Start
+2026-02-09 19:13:12.184; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][Workaround] End
+2026-02-09 19:13:12.184; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Start
+2026-02-09 19:13:12.184; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Enter lock
+2026-02-09 19:13:12.184; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Trigger BY SurpriseButton
+2026-02-09 19:13:12.184; WARNING; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Check Festival_Lighting switch => 1
+2026-02-09 19:13:12.186; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:13:12.186; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : Christmas
+2026-02-09 19:13:12.186; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch,ACS_launch
+2026-02-09 19:13:12.186; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : 2026-12-21 00-00-00, EndTime : 2026-12-26 23-59-59, Task_StartTime : None
+2026-02-09 19:13:12.188; WARNING; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Not in the launch-time interval : Christmas
+2026-02-09 19:13:12.188; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:13:12.188; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : CountDown
+2026-02-09 19:13:12.188; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : None
+2026-02-09 19:13:12.188; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : None, EndTime : None, Task_StartTime : 2026-12-31 23-59-00
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : HBD_Matrix
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : None, EndTime : None, Task_StartTime : None
+2026-02-09 19:13:12.228; WARNING; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] StartTime is None: HBD_Matrix
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : Halloween
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : 2026-10-27 00-00-00, EndTime : 2026-11-01 23-59-59, Task_StartTime : None
+2026-02-09 19:13:12.228; WARNING; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Not in the launch-time interval : Halloween
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : HappyNewYear
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch,ACS_launch
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : 2027-01-01 00-00-20, EndTime : 2027-01-03 23-59-59, Task_StartTime : None
+2026-02-09 19:13:12.228; WARNING; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Not in the launch-time interval : HappyNewYear
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Scanning Egg_Exe : Valentine
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 1/5) Config trigger : AC_launch,ACS_launch
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] (Checking 2/5) Config StartTime : 2026-02-10 00-00-00, EndTime : 2026-02-15 23-59-59, Task_StartTime : None
+2026-02-09 19:13:12.228; WARNING; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Not in the launch-time interval : Valentine
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] --------------------
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] Only Setting SurpriseButton, don't Activate EXE!
+2026-02-09 19:13:12.228; INFO; Aura Pluing; 9956; 12956] [RogEasterEggManager][activateFestivalsEffect] End
+2026-02-09 19:13:12.229; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][RecheckBirthDateEffect] Start
+2026-02-09 19:13:12.232; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][RecheckBirthDateEffect] Check ini_BirthDate : 0 
+2026-02-09 19:13:12.233; ERROR; Aura Pluing; 9956; 12956] [ROGDLCManager][RecheckBirthDateEffect] ERROR! BirthDate is None or User Logout
+2026-02-09 19:13:12.261; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][RecheckBirthDateEffect] end
+2026-02-09 19:13:12.263; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Start
+2026-02-09 19:13:12.279; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Language : English
+2026-02-09 19:13:12.347; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of HBD... 
+2026-02-09 19:13:12.367; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of HBD PASS!
+2026-02-09 19:13:12.367; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of HBD... 
+2026-02-09 19:13:12.367; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] The time is None, Raw StartTime: None, EndTime: None
+2026-02-09 19:13:12.368; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] The time is None, New StartTime: None, EndTime: None
+2026-02-09 19:13:12.368; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of HBD PASS!
+2026-02-09 19:13:12.590; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of HW... 
+2026-02-09 19:13:12.625; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of HW PASS!
+2026-02-09 19:13:12.625; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of HW... 
+2026-02-09 19:13:12.625; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Raw StartTime: 2026-10-27 00-00-00, EndTime: 2026-11-01 23-59-59
+2026-02-09 19:13:12.626; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] New StartTime: 2026-10-27 00-00-00, EndTime: 2026-11-01 23-59-59
+2026-02-09 19:13:12.644; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of HW PASS!
+2026-02-09 19:13:12.648; WARNING; Aura Pluing; 9956; 12956] [ROGDLCManager][isValidTimeFrame] Not in the launch-time interval : HW
+2026-02-09 19:13:12.917; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of NY... 
+2026-02-09 19:13:12.966; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of NY PASS!
+2026-02-09 19:13:12.966; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of NY... 
+2026-02-09 19:13:12.966; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Raw StartTime: 2027-01-01 00-00-20, EndTime: 2027-01-03 23-59-59
+2026-02-09 19:13:12.966; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] New StartTime: 2027-01-01 00-00-20, EndTime: 2027-01-03 23-59-59
+2026-02-09 19:13:13.005; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of NY PASS!
+2026-02-09 19:13:13.006; WARNING; Aura Pluing; 9956; 12956] [ROGDLCManager][isValidTimeFrame] Not in the launch-time interval : NY
+2026-02-09 19:13:13.221; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of TMRL... 
+2026-02-09 19:13:13.269; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of TMRL PASS!
+2026-02-09 19:13:13.269; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of TMRL... 
+2026-02-09 19:13:13.269; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Raw StartTime: 2026-07-26 00-00-00, EndTime: 2026-07-31 23-59-59
+2026-02-09 19:13:13.269; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] New StartTime: 2026-07-26 00-00-00, EndTime: 2026-07-31 23-59-59
+2026-02-09 19:13:13.287; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of TMRL PASS!
+2026-02-09 19:13:13.287; WARNING; Aura Pluing; 9956; 12956] [ROGDLCManager][isValidTimeFrame] Not in the launch-time interval : TMRL
+2026-02-09 19:13:13.438; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of VD... 
+2026-02-09 19:13:13.466; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of VD PASS!
+2026-02-09 19:13:13.466; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of VD... 
+2026-02-09 19:13:13.466; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Raw StartTime: 2026-02-10 00-00-20, EndTime: 2026-02-15 23-59-59
+2026-02-09 19:13:13.466; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] New StartTime: 2026-02-10 00-00-20, EndTime: 2026-02-15 23-59-59
+2026-02-09 19:13:13.478; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of VD PASS!
+2026-02-09 19:13:13.479; WARNING; Aura Pluing; 9956; 12956] [ROGDLCManager][isValidTimeFrame] Not in the launch-time interval : VD
+2026-02-09 19:13:13.660; INFO; AEF Core; 9956; 16656] DoQueryIsEnableAllLog Begin
+2026-02-09 19:13:13.668; INFO; AEF Core; 9956; 16656] Armoury Crate Diagnosis log level 0
+2026-02-09 19:13:13.671; INFO; AEF Core; 9956; 16656] Reset AC service log result: 0
+2026-02-09 19:13:13.671; INFO; AEF Core; 9956; 16656] DoQueryIsEnableAllLog End
+2026-02-09 19:13:13.671; ERROR; AEF Core; 9956; 16656] PopDiagnosisRemindToast IsEnableAllLog FALSE
+2026-02-09 19:13:13.671; INFO; AEF Core; 9956; 16656] PopDiagnosisRemindToast End
+2026-02-09 19:13:13.695; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=2046e, pid=20428, type=WIN32, path=C:\Users\Jamin\AppData\Local\Discord\app-1.0.9223\Discord.exe, origin_path=C:\Users\Jamin\AppData\Local\Discord\app-1.0.9223\Discord.exe
+2026-02-09 19:13:13.704; INFO; AC_FDSPlugIn; 9956; 24948] CallLibrary Start
+2026-02-09 19:13:13.704; INFO; AC_FDSPlugIn; 9956; 24948] CallLibrary End
+2026-02-09 19:13:13.778; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of XMAS... 
+2026-02-09 19:13:13.810; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Scanning config ini of XMAS PASS!
+2026-02-09 19:13:13.810; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of XMAS... 
+2026-02-09 19:13:13.810; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Raw StartTime: 2026-12-21 00-00-00, EndTime: 2026-12-26 23-59-59
+2026-02-09 19:13:13.811; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] New StartTime: 2026-12-21 00-00-00, EndTime: 2026-12-26 23-59-59
+2026-02-09 19:13:13.822; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] Adjusting StartTime, EndTime of XMAS PASS!
+2026-02-09 19:13:13.823; WARNING; Aura Pluing; 9956; 12956] [ROGDLCManager][isValidTimeFrame] Not in the launch-time interval : XMAS
+2026-02-09 19:13:13.823; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][ScanContentFolder] End
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][CheckLSEngineEffect] Start
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][CheckLSEngineEffect] UWPID: 4, DLC_EffectName: 
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][CheckLSEngineEffect] LS Engine Effect isn't DLC Content now.
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][CheckLSEngineEffect] End
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] --------------------
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] ShowExpiredDialog   : 0
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] ExpiredEffectName   : 
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] AuraSyncDLCListSize : 0 Permanent Effect
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] --------------------
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] ShowNewBadgeOnSideBar   : 0
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] Unlock
+2026-02-09 19:13:13.831; INFO; Aura Pluing; 9956; 12956] [ROGDLCManager][GetPermanentEffect] End
+2026-02-09 19:13:15.937; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10160, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:13:15.938; INFO; AC_FDSPlugIn; 9956; 25068] CallLibrary Start
+2026-02-09 19:13:15.938; INFO; AC_FDSPlugIn; 9956; 25068] CallLibrary End
+2026-02-09 19:13:18.606; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=3062e, pid=17500, type=WIN32, path=C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe, origin_path=C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe
+2026-02-09 19:13:18.607; INFO; AC_FDSPlugIn; 9956; 25064] CallLibrary Start
+2026-02-09 19:13:18.607; INFO; AC_FDSPlugIn; 9956; 25064] CallLibrary End
+2026-02-09 19:13:19.082; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10160, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:13:19.083; INFO; AC_FDSPlugIn; 9956; 25072] CallLibrary Start
+2026-02-09 19:13:19.083; INFO; AC_FDSPlugIn; 9956; 25072] CallLibrary End
+2026-02-09 19:13:21.360; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=1012a, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:13:21.367; INFO; AC_FDSPlugIn; 9956; 15144] CallLibrary Start
+2026-02-09 19:13:21.367; INFO; AC_FDSPlugIn; 9956; 15144] CallLibrary End
+2026-02-09 19:13:33.662; INFO; User Session Manager; 9956; 10588] OnEffectivePowerModeChanged Start
+2026-02-09 19:13:33.663; INFO; User Session Manager; 9956; 10588] OnEffectivePowerModeChanged mode=4
+2026-02-09 19:13:33.663; INFO; User Session Manager; 9956; 10588] OnEffectivePowerModeChanged End
+2026-02-09 19:13:33.920; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10568, pid=8180, type=WIN32, path=C:\Program Files\Epic Games\rocketleague\Binaries\Win64\RocketLeague.exe, origin_path=C:\Program Files\Epic Games\rocketleague\Binaries\Win64\RocketLeague.exe
+2026-02-09 19:13:33.921; INFO; AC_FDSPlugIn; 9956; 17140] CallLibrary Start
+2026-02-09 19:13:33.921; INFO; AC_FDSPlugIn; 9956; 17140] CallLibrary End
+2026-02-09 19:13:34.250; ERROR; Aura Pluing; 9956; 12956] [SocketServer][SendAuraMessage] Client is not exist.
+2026-02-09 19:13:53.337; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:13:53.337; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:13:58.635; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:13:58.635; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:13:58.635; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:13:58.636; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:13:58.641; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:13:58.641; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:14:00.290; INFO; GameLibrary Pluing; 9956; 24472] CallLibrary Start
+2026-02-09 19:14:28.110; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,17,04,00,00
+2026-02-09 19:14:28.110; WARNING; AEF Core; 9956; 16552] Get Asus Device Change Message msg:7, device:16, modelname:PRIME B550M-A WIFI II, id:none
+2026-02-09 19:14:28.110; INFO; Macro Key Plugin; 9956; 16552] OnAsusDeviceChanged : Device Update - DeviceType=16, DeviceName:PRIME B550M-A WIFI II, DeviceId=none
+2026-02-09 19:14:28.129; INFO; Aura Pluing; 9956; 16552] CallLibrary Start
+2026-02-09 19:14:28.129; INFO; Aura Pluing; 9956; 16552] CallLibrary End
+2026-02-09 19:14:28.153; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] Start
+2026-02-09 19:14:28.234; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] Get Reg value = Y
+2026-02-09 19:14:28.234; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] return true
+2026-02-09 19:14:28.316; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] End
+2026-02-09 19:14:28.336; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] Get Reg value = Y
+2026-02-09 19:14:28.336; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] return true
+2026-02-09 19:14:28.392; ERROR; Aura Pluing; 9956; 16552] [SocketServer][SendAuraMessage] Client is not exist.
+2026-02-09 19:14:28.394; INFO; GameBoxPlugIn; 9956; 16552] OnAsusDeviceChanged: DeviceName=PRIME B550M-A WIFI II, DeviceType=16
+2026-02-09 19:14:28.394; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:14:28.395; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:14:28.395; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:14:28.402; WARNING; GameBoxPlugIn; 9956; 16552] class CAEFPluginSample::LogWriteLine [DevicesQueryHandler] GetRegString RegOpenKeyEx Fail: 0
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary Start
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] CallLibrary End
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: Count=2
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: no contain SN
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: name=PRIME B550M-A WIFI II, type=16, ppid=240132660301080, sn=
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: no contain PPID
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: no contain SN
+2026-02-09 19:14:28.402; INFO; GameBoxPlugIn; 9956; 16552] GetAsusDeviceList: name=AddressableHeader, type=4096, ppid=, sn=
+2026-02-09 19:14:28.402; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:1047): BkFjdGlvbgUEAAAABwAAAApEZXZpY2VJbmZvIOEDAAABMSDaAwAABUJyYW5kEAoAAABQAFIASQBNAEUADkNoZWNrQm94RW5hYmxlEAIAAAAyABJEZXBlbmRlbnRBcHBTdGF0dXMQAgAAADAAC0RldmljZUNvdW50EAIAAAAxAApEZXZpY2VHVUlEEEgAAABFADcAQwA4AEQAQQA3ADYALQBDADkAQgA5AC0ANAAyADkANwAtADgANgA4ADEALQBEAEQAOAA3ADgAMwAzADAAQQBGAEUANwALRGV2aWNlSW5kZXgQAgAAADAADERpYWxvZ1N0cmluZxAcAAAAQwBhAG4AdABVAG4AcwB5AG4AYwBIAGkAbgB0AAtEaXNwbGF5TmFtZRAqAAAAUABSAEkATQBFACAAQgA1ADUAMABNAC0AQQAgAFcASQBGAEkAIABJAEkAFUZpcnN0UGx1Z2luTmVlZFVwZGF0ZRACAAAAMAACSWQQCAAAAG4AbwBuAGUADkluZm9JY29uRW5hYmxlEAIAAAAwAAxMaWdodGluZ01vZGUQFgAAAEQASQBTAEEAQgBMAEUATABJAE4ASwASTGlua1RvRGV2aWNlRW5hYmxlEAIAAAAwABVMb2NhbEZyYW1ld29ya1ZlcnNpb24QDAAAADIALgAwAC4AMQAyABBMb2NhbEh0bWxWZXJzaW9uEA4AAAA0AC4AMAAyAC4AMwAyABNMb2NhbE1haW5TREtWZXJzaW9uEA4AAAAyAC4AMAAxAC4AMgA5AA9Mb2NhbFNES1ZlcnNpb24QDgAAADMALgAwADAALgAzADQADE1vZGVsQXBwSFRNTBACAAAAMAAETmFtZRAqAAAAUABSAEkATQBFACAAQgA1ADUAMABNAC0AQQAgAFcASQBGAEkAIABJAEkAC05lZWRSZXN0YXJ0EAoAAABmAGEAbABzAGUAB1BJRE1vZGUQCAAAAG4AbwBuAGUABFBQSUQQHgAAADIANAAwADEAMwAyADYANgAwADMAMAAxADAAOAAwAA1QYXJ0TnVtYmVyXzkwEB4AAAA5ADAATQBCADEAOQBYADAALQBNADAAQQBBAFkAMAAWU2VydmVyRnJhbWV3b3JrVmVyc2lvbhAKAAAAMgAuADEALgAxABFTZXJ2ZXJIdG1sVmVyc2lvbhAOAAAANQAuADAAMwAuADAANAAUU2VydmVyTWFpblNES1ZlcnNpb24QDgAAADIALgAwADEALgA1ADIAEFNlcnZlclNES1ZlcnNpb24QDgAAADMALgAwADEALgAwADkADlN1cHBvcnRDcmVhdG9yEAoAAABmAGEAbABzAGUABFR5cGUFBAAAABAAAAAEVHlwZRAMAAAARABlAHYAaQBjAGUA
+2026-02-09 19:14:28.402; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Header(read:8):23,02,01,03,35,03,00,00
+2026-02-09 19:14:28.402; WARNING; AEF Core; 9956; 16552] Get Asus Device Change Message msg:7, device:4096, modelname:AddressableHeader, id:none
+2026-02-09 19:14:28.402; INFO; Macro Key Plugin; 9956; 16552] OnAsusDeviceChanged : Device Update - DeviceType=4096, DeviceName:AddressableHeader, DeviceId=none
+2026-02-09 19:14:28.403; INFO; Aura Pluing; 9956; 16552] CallLibrary Start
+2026-02-09 19:14:28.403; INFO; Aura Pluing; 9956; 16552] CallLibrary End
+2026-02-09 19:14:28.403; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] Start
+2026-02-09 19:14:28.405; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] Get Reg value = Y
+2026-02-09 19:14:28.405; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] return true
+2026-02-09 19:14:28.458; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][Initialize_AuraSyncAndEC_Mode_List] End
+2026-02-09 19:14:28.459; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] Get Reg value = Y
+2026-02-09 19:14:28.459; INFO; Aura Pluing; 9956; 16552] [ROGProductInfoManager][IsLSSupportNewCPUTemperature] return true
+2026-02-09 19:14:28.478; ERROR; Aura Pluing; 9956; 16552] [SocketServer][SendAuraMessage] Client is not exist.
+2026-02-09 19:14:28.478; WARNING; AEF Core; 9956; 16552] (AsusDeviceMonitor)(RLSPDebug) - Content(read:821): BkFjdGlvbgUEAAAABwAAAApEZXZpY2VJbmZvIP8CAAABMCD4AgAADkNoZWNrQm94RW5hYmxlEAIAAAAxABJEZXBlbmRlbnRBcHBTdGF0dXMQAgAAADAAC0RldmljZUNvdW50EAIAAAAxAApEZXZpY2VHVUlEEEgAAABFADcAQwA4AEQAQQA3ADYALQBDADkAQgA5AC0ANAAyADkANwAtADgANgA4ADEALQBEAEQAOAA3ADgAMwAzADAAQQBGAEUANwALRGV2aWNlSW5kZXgQAgAAADAAC0Rpc3BsYXlOYW1lECoAAABBAGQAZAByAGUAcwBzAGEAYgBsAGUAIABMAEUARAAgAFMAdAByAGkAcAAVRmlyc3RQbHVnaW5OZWVkVXBkYXRlEAIAAAAwAAJJZBAIAAAAbgBvAG4AZQAOSW5mb0ljb25FbmFibGUQAgAAADAADExpZ2h0aW5nTW9kZRAWAAAAUwBVAFAAUABPAFIAVABBAFUAUgBBABJMaW5rVG9EZXZpY2VFbmFibGUQAgAAADAAFUxvY2FsRnJhbWV3b3JrVmVyc2lvbhAOAAAANAAuADIALgAwAC4ANAAQTG9jYWxIdG1sVmVyc2lvbhACAAAAMAATTG9jYWxNYWluU0RLVmVyc2lvbhAOAAAAMgAuADAAMQAuADIAOQAPTG9jYWxTREtWZXJzaW9uEAIAAAAwAAROYW1lECIAAABBAGQAZAByAGUAcwBzAGEAYgBsAGUASABlAGEAZABlAHIAC05lZWRSZXN0YXJ0EAoAAABmAGEAbABzAGUAB1BJRE1vZGUQCAAAAG4AbwBuAGUAFlNlcnZlckZyYW1ld29ya1ZlcnNpb24QDgAAADQALgAyAC4ANAAuADgAEVNlcnZlckh0bWxWZXJzaW9uEAIAAAAwABRTZXJ2ZXJNYWluU0RLVmVyc2lvbhAOAAAAMgAuADAAMQAuADUAMgAQU2VydmVyU0RLVmVyc2lvbhACAAAAMAAOU3VwcG9ydENyZWF0b3IQCgAAAGYAYQBsAHMAZQAEVHlwZQUEAAAAABAAAARUeXBlEAwAAABEAGUAdgBpAGMAZQA=
+2026-02-09 19:14:30.163; ERROR; Aura Pluing; 9956; 12956] [SocketServer][SendAuraMessage] Client is not exist.
+2026-02-09 19:14:30.852; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged Start
+2026-02-09 19:14:30.852; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged mode=2
+2026-02-09 19:14:30.852; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged End
+2026-02-09 19:14:31.330; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10148, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:14:31.332; INFO; AC_FDSPlugIn; 9956; 18200] CallLibrary Start
+2026-02-09 19:14:31.332; INFO; AC_FDSPlugIn; 9956; 18200] CallLibrary End
+2026-02-09 19:14:31.485; INFO; User Session Manager; 9956; 10216] OnRegisteredWindowMessage Start
+2026-02-09 19:14:31.485; INFO; User Session Manager; 9956; 10216] OnRegisteredWindowMessage End
+2026-02-09 19:14:32.028; INFO; User Session Manager; 9956; 10216] OnRegisteredWindowMessage Start
+2026-02-09 19:14:32.028; INFO; User Session Manager; 9956; 10216] OnRegisteredWindowMessage End
+2026-02-09 19:14:32.780; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged Start
+2026-02-09 19:14:32.780; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged mode=4
+2026-02-09 19:14:32.780; INFO; User Session Manager; 9956; 10220] OnEffectivePowerModeChanged End
+2026-02-09 19:14:33.088; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10568, pid=8180, type=WIN32, path=C:\Program Files\Epic Games\rocketleague\Binaries\Win64\RocketLeague.exe, origin_path=C:\Program Files\Epic Games\rocketleague\Binaries\Win64\RocketLeague.exe
+2026-02-09 19:14:33.089; INFO; AC_FDSPlugIn; 9956; 8056] CallLibrary Start
+2026-02-09 19:14:33.089; INFO; AC_FDSPlugIn; 9956; 8056] CallLibrary End
+2026-02-09 19:14:33.263; ERROR; Aura Pluing; 9956; 12956] [SocketServer][SendAuraMessage] Client is not exist.
+2026-02-09 19:14:40.904; INFO; GameLibrary Pluing; 9956; 24472] CallLibrary End
+2026-02-09 19:14:40.904; INFO; GameLibrary Pluing; 9956; 24472] [GameLibraryPlugin] (IsRegistryChangedNotify) Query AppService: 0
+2026-02-09 19:17:08.650; INFO; Loopback Stream; 9956; 4564] CallLibrary Start
+2026-02-09 19:17:08.650; INFO; Loopback Stream; 9956; 4564] CallLibrary End
+2026-02-09 19:17:08.815; CRITICAL; AEF Core; 9956; 12056] Ready to notify keep alive: ModelName=PRIME B550M-A WIFI II, DisplayName=ARMOURY CRATE Lite Service, DisplayVersion=5.9.14, DeviceGuid=30E7B49738F143B48984F515D085643D GmTime=2026-02-10 01:17:08
+2026-02-09 19:17:08.815; INFO; AEF Core; 9956; 12056] Now:2026-02-09 19:17:08
+2026-02-09 19:17:08.828; INFO; AEF Core; 9956; 12056] CheckKeepAliveTime:2026-02-07 14:14:12
+2026-02-09 19:17:38.652; INFO; Loopback Stream; 9956; 26752] CallLibrary Start
+2026-02-09 19:17:38.652; INFO; Loopback Stream; 9956; 26752] CallLibrary End
+2026-02-09 19:18:08.661; INFO; Loopback Stream; 9956; 27616] CallLibrary Start
+2026-02-09 19:18:08.661; INFO; Loopback Stream; 9956; 27616] CallLibrary End
+2026-02-09 19:18:38.662; INFO; Loopback Stream; 9956; 27316] CallLibrary Start
+2026-02-09 19:18:38.662; INFO; Loopback Stream; 9956; 27316] CallLibrary End
+2026-02-09 19:19:08.672; INFO; Loopback Stream; 9956; 18924] CallLibrary Start
+2026-02-09 19:19:08.672; INFO; Loopback Stream; 9956; 18924] CallLibrary End
+2026-02-09 19:19:38.675; INFO; Loopback Stream; 9956; 13484] CallLibrary Start
+2026-02-09 19:19:38.675; INFO; Loopback Stream; 9956; 13484] CallLibrary End
+2026-02-09 19:20:08.688; INFO; Loopback Stream; 9956; 27296] CallLibrary Start
+2026-02-09 19:20:08.688; INFO; Loopback Stream; 9956; 27296] CallLibrary End
+2026-02-09 19:20:38.700; INFO; Loopback Stream; 9956; 24172] CallLibrary Start
+2026-02-09 19:20:38.700; INFO; Loopback Stream; 9956; 24172] CallLibrary End
+2026-02-09 19:21:02.212; INFO; GameLibrary Pluing; 9956; 18048] CallLibrary Start
+2026-02-09 19:21:08.708; INFO; Loopback Stream; 9956; 6344] CallLibrary Start
+2026-02-09 19:21:08.708; INFO; Loopback Stream; 9956; 6344] CallLibrary End
+2026-02-09 19:21:11.702; INFO; GameLibrary Pluing; 9956; 18048] CallLibrary End
+2026-02-09 19:21:11.702; INFO; GameLibrary Pluing; 9956; 18048] [GameLibraryPlugin] (IsRegistryChangedNotify) Query AppService: 0
+2026-02-09 19:21:38.723; INFO; Loopback Stream; 9956; 27268] CallLibrary Start
+2026-02-09 19:21:38.723; INFO; Loopback Stream; 9956; 27268] CallLibrary End
+2026-02-09 19:22:03.102; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:03.102; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:03.105; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:03.105; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:03.115; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:03.115; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:03.117; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:03.117; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:03.120; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:03.120; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.144; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.144; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.155; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.155; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.156; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.156; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.157; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.157; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.165; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.165; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.170; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.170; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.171; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.172; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.174; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.174; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.176; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.176; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.179; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.179; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.182; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.182; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.184; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.184; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.186; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.186; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.189; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.189; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.191; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.191; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.194; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.194; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.196; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.196; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.202; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.203; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.205; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.205; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.207; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.207; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.211; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.211; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.214; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.214; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.216; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.216; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.219; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.219; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.221; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.221; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.225; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.225; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.227; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.227; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:04.230; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:22:04.230; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:22:08.547; INFO; Loopback Stream; 9956; 6812] CallLibrary Start
+2026-02-09 19:22:08.548; INFO; Loopback Stream; 9956; 6812] CallLibrary End
+2026-02-09 19:22:08.728; INFO; Loopback Stream; 9956; 17808] CallLibrary Start
+2026-02-09 19:22:08.728; INFO; Loopback Stream; 9956; 17808] CallLibrary End
+2026-02-09 19:22:08.931; INFO; GameBoxPlugIn; 9956; 11532] CallLibrary Start
+2026-02-09 19:22:08.975; INFO; GameBoxPlugIn; 9956; 11532] CallLibrary End
+2026-02-09 19:22:08.975; INFO; GameBoxPlugIn; 9956; 11532] DoPromotion : S_OK
+2026-02-09 19:22:13.536; INFO; Loopback Stream; 9956; 21212] CallLibrary Start
+2026-02-09 19:22:13.577; INFO; Loopback Stream; 9956; 21212] CallLibrary End
+2026-02-09 19:22:13.596; INFO; Loopback Stream; 9956; 13136] CallLibrary Start
+2026-02-09 19:22:13.626; INFO; GameBoxPlugIn; 9956; 22992] CallLibrary Start
+2026-02-09 19:22:13.638; INFO; Loopback Stream; 9956; 13136] CallLibrary End
+2026-02-09 19:22:13.657; INFO; Loopback Stream; 9956; 9644] CallLibrary Start
+2026-02-09 19:22:13.670; INFO; GameBoxPlugIn; 9956; 22992] CallLibrary End
+2026-02-09 19:22:13.670; INFO; GameBoxPlugIn; 9956; 22992] DoPromotion : S_OK
+2026-02-09 19:22:13.670; INFO; GameBoxPlugIn; 9956; 22988] CallLibrary Start
+2026-02-09 19:22:13.699; INFO; Loopback Stream; 9956; 9644] CallLibrary End
+2026-02-09 19:22:13.712; INFO; GameBoxPlugIn; 9956; 22988] CallLibrary End
+2026-02-09 19:22:13.712; INFO; GameBoxPlugIn; 9956; 22988] DoPromotion : S_OK
+2026-02-09 19:22:38.736; INFO; Loopback Stream; 9956; 23976] CallLibrary Start
+2026-02-09 19:22:38.736; INFO; Loopback Stream; 9956; 23976] CallLibrary End
+2026-02-09 19:23:08.749; INFO; Loopback Stream; 9956; 26692] CallLibrary Start
+2026-02-09 19:23:08.749; INFO; Loopback Stream; 9956; 26692] CallLibrary End
+2026-02-09 19:23:38.761; INFO; Loopback Stream; 9956; 21568] CallLibrary Start
+2026-02-09 19:23:38.761; INFO; Loopback Stream; 9956; 21568] CallLibrary End
+2026-02-09 19:24:08.768; INFO; Loopback Stream; 9956; 5980] CallLibrary Start
+2026-02-09 19:24:08.768; INFO; Loopback Stream; 9956; 5980] CallLibrary End
+2026-02-09 19:24:38.771; INFO; Loopback Stream; 9956; 8332] CallLibrary Start
+2026-02-09 19:24:38.771; INFO; Loopback Stream; 9956; 8332] CallLibrary End
+2026-02-09 19:25:08.784; INFO; Loopback Stream; 9956; 23484] CallLibrary Start
+2026-02-09 19:25:08.784; INFO; Loopback Stream; 9956; 23484] CallLibrary End
+2026-02-09 19:25:38.797; INFO; Loopback Stream; 9956; 18256] CallLibrary Start
+2026-02-09 19:25:38.797; INFO; Loopback Stream; 9956; 18256] CallLibrary End
+2026-02-09 19:26:08.806; INFO; Loopback Stream; 9956; 18068] CallLibrary Start
+2026-02-09 19:26:08.806; INFO; Loopback Stream; 9956; 18068] CallLibrary End
+2026-02-09 19:26:38.813; INFO; Loopback Stream; 9956; 17812] CallLibrary Start
+2026-02-09 19:26:38.813; INFO; Loopback Stream; 9956; 17812] CallLibrary End
+2026-02-09 19:27:08.821; INFO; Loopback Stream; 9956; 1392] CallLibrary Start
+2026-02-09 19:27:08.821; INFO; Loopback Stream; 9956; 1392] CallLibrary End
+2026-02-09 19:27:38.823; INFO; Loopback Stream; 9956; 23752] CallLibrary Start
+2026-02-09 19:27:38.823; INFO; Loopback Stream; 9956; 23752] CallLibrary End
+2026-02-09 19:28:08.826; INFO; Loopback Stream; 9956; 24236] CallLibrary Start
+2026-02-09 19:28:08.826; INFO; Loopback Stream; 9956; 24236] CallLibrary End
+2026-02-09 19:28:38.828; INFO; Loopback Stream; 9956; 26632] CallLibrary Start
+2026-02-09 19:28:38.828; INFO; Loopback Stream; 9956; 26632] CallLibrary End
+2026-02-09 19:29:08.843; INFO; Loopback Stream; 9956; 6540] CallLibrary Start
+2026-02-09 19:29:08.843; INFO; Loopback Stream; 9956; 6540] CallLibrary End
+2026-02-09 19:29:38.844; INFO; Loopback Stream; 9956; 15116] CallLibrary Start
+2026-02-09 19:29:38.844; INFO; Loopback Stream; 9956; 15116] CallLibrary End
+2026-02-09 19:30:08.849; INFO; Loopback Stream; 9956; 3492] CallLibrary Start
+2026-02-09 19:30:08.849; INFO; Loopback Stream; 9956; 3492] CallLibrary End
+2026-02-09 19:30:33.038; INFO; Aura Pluing; 9956; 12956] [AudioDeviceClassLog][GetDefaultAudioDevice] Get default audio device from startup/devicechange START
+2026-02-09 19:30:33.061; INFO; Aura Pluing; 9956; 12956] [AudioDeviceClassLog][GetDefaultAudioDevice] Default audio device = Sceptre Y27 (NVIDIA High Definition Audio)
+2026-02-09 19:30:38.859; INFO; Loopback Stream; 9956; 7528] CallLibrary Start
+2026-02-09 19:30:38.859; INFO; Loopback Stream; 9956; 7528] CallLibrary End
+2026-02-09 19:31:08.865; INFO; Loopback Stream; 9956; 11356] CallLibrary Start
+2026-02-09 19:31:08.865; INFO; Loopback Stream; 9956; 11356] CallLibrary End
+2026-02-09 19:31:38.875; INFO; Loopback Stream; 9956; 10988] CallLibrary Start
+2026-02-09 19:31:38.875; INFO; Loopback Stream; 9956; 10988] CallLibrary End
+2026-02-09 19:32:08.888; INFO; Loopback Stream; 9956; 4920] CallLibrary Start
+2026-02-09 19:32:08.888; INFO; Loopback Stream; 9956; 4920] CallLibrary End
+2026-02-09 19:32:38.892; INFO; Loopback Stream; 9956; 8548] CallLibrary Start
+2026-02-09 19:32:38.892; INFO; Loopback Stream; 9956; 8548] CallLibrary End
+2026-02-09 19:33:08.894; INFO; Loopback Stream; 9956; 23372] CallLibrary Start
+2026-02-09 19:33:08.894; INFO; Loopback Stream; 9956; 23372] CallLibrary End
+2026-02-09 19:33:38.898; INFO; Loopback Stream; 9956; 17616] CallLibrary Start
+2026-02-09 19:33:38.898; INFO; Loopback Stream; 9956; 17616] CallLibrary End
+2026-02-09 19:34:08.904; INFO; Loopback Stream; 9956; 26948] CallLibrary Start
+2026-02-09 19:34:08.904; INFO; Loopback Stream; 9956; 26948] CallLibrary End
+2026-02-09 19:34:38.912; INFO; Loopback Stream; 9956; 1560] CallLibrary Start
+2026-02-09 19:34:38.912; INFO; Loopback Stream; 9956; 1560] CallLibrary End
+2026-02-09 19:35:08.922; INFO; Loopback Stream; 9956; 8444] CallLibrary Start
+2026-02-09 19:35:08.922; INFO; Loopback Stream; 9956; 8444] CallLibrary End
+2026-02-09 19:35:38.925; INFO; Loopback Stream; 9956; 8108] CallLibrary Start
+2026-02-09 19:35:38.925; INFO; Loopback Stream; 9956; 8108] CallLibrary End
+2026-02-09 19:36:08.928; INFO; Loopback Stream; 9956; 3968] CallLibrary Start
+2026-02-09 19:36:08.928; INFO; Loopback Stream; 9956; 3968] CallLibrary End
+2026-02-09 19:36:38.940; INFO; Loopback Stream; 9956; 22336] CallLibrary Start
+2026-02-09 19:36:38.940; INFO; Loopback Stream; 9956; 22336] CallLibrary End
+2026-02-09 19:37:04.354; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:37:04.354; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:37:04.358; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:37:04.358; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:37:04.360; INFO; User Session Manager; 9956; 10216] OnDeviceChange Start
+2026-02-09 19:37:04.360; INFO; User Session Manager; 9956; 10216] OnDeviceChange End
+2026-02-09 19:37:08.948; INFO; Loopback Stream; 9956; 5152] CallLibrary Start
+2026-02-09 19:37:08.948; INFO; Loopback Stream; 9956; 5152] CallLibrary End
+2026-02-09 19:37:11.493; ERROR; Aura Pluing; 9956; 12956] [SocketServer][SendAuraMessage] Client is not exist.
+2026-02-09 19:37:11.966; INFO; User Session Manager; 9956; 25048] OnEffectivePowerModeChanged Start
+2026-02-09 19:37:11.966; INFO; User Session Manager; 9956; 25048] OnEffectivePowerModeChanged mode=2
+2026-02-09 19:37:11.966; INFO; User Session Manager; 9956; 25048] OnEffectivePowerModeChanged End
+2026-02-09 19:37:12.384; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=1012a, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:37:12.385; INFO; AC_FDSPlugIn; 9956; 26656] CallLibrary Start
+2026-02-09 19:37:12.385; INFO; AC_FDSPlugIn; 9956; 26656] CallLibrary End
+2026-02-09 19:37:13.706; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10218, pid=11016, type=UWP, path=MicrosoftWindows.Client.CBS_cw5n1h2txyewy!CortanaUIFullTrustApp, origin_path=C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+2026-02-09 19:37:13.706; INFO; AC_FDSPlugIn; 9956; 24532] CallLibrary Start
+2026-02-09 19:37:13.706; INFO; AC_FDSPlugIn; 9956; 24532] CallLibrary End
+2026-02-09 19:37:15.349; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10160, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:37:15.349; INFO; AC_FDSPlugIn; 9956; 23968] CallLibrary Start
+2026-02-09 19:37:15.349; INFO; AC_FDSPlugIn; 9956; 23968] CallLibrary End
+2026-02-09 19:37:16.182; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=1012a, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 19:37:16.182; INFO; AC_FDSPlugIn; 9956; 1364] CallLibrary Start
+2026-02-09 19:37:16.182; INFO; AC_FDSPlugIn; 9956; 1364] CallLibrary End
+2026-02-09 19:37:17.226; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 19:37:17.226; INFO; AC_FDSPlugIn; 9956; 18128] CallLibrary Start
+2026-02-09 19:37:17.226; INFO; AC_FDSPlugIn; 9956; 18128] CallLibrary End
+2026-02-09 19:37:38.954; INFO; Loopback Stream; 9956; 26016] CallLibrary Start
+2026-02-09 19:37:38.954; INFO; Loopback Stream; 9956; 26016] CallLibrary End
+2026-02-09 19:38:08.969; INFO; Loopback Stream; 9956; 23692] CallLibrary Start
+2026-02-09 19:38:08.969; INFO; Loopback Stream; 9956; 23692] CallLibrary End
+2026-02-09 19:38:38.971; INFO; Loopback Stream; 9956; 21460] CallLibrary Start
+2026-02-09 19:38:38.971; INFO; Loopback Stream; 9956; 21460] CallLibrary End
+2026-02-09 19:39:08.983; INFO; Loopback Stream; 9956; 14316] CallLibrary Start
+2026-02-09 19:39:08.983; INFO; Loopback Stream; 9956; 14316] CallLibrary End
+2026-02-09 19:39:38.994; INFO; Loopback Stream; 9956; 23104] CallLibrary Start
+2026-02-09 19:39:38.994; INFO; Loopback Stream; 9956; 23104] CallLibrary End
+2026-02-09 19:40:08.999; INFO; Loopback Stream; 9956; 7316] CallLibrary Start
+2026-02-09 19:40:09.000; INFO; Loopback Stream; 9956; 7316] CallLibrary End
+2026-02-09 19:40:39.001; INFO; Loopback Stream; 9956; 23144] CallLibrary Start
+2026-02-09 19:40:39.001; INFO; Loopback Stream; 9956; 23144] CallLibrary End
+2026-02-09 19:41:09.013; INFO; Loopback Stream; 9956; 5744] CallLibrary Start
+2026-02-09 19:41:09.013; INFO; Loopback Stream; 9956; 5744] CallLibrary End
+2026-02-09 19:41:39.022; INFO; Loopback Stream; 9956; 3800] CallLibrary Start
+2026-02-09 19:41:39.022; INFO; Loopback Stream; 9956; 3800] CallLibrary End
+2026-02-09 19:42:09.033; INFO; Loopback Stream; 9956; 27488] CallLibrary Start
+2026-02-09 19:42:09.033; INFO; Loopback Stream; 9956; 27488] CallLibrary End
+2026-02-09 19:42:39.038; INFO; Loopback Stream; 9956; 4224] CallLibrary Start
+2026-02-09 19:42:39.038; INFO; Loopback Stream; 9956; 4224] CallLibrary End
+2026-02-09 19:43:09.045; INFO; Loopback Stream; 9956; 14376] CallLibrary Start
+2026-02-09 19:43:09.045; INFO; Loopback Stream; 9956; 14376] CallLibrary End
+2026-02-09 19:43:39.056; INFO; Loopback Stream; 9956; 8548] CallLibrary Start
+2026-02-09 19:43:39.056; INFO; Loopback Stream; 9956; 8548] CallLibrary End
+2026-02-09 19:44:09.066; INFO; Loopback Stream; 9956; 3668] CallLibrary Start
+2026-02-09 19:44:09.066; INFO; Loopback Stream; 9956; 3668] CallLibrary End
+2026-02-09 19:44:39.067; INFO; Loopback Stream; 9956; 6588] CallLibrary Start
+2026-02-09 19:44:39.067; INFO; Loopback Stream; 9956; 6588] CallLibrary End
+2026-02-09 19:45:09.068; INFO; Loopback Stream; 9956; 18316] CallLibrary Start
+2026-02-09 19:45:09.069; INFO; Loopback Stream; 9956; 18316] CallLibrary End
+2026-02-09 19:45:39.077; INFO; Loopback Stream; 9956; 23276] CallLibrary Start
+2026-02-09 19:45:39.077; INFO; Loopback Stream; 9956; 23276] CallLibrary End
+2026-02-09 19:46:09.078; INFO; Loopback Stream; 9956; 27056] CallLibrary Start
+2026-02-09 19:46:09.078; INFO; Loopback Stream; 9956; 27056] CallLibrary End
+2026-02-09 19:46:39.086; INFO; Loopback Stream; 9956; 10108] CallLibrary Start
+2026-02-09 19:46:39.086; INFO; Loopback Stream; 9956; 10108] CallLibrary End
+2026-02-09 19:47:09.086; INFO; Loopback Stream; 9956; 8832] CallLibrary Start
+2026-02-09 19:47:09.086; INFO; Loopback Stream; 9956; 8832] CallLibrary End
+2026-02-09 19:47:39.101; INFO; Loopback Stream; 9956; 16392] CallLibrary Start
+2026-02-09 19:47:39.101; INFO; Loopback Stream; 9956; 16392] CallLibrary End
+2026-02-09 19:48:09.104; INFO; Loopback Stream; 9956; 21876] CallLibrary Start
+2026-02-09 19:48:09.104; INFO; Loopback Stream; 9956; 21876] CallLibrary End
+2026-02-09 19:48:39.115; INFO; Loopback Stream; 9956; 8200] CallLibrary Start
+2026-02-09 19:48:39.115; INFO; Loopback Stream; 9956; 8200] CallLibrary End
+2026-02-09 19:49:09.123; INFO; Loopback Stream; 9956; 13172] CallLibrary Start
+2026-02-09 19:49:09.123; INFO; Loopback Stream; 9956; 13172] CallLibrary End
+2026-02-09 19:49:39.125; INFO; Loopback Stream; 9956; 7624] CallLibrary Start
+2026-02-09 19:49:39.125; INFO; Loopback Stream; 9956; 7624] CallLibrary End
+2026-02-09 19:50:09.140; INFO; Loopback Stream; 9956; 7996] CallLibrary Start
+2026-02-09 19:50:09.140; INFO; Loopback Stream; 9956; 7996] CallLibrary End
+2026-02-09 19:50:39.142; INFO; Loopback Stream; 9956; 18428] CallLibrary Start
+2026-02-09 19:50:39.142; INFO; Loopback Stream; 9956; 18428] CallLibrary End
+2026-02-09 19:51:09.148; INFO; Loopback Stream; 9956; 1096] CallLibrary Start
+2026-02-09 19:51:09.148; INFO; Loopback Stream; 9956; 1096] CallLibrary End
+2026-02-09 19:51:39.162; INFO; Loopback Stream; 9956; 27172] CallLibrary Start
+2026-02-09 19:51:39.162; INFO; Loopback Stream; 9956; 27172] CallLibrary End
+2026-02-09 19:52:09.168; INFO; Loopback Stream; 9956; 376] CallLibrary Start
+2026-02-09 19:52:09.168; INFO; Loopback Stream; 9956; 376] CallLibrary End
+2026-02-09 19:52:39.169; INFO; Loopback Stream; 9956; 13516] CallLibrary Start
+2026-02-09 19:52:39.169; INFO; Loopback Stream; 9956; 13516] CallLibrary End
+2026-02-09 19:53:09.178; INFO; Loopback Stream; 9956; 27464] CallLibrary Start
+2026-02-09 19:53:09.178; INFO; Loopback Stream; 9956; 27464] CallLibrary End
+2026-02-09 19:53:39.184; INFO; Loopback Stream; 9956; 17044] CallLibrary Start
+2026-02-09 19:53:39.184; INFO; Loopback Stream; 9956; 17044] CallLibrary End
+2026-02-09 19:54:09.190; INFO; Loopback Stream; 9956; 1192] CallLibrary Start
+2026-02-09 19:54:09.190; INFO; Loopback Stream; 9956; 1192] CallLibrary End
+2026-02-09 19:54:39.197; INFO; Loopback Stream; 9956; 17560] CallLibrary Start
+2026-02-09 19:54:39.197; INFO; Loopback Stream; 9956; 17560] CallLibrary End
+2026-02-09 19:55:09.208; INFO; Loopback Stream; 9956; 27188] CallLibrary Start
+2026-02-09 19:55:09.209; INFO; Loopback Stream; 9956; 27188] CallLibrary End
+2026-02-09 19:55:39.212; INFO; Loopback Stream; 9956; 1384] CallLibrary Start
+2026-02-09 19:55:39.212; INFO; Loopback Stream; 9956; 1384] CallLibrary End
+2026-02-09 19:56:09.213; INFO; Loopback Stream; 9956; 16604] CallLibrary Start
+2026-02-09 19:56:09.213; INFO; Loopback Stream; 9956; 16604] CallLibrary End
+2026-02-09 19:56:39.218; INFO; Loopback Stream; 9956; 27140] CallLibrary Start
+2026-02-09 19:56:39.218; INFO; Loopback Stream; 9956; 27140] CallLibrary End
+2026-02-09 19:57:09.230; INFO; Loopback Stream; 9956; 2628] CallLibrary Start
+2026-02-09 19:57:09.230; INFO; Loopback Stream; 9956; 2628] CallLibrary End
+2026-02-09 19:57:39.238; INFO; Loopback Stream; 9956; 12632] CallLibrary Start
+2026-02-09 19:57:39.238; INFO; Loopback Stream; 9956; 12632] CallLibrary End
+2026-02-09 19:58:06.443; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10218, pid=11016, type=UWP, path=MicrosoftWindows.Client.CBS_cw5n1h2txyewy!CortanaUIFullTrustApp, origin_path=C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+2026-02-09 19:58:06.443; INFO; AC_FDSPlugIn; 9956; 21532] CallLibrary Start
+2026-02-09 19:58:06.443; INFO; AC_FDSPlugIn; 9956; 21532] CallLibrary End
+2026-02-09 19:58:09.253; INFO; Loopback Stream; 9956; 23136] CallLibrary Start
+2026-02-09 19:58:09.253; INFO; Loopback Stream; 9956; 23136] CallLibrary End
+2026-02-09 19:58:09.552; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=505ca, pid=408, type=UWP, path=Microsoft.WindowsNotepad_8wekyb3d8bbwe!App, origin_path=C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2510.14.0_x64__8wekyb3d8bbwe\Notepad\Notepad.exe
+2026-02-09 19:58:09.553; INFO; AC_FDSPlugIn; 9956; 3480] CallLibrary Start
+2026-02-09 19:58:09.553; INFO; AC_FDSPlugIn; 9956; 3480] CallLibrary End
+2026-02-09 19:58:29.731; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 19:58:29.732; INFO; AC_FDSPlugIn; 9956; 7984] CallLibrary Start
+2026-02-09 19:58:29.732; INFO; AC_FDSPlugIn; 9956; 7984] CallLibrary End
+2026-02-09 19:58:30.946; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10218, pid=11016, type=UWP, path=MicrosoftWindows.Client.CBS_cw5n1h2txyewy!CortanaUIFullTrustApp, origin_path=C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+2026-02-09 19:58:30.946; INFO; AC_FDSPlugIn; 9956; 22008] CallLibrary Start
+2026-02-09 19:58:30.946; INFO; AC_FDSPlugIn; 9956; 22008] CallLibrary End
+2026-02-09 19:58:33.821; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=a0038, pid=2576, type=UWP, path=Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe!App, origin_path=C:\Windows\System32\ApplicationFrameHost.exe
+2026-02-09 19:58:33.821; INFO; AC_FDSPlugIn; 9956; 22852] CallLibrary Start
+2026-02-09 19:58:33.822; INFO; AC_FDSPlugIn; 9956; 22852] CallLibrary End
+2026-02-09 19:58:39.268; INFO; Loopback Stream; 9956; 2012] CallLibrary Start
+2026-02-09 19:58:39.268; INFO; Loopback Stream; 9956; 2012] CallLibrary End
+2026-02-09 19:58:42.227; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 19:58:42.228; INFO; AC_FDSPlugIn; 9956; 21688] CallLibrary Start
+2026-02-09 19:58:42.228; INFO; AC_FDSPlugIn; 9956; 21688] CallLibrary End
+2026-02-09 19:58:46.516; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=a0038, pid=2576, type=UWP, path=Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe!App, origin_path=C:\Windows\System32\ApplicationFrameHost.exe
+2026-02-09 19:58:46.516; INFO; AC_FDSPlugIn; 9956; 24308] CallLibrary Start
+2026-02-09 19:58:46.516; INFO; AC_FDSPlugIn; 9956; 24308] CallLibrary End
+2026-02-09 19:58:50.717; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 19:58:50.717; INFO; AC_FDSPlugIn; 9956; 20408] CallLibrary Start
+2026-02-09 19:58:50.717; INFO; AC_FDSPlugIn; 9956; 20408] CallLibrary End
+2026-02-09 19:59:09.282; INFO; Loopback Stream; 9956; 2780] CallLibrary Start
+2026-02-09 19:59:09.282; INFO; Loopback Stream; 9956; 2780] CallLibrary End
+2026-02-09 19:59:39.292; INFO; Loopback Stream; 9956; 26904] CallLibrary Start
+2026-02-09 19:59:39.292; INFO; Loopback Stream; 9956; 26904] CallLibrary End
+2026-02-09 19:59:45.836; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=a0038, pid=2576, type=UWP, path=Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe!App, origin_path=C:\Windows\System32\ApplicationFrameHost.exe
+2026-02-09 19:59:45.837; INFO; AC_FDSPlugIn; 9956; 10588] CallLibrary Start
+2026-02-09 19:59:45.837; INFO; AC_FDSPlugIn; 9956; 10588] CallLibrary End
+2026-02-09 19:59:48.741; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 19:59:48.741; INFO; AC_FDSPlugIn; 9956; 18396] CallLibrary Start
+2026-02-09 19:59:48.741; INFO; AC_FDSPlugIn; 9956; 18396] CallLibrary End
+2026-02-09 20:00:09.301; INFO; Loopback Stream; 9956; 1264] CallLibrary Start
+2026-02-09 20:00:09.301; INFO; Loopback Stream; 9956; 1264] CallLibrary End
+2026-02-09 20:00:39.316; INFO; Loopback Stream; 9956; 23020] CallLibrary Start
+2026-02-09 20:00:39.316; INFO; Loopback Stream; 9956; 23020] CallLibrary End
+2026-02-09 20:01:09.321; INFO; Loopback Stream; 9956; 9016] CallLibrary Start
+2026-02-09 20:01:09.321; INFO; Loopback Stream; 9956; 9016] CallLibrary End
+2026-02-09 20:01:39.326; INFO; Loopback Stream; 9956; 11268] CallLibrary Start
+2026-02-09 20:01:39.326; INFO; Loopback Stream; 9956; 11268] CallLibrary End
+2026-02-09 20:02:05.611; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=a069e, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:02:05.611; INFO; AC_FDSPlugIn; 9956; 27628] CallLibrary Start
+2026-02-09 20:02:05.611; INFO; AC_FDSPlugIn; 9956; 27628] CallLibrary End
+2026-02-09 20:02:07.552; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:02:07.553; INFO; AC_FDSPlugIn; 9956; 23036] CallLibrary Start
+2026-02-09 20:02:07.553; INFO; AC_FDSPlugIn; 9956; 23036] CallLibrary End
+2026-02-09 20:02:09.335; INFO; Loopback Stream; 9956; 18408] CallLibrary Start
+2026-02-09 20:02:09.335; INFO; Loopback Stream; 9956; 18408] CallLibrary End
+2026-02-09 20:02:27.550; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=b007a, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:02:27.551; INFO; AC_FDSPlugIn; 9956; 8588] CallLibrary Start
+2026-02-09 20:02:27.551; INFO; AC_FDSPlugIn; 9956; 8588] CallLibrary End
+2026-02-09 20:02:37.796; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:02:37.796; INFO; AC_FDSPlugIn; 9956; 26496] CallLibrary Start
+2026-02-09 20:02:37.796; INFO; AC_FDSPlugIn; 9956; 26496] CallLibrary End
+2026-02-09 20:02:39.343; INFO; Loopback Stream; 9956; 7900] CallLibrary Start
+2026-02-09 20:02:39.343; INFO; Loopback Stream; 9956; 7900] CallLibrary End
+2026-02-09 20:03:09.350; INFO; Loopback Stream; 9956; 27400] CallLibrary Start
+2026-02-09 20:03:09.350; INFO; Loopback Stream; 9956; 27400] CallLibrary End
+2026-02-09 20:03:10.885; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=d069e, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:03:10.885; INFO; AC_FDSPlugIn; 9956; 23152] CallLibrary Start
+2026-02-09 20:03:10.885; INFO; AC_FDSPlugIn; 9956; 23152] CallLibrary End
+2026-02-09 20:03:11.621; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:03:11.621; INFO; AC_FDSPlugIn; 9956; 2376] CallLibrary Start
+2026-02-09 20:03:11.621; INFO; AC_FDSPlugIn; 9956; 2376] CallLibrary End
+2026-02-09 20:03:39.354; INFO; Loopback Stream; 9956; 3540] CallLibrary Start
+2026-02-09 20:03:39.354; INFO; Loopback Stream; 9956; 3540] CallLibrary End
+2026-02-09 20:04:09.359; INFO; Loopback Stream; 9956; 3352] CallLibrary Start
+2026-02-09 20:04:09.359; INFO; Loopback Stream; 9956; 3352] CallLibrary End
+2026-02-09 20:04:39.365; INFO; Loopback Stream; 9956; 8444] CallLibrary Start
+2026-02-09 20:04:39.365; INFO; Loopback Stream; 9956; 8444] CallLibrary End
+2026-02-09 20:05:09.367; INFO; Loopback Stream; 9956; 17712] CallLibrary Start
+2026-02-09 20:05:09.367; INFO; Loopback Stream; 9956; 17712] CallLibrary End
+2026-02-09 20:05:39.369; INFO; Loopback Stream; 9956; 17276] CallLibrary Start
+2026-02-09 20:05:39.369; INFO; Loopback Stream; 9956; 17276] CallLibrary End
+2026-02-09 20:06:09.375; INFO; Loopback Stream; 9956; 6000] CallLibrary Start
+2026-02-09 20:06:09.375; INFO; Loopback Stream; 9956; 6000] CallLibrary End
+2026-02-09 20:06:39.379; INFO; Loopback Stream; 9956; 23600] CallLibrary Start
+2026-02-09 20:06:39.379; INFO; Loopback Stream; 9956; 23600] CallLibrary End
+2026-02-09 20:07:09.385; INFO; Loopback Stream; 9956; 26344] CallLibrary Start
+2026-02-09 20:07:09.385; INFO; Loopback Stream; 9956; 26344] CallLibrary End
+2026-02-09 20:07:39.386; INFO; Loopback Stream; 9956; 22944] CallLibrary Start
+2026-02-09 20:07:39.386; INFO; Loopback Stream; 9956; 22944] CallLibrary End
+2026-02-09 20:08:09.394; INFO; Loopback Stream; 9956; 2144] CallLibrary Start
+2026-02-09 20:08:09.394; INFO; Loopback Stream; 9956; 2144] CallLibrary End
+2026-02-09 20:08:39.395; INFO; Loopback Stream; 9956; 26364] CallLibrary Start
+2026-02-09 20:08:39.395; INFO; Loopback Stream; 9956; 26364] CallLibrary End
+2026-02-09 20:09:09.409; INFO; Loopback Stream; 9956; 14412] CallLibrary Start
+2026-02-09 20:09:09.409; INFO; Loopback Stream; 9956; 14412] CallLibrary End
+2026-02-09 20:09:21.273; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10218, pid=11016, type=UWP, path=MicrosoftWindows.Client.CBS_cw5n1h2txyewy!CortanaUIFullTrustApp, origin_path=C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+2026-02-09 20:09:21.273; INFO; AC_FDSPlugIn; 9956; 14756] CallLibrary Start
+2026-02-09 20:09:21.273; INFO; AC_FDSPlugIn; 9956; 14756] CallLibrary End
+2026-02-09 20:09:24.358; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:09:24.358; INFO; AC_FDSPlugIn; 9956; 10292] CallLibrary Start
+2026-02-09 20:09:24.358; INFO; AC_FDSPlugIn; 9956; 10292] CallLibrary End
+2026-02-09 20:09:34.230; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=d02e2, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:09:34.230; INFO; AC_FDSPlugIn; 9956; 26468] CallLibrary Start
+2026-02-09 20:09:34.230; INFO; AC_FDSPlugIn; 9956; 26468] CallLibrary End
+2026-02-09 20:09:39.425; INFO; Loopback Stream; 9956; 6912] CallLibrary Start
+2026-02-09 20:09:39.425; INFO; Loopback Stream; 9956; 6912] CallLibrary End
+2026-02-09 20:10:09.432; INFO; Loopback Stream; 9956; 5092] CallLibrary Start
+2026-02-09 20:10:09.432; INFO; Loopback Stream; 9956; 5092] CallLibrary End
+2026-02-09 20:10:11.777; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:10:11.777; INFO; AC_FDSPlugIn; 9956; 7560] CallLibrary Start
+2026-02-09 20:10:11.778; INFO; AC_FDSPlugIn; 9956; 7560] CallLibrary End
+2026-02-09 20:10:17.307; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:10:17.308; INFO; AC_FDSPlugIn; 9956; 24192] CallLibrary Start
+2026-02-09 20:10:17.308; INFO; AC_FDSPlugIn; 9956; 24192] CallLibrary End
+2026-02-09 20:10:20.357; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:10:20.357; INFO; AC_FDSPlugIn; 9956; 15368] CallLibrary Start
+2026-02-09 20:10:20.357; INFO; AC_FDSPlugIn; 9956; 15368] CallLibrary End
+2026-02-09 20:10:20.881; INFO; AC_FDSPlugIn; 9956; 3144] BroadcastUWPChangedEvent: PFN=Microsoft.VisualStudioCode_8wekyb3d8bbwe, isInstalled=1
+2026-02-09 20:10:21.881; INFO; AC_FDSPlugIn; 9956; 3144] CallLibrary Start
+2026-02-09 20:10:22.855; INFO; AC_FDSPlugIn; 9956; 3144] CallLibrary End
+2026-02-09 20:10:22.855; INFO; AC_FDSPlugIn; 9956; 3144] BroadcastUWPChangedEvent: Query AppService result = 0 
+2026-02-09 20:10:39.438; INFO; Loopback Stream; 9956; 15052] CallLibrary Start
+2026-02-09 20:10:39.438; INFO; Loopback Stream; 9956; 15052] CallLibrary End
+2026-02-09 20:10:55.079; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=c0558, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:10:55.079; INFO; AC_FDSPlugIn; 9956; 14752] CallLibrary Start
+2026-02-09 20:10:55.079; INFO; AC_FDSPlugIn; 9956; 14752] CallLibrary End
+2026-02-09 20:10:58.867; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:10:58.867; INFO; AC_FDSPlugIn; 9956; 6124] CallLibrary Start
+2026-02-09 20:10:58.867; INFO; AC_FDSPlugIn; 9956; 6124] CallLibrary End
+2026-02-09 20:11:09.440; INFO; Loopback Stream; 9956; 10404] CallLibrary Start
+2026-02-09 20:11:09.440; INFO; Loopback Stream; 9956; 10404] CallLibrary End
+2026-02-09 20:11:17.379; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=4085c, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:11:17.379; INFO; AC_FDSPlugIn; 9956; 2600] CallLibrary Start
+2026-02-09 20:11:17.379; INFO; AC_FDSPlugIn; 9956; 2600] CallLibrary End
+2026-02-09 20:11:18.645; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:11:18.646; INFO; AC_FDSPlugIn; 9956; 14600] CallLibrary Start
+2026-02-09 20:11:18.646; INFO; AC_FDSPlugIn; 9956; 14600] CallLibrary End
+2026-02-09 20:11:39.449; INFO; Loopback Stream; 9956; 24200] CallLibrary Start
+2026-02-09 20:11:39.449; INFO; Loopback Stream; 9956; 24200] CallLibrary End
+2026-02-09 20:12:08.829; INFO; GameLibrary Pluing; 9956; 12140] CallLibrary Start
+2026-02-09 20:12:09.323; INFO; GameLibrary Pluing; 9956; 12140] CallLibrary End
+2026-02-09 20:12:09.323; INFO; GameLibrary Pluing; 9956; 12140] [GameLibraryPlugin] (UpdateGameDataTimer) IS_FOUND
+2026-02-09 20:12:09.457; INFO; Loopback Stream; 9956; 23848] CallLibrary Start
+2026-02-09 20:12:09.457; INFO; Loopback Stream; 9956; 23848] CallLibrary End
+2026-02-09 20:12:35.110; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:12:35.110; INFO; AC_FDSPlugIn; 9956; 12884] CallLibrary Start
+2026-02-09 20:12:35.110; INFO; AC_FDSPlugIn; 9956; 12884] CallLibrary End
+2026-02-09 20:12:39.468; INFO; Loopback Stream; 9956; 11456] CallLibrary Start
+2026-02-09 20:12:39.468; INFO; Loopback Stream; 9956; 11456] CallLibrary End
+2026-02-09 20:12:40.249; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=a0038, pid=2576, type=UWP, path=Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe!App, origin_path=C:\Windows\System32\ApplicationFrameHost.exe
+2026-02-09 20:12:40.250; INFO; AC_FDSPlugIn; 9956; 4112] CallLibrary Start
+2026-02-09 20:12:40.250; INFO; AC_FDSPlugIn; 9956; 4112] CallLibrary End
+2026-02-09 20:12:40.661; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=10160, pid=9004, type=WIN32, path=C:\Windows\explorer.exe, origin_path=C:\Windows\explorer.exe
+2026-02-09 20:12:40.662; INFO; AC_FDSPlugIn; 9956; 16996] CallLibrary Start
+2026-02-09 20:12:40.662; INFO; AC_FDSPlugIn; 9956; 16996] CallLibrary End
+2026-02-09 20:12:42.863; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:12:42.863; INFO; AC_FDSPlugIn; 9956; 10536] CallLibrary Start
+2026-02-09 20:12:42.864; INFO; AC_FDSPlugIn; 9956; 10536] CallLibrary End
+2026-02-09 20:13:09.479; INFO; Loopback Stream; 9956; 25196] CallLibrary Start
+2026-02-09 20:13:09.480; INFO; Loopback Stream; 9956; 25196] CallLibrary End
+2026-02-09 20:13:39.482; INFO; Loopback Stream; 9956; 27304] CallLibrary Start
+2026-02-09 20:13:39.482; INFO; Loopback Stream; 9956; 27304] CallLibrary End
+2026-02-09 20:13:43.208; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:13:43.209; INFO; AC_FDSPlugIn; 9956; 27420] CallLibrary Start
+2026-02-09 20:13:43.209; INFO; AC_FDSPlugIn; 9956; 27420] CallLibrary End
+2026-02-09 20:13:59.841; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:13:59.841; INFO; AC_FDSPlugIn; 9956; 408] CallLibrary Start
+2026-02-09 20:13:59.841; INFO; AC_FDSPlugIn; 9956; 408] CallLibrary End
+2026-02-09 20:14:04.047; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:14:04.048; INFO; AC_FDSPlugIn; 9956; 20084] CallLibrary Start
+2026-02-09 20:14:04.048; INFO; AC_FDSPlugIn; 9956; 20084] CallLibrary End
+2026-02-09 20:14:08.382; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=605c8, pid=10704, type=WIN32, path=C:\Program Files\Google\Chrome\Application\chrome.exe, origin_path=C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-02-09 20:14:08.382; INFO; AC_FDSPlugIn; 9956; 24264] CallLibrary Start
+2026-02-09 20:14:08.382; INFO; AC_FDSPlugIn; 9956; 24264] CallLibrary End
+2026-02-09 20:14:09.484; INFO; Loopback Stream; 9956; 7836] CallLibrary Start
+2026-02-09 20:14:09.484; INFO; Loopback Stream; 9956; 7836] CallLibrary End
+2026-02-09 20:14:25.323; INFO; AC_FDSPlugIn; 9956; 10764] BroadcastForegroundEvent: HWND=30264, pid=8596, type=WIN32, path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe, origin_path=C:\Users\Jamin\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-02-09 20:14:25.323; INFO; AC_FDSPlugIn; 9956; 3496] CallLibrary Start
+2026-02-09 20:14:25.323; INFO; AC_FDSPlugIn; 9956; 3496] CallLibrary End
+2026-02-09 20:14:39.485; INFO; Loopback Stream; 9956; 27288] CallLibrary Start
+2026-02-09 20:14:39.485; INFO; Loopback Stream; 9956; 27288] CallLibrary End

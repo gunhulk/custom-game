@@ -1,0 +1,22 @@
+[
+  {
+    "RegistrationCode": "SLiad+EUXQ58",
+    "CustomDescription": null,
+    "RegionKey": "SLiad",
+    "OrgName": "evoforge",
+    "RememberMeSetting": {
+      "AdminSetting": false,
+      "LocalSetting": false
+    },
+    "LogLevelSetting": {
+      "AdminSetting": true,
+      "LocalSetting": 2
+    },
+    "DiagnosticUploadSetting": {
+      "AutoLogUploadSetting": {
+        "AdminSetting": true,
+        "LocalSetting": true
+      }
+    }
+  }
+]

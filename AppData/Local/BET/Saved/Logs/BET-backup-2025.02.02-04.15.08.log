@@ -1,0 +1,1691 @@
+﻿Log file open, 02/01/25 22:10:51
+LogWindows: Custom abort handler registered for crash reporting.
+LogPakFile: Initializing PakPlatformFile
+LogIoDispatcher: Display: Reading toc: ../../../BET/Content/Paks/global.utoc
+LogIoDispatcher: Display: Toc signature hash: 66DC2943546F129B3F6152C6C27C30154FBB86A9
+LogIoDispatcher: Display: Mounting container '../../../BET/Content/Paks/global.utoc' in location slot 0
+LogPakFile: Display: Initialized I/O dispatcher file backend. Mounted the global container: ../../../BET/Content/Paks/global.utoc
+LogPakFile: Display: Found Pak file ../../../BET/Content/Paks/BET-Windows.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../BET/Content/Paks/BET-Windows.pak.
+LogIoDispatcher: Display: Reading toc: ../../../BET/Content/Paks/BET-Windows.utoc
+LogIoDispatcher: Display: Toc signature hash: 17AB3DB5CFD9A973931C0160D78B753323DA5EA7
+LogIoDispatcher: Display: Mounting container '../../../BET/Content/Paks/BET-Windows.utoc' in location slot 0
+LogPakFile: Display: Mounted IoStore container "../../../BET/Content/Paks/BET-Windows.utoc"
+LogPakFile: Display: Mounted Pak file '../../../BET/Content/Paks/BET-Windows.pak', mount point: '../../../'
+LogAssetRegistry: Premade AssetRegistry loaded from '../../../BET/AssetRegistry.bin'
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -6:00, Platform Override: ''
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-0238E70B4DEDA56F02BD69B95F8A06C8
+         Session CrashGUID >====================================================
+LogConfig: Using compiled CustomConfig Game
+LogConfig: No local boot hotfix file found at: [C:/Users/Jamin/AppData/Local/BET/Saved/PersistentDownloadDir/HotfixForNextBoot.txt]
+LogPluginManager: Mounting Project plugin AdvancedSessions
+LogPluginManager: Mounting Project plugin AdvancedSteamSessions
+LogPluginManager: Mounting Project plugin BlockoutToolsPlugin
+LogPluginManager: Mounting Project plugin DLSS
+LogPluginManager: Mounting Project plugin GameAnalytics
+LogPluginManager: Mounting Project plugin GameplayMessageRouter
+LogPluginManager: Mounting Project plugin SteamAudio
+LogPluginManager: Mounting Project plugin Streamline
+LogPluginManager: Mounting Project plugin TriiodideStats
+LogPluginManager: Mounting Project plugin Sentry
+LogPluginManager: Mounting Engine plugin AISupport
+LogPluginManager: Mounting Engine plugin EnvironmentQueryEditor
+LogPluginManager: Mounting Engine plugin ACLPlugin
+LogPluginManager: Mounting Engine plugin AnimationData
+LogPluginManager: Mounting Engine plugin AnimationLocomotionLibrary
+LogPluginManager: Mounting Engine plugin AnimationModifierLibrary
+LogPluginManager: Mounting Engine plugin AnimationWarping
+LogPluginManager: Mounting Engine plugin BlendStack
+LogPluginManager: Mounting Engine plugin ControlRigModules
+LogPluginManager: Mounting Engine plugin ControlRigSpline
+LogPluginManager: Mounting Engine plugin ControlRig
+LogPluginManager: Mounting Engine plugin DeformerGraph
+LogPluginManager: Mounting Engine plugin GameplayInsights
+LogPluginManager: Mounting Engine plugin IKRig
+LogPluginManager: Mounting Engine plugin MotionWarping
+LogPluginManager: Mounting Engine plugin PoseSearch
+LogPluginManager: Mounting Engine plugin Bridge
+LogPluginManager: Mounting Engine plugin GameplayCameras
+LogPluginManager: Mounting Engine plugin ChaosCloth
+LogPluginManager: Mounting Engine plugin ChaosVD
+LogPluginManager: Found config from plugin[ChaosVD] Engine
+LogPluginManager: Mounting Engine plugin OodleNetwork
+LogPluginManager: Mounting Engine plugin AnimationSharing
+LogPluginManager: Mounting Engine plugin PerforceSourceControl
+LogPluginManager: Mounting Engine plugin PluginUtils
+LogPluginManager: Mounting Engine plugin AssetManagerEditor
+LogPluginManager: Mounting Engine plugin AssetReferenceRestrictions
+LogPluginManager: Mounting Engine plugin BlueprintMaterialTextureNodes
+LogPluginManager: Mounting Engine plugin DataValidation
+LogPluginManager: Mounting Engine plugin EditorScriptingUtilities
+LogPluginManager: Mounting Engine plugin GameplayTagsEditor
+LogPluginManager: Mounting Engine plugin GeometryMode
+LogPluginManager: Mounting Engine plugin ModelingToolsEditorMode
+LogPluginManager: Mounting Engine plugin LightMixer
+LogPluginManager: Mounting Engine plugin ObjectMixer
+LogPluginManager: Mounting Engine plugin ProxyLODPlugin
+LogPluginManager: Mounting Engine plugin UVEditor
+LogPluginManager: Mounting Engine plugin EnhancedInput
+LogPluginManager: Found config from plugin[EnhancedInput] Input
+LogPluginManager: Mounting Engine plugin DatasmithContent
+LogPluginManager: Mounting Engine plugin VariantManagerContent
+LogPluginManager: Mounting Engine plugin VariantManager
+LogPluginManager: Mounting Engine plugin MotionTrajectory
+LogPluginManager: Mounting Engine plugin SkeletalMeshModelingTools
+LogPluginManager: Mounting Engine plugin AutomationUtils
+LogPluginManager: Mounting Engine plugin ChaosCaching
+LogPluginManager: Mounting Engine plugin ChaosEditor
+LogPluginManager: Mounting Engine plugin ChaosNiagara
+LogPluginManager: Mounting Engine plugin ChaosSolverPlugin
+LogPluginManager: Mounting Engine plugin ChaosUserDataPT
+LogPluginManager: Mounting Engine plugin CharacterAI
+LogPluginManager: Mounting Engine plugin Chooser
+LogPluginManager: Mounting Engine plugin Dataflow
+LogPluginManager: Mounting Engine plugin Fracture
+LogPluginManager: Mounting Engine plugin FullBodyIK
+LogPluginManager: Mounting Engine plugin GameplayBehaviors
+LogPluginManager: Mounting Engine plugin GeometryCollectionPlugin
+LogPluginManager: Mounting Engine plugin Iris
+LogPluginManager: Mounting Engine plugin Landmass
+LogPluginManager: Mounting Engine plugin LocalizableMessage
+LogPluginManager: Mounting Engine plugin MeshModelingToolsetExp
+LogPluginManager: Mounting Engine plugin MetaHumanProjectUtilities
+LogPluginManager: Mounting Engine plugin PlanarCut
+LogPluginManager: Mounting Engine plugin PlatformCrypto
+LogPluginManager: Mounting Engine plugin PythonScriptPlugin
+LogPluginManager: Mounting Engine plugin StructUtils
+LogPluginManager: Mounting Engine plugin ToolPresets
+LogPluginManager: Mounting Engine plugin Water
+LogPluginManager: Mounting Engine plugin NiagaraSimCaching
+LogPluginManager: Mounting Engine plugin Niagara
+LogPluginManager: Mounting Engine plugin Interchange
+LogPluginManager: Mounting Engine plugin TcpMessaging
+LogPluginManager: Mounting Engine plugin ActorSequence
+LogPluginManager: Mounting Engine plugin LevelSequenceEditor
+LogPluginManager: Mounting Engine plugin SequencerScripting
+LogPluginManager: Mounting Engine plugin TemplateSequence
+LogPluginManager: Mounting Engine plugin OnlineBase
+LogPluginManager: Mounting Engine plugin OnlineServices
+LogPluginManager: Mounting Engine plugin OnlineSubsystemNull
+LogPluginManager: Mounting Engine plugin OnlineSubsystemSteam
+LogPluginManager: Mounting Engine plugin OnlineSubsystemUtils
+LogPluginManager: Mounting Engine plugin OnlineSubsystem
+LogPluginManager: Mounting Engine plugin PCGGeometryScriptInterop
+LogPluginManager: Mounting Engine plugin PCG
+LogPluginManager: Mounting Engine plugin ActorLayerUtilities
+LogPluginManager: Mounting Engine plugin AssetTags
+LogPluginManager: Mounting Engine plugin AudioCapture
+LogPluginManager: Mounting Engine plugin AudioSynesthesia
+LogPluginManager: Mounting Engine plugin AudioWidgets
+LogPluginManager: Mounting Engine plugin CableComponent
+LogPluginManager: Mounting Engine plugin CommonUI
+LogPluginManager: Mounting Engine plugin ComputeFramework
+LogPluginManager: Mounting Engine plugin DataRegistry
+LogPluginManager: Mounting Engine plugin GameFeatures
+LogPluginManager: Mounting Engine plugin GameplayAbilities
+LogPluginManager: Mounting Engine plugin GeometryProcessing
+LogPluginManager: Mounting Engine plugin GeometryScripting
+LogPluginManager: Mounting Engine plugin MeshModelingToolset
+LogPluginManager: Mounting Engine plugin Metasound
+LogPluginManager: Mounting Engine plugin ModularGameplay
+LogPluginManager: Mounting Engine plugin MsQuic
+LogPluginManager: Mounting Engine plugin ProceduralMeshComponent
+LogPluginManager: Mounting Engine plugin PropertyAccessEditor
+LogPluginManager: Mounting Engine plugin RigVM
+LogPluginManager: Mounting Engine plugin SignificanceManager
+LogPluginManager: Mounting Engine plugin SoundFields
+LogPluginManager: Mounting Engine plugin SteamShared
+LogPluginManager: Mounting Engine plugin SteamSockets
+LogPluginManager: Mounting Engine plugin WaveTable
+LogPluginManager: Mounting Engine plugin WindowsDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin XInputDevice
+LogPluginManager: Mounting Engine plugin TraceUtilities
+LogPluginManager: Mounting Engine plugin Takes
+LogPluginManager: Mounting Engine plugin WorldMetrics
+LogDLSSBlueprint: Loaded DLSS-SR plugin version 3.7.2
+LogDLSSNGXVulkanRHIPreInit: FNGXVulkanRHIPreInitModule::StartupModule Enter
+LogRHI: Using Default RHI: D3D12
+LogRHI: Using Highest Feature Level of D3D12: SM6
+LogRHI: Loading RHI module D3D12RHI
+LogD3D12RHI: Aftermath initialized
+LogRHI: Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce GTX 1660 (VendorId: 10de, DeviceId: 2184, SubSysId: 37901462, Revision: 00a1
+LogD3D12RHI:   Max supported Feature Level 12_1, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+LogD3D12RHI:   Adapter has 5966MB of dedicated video memory, 0MB of dedicated system memory, and 8088MB of shared system memory, 1 output[s]
+LogD3D12RHI:   Driver Version: 566.14 (internal:32.0.15.6614, unified:566.14)
+LogD3D12RHI:      Driver Date: 11-6-2024
+LogD3D12RHI: Found D3D12 adapter 1: Microsoft Basic Render Driver (VendorId: 1414, DeviceId: 008c, SubSysId: 0000, Revision: 0000
+LogD3D12RHI:   Max supported Feature Level 12_1, shader model 6.2, binding tier 3, wave ops supported, atomic64 unsupported
+LogD3D12RHI:   Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 8088MB of shared system memory, 0 output[s]
+LogD3D12RHI: DirectX Agility SDK runtime found.
+LogD3D12RHI: Chosen D3D12 Adapter Id = 0
+LogRHI: RHI D3D12 with Feature Level SM6 is supported and will be used.
+LogDLSSNGXVulkanRHIPreInit: GetSelectedDynamicRHIModuleName = D3D12RHI
+LogDLSSNGXVulkanRHIPreInit: VulkanRHI is not the active DynamicRHI; skipping of pregistering the required NGX DLSS Vulkan device and instance extensions via the VulkanRHIBridge
+LogDLSSNGXVulkanRHIPreInit: FNGXVulkanRHIPreInitModule::StartupModule Leave
+LogStreamlineShaders: Loaded Streamline plugin version 1.3.2-SL2.4.10
+LogInit: Using libcurl 8.4.0
+LogInit:  - built for Windows
+LogInit:  - supports SSL with OpenSSL/1.1.1t
+LogInit:  - supports HTTP deflate (compression) using libz 1.3
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogInit: CreateHttpThread using FCurlHttpThread
+LogSteamShared: Display: Loading Steam SDK 1.57
+LogSteamShared: Steam SDK Loaded!
+LogOnline: STEAM: Steam User is subscribed 1
+LogOnline: STEAM: [AppId: 2141730] Client API initialized 1
+LogOnline: STEAM: [AppId: 2141730] Game Server API initialized 1
+LogOnline: OSS: Created online subsystem instance for: STEAM
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [STEAM]
+LogInit: ExecutableName: BETGame-Win64-Shipping.exe
+LogInit: Build: UE5-CL-0
+LogInit: Platform=Windows
+LogInit: MachineId=e09060614a9255760eecec81185ba45e
+LogInit: DeviceId=
+LogInit: Engine Version: 5.4.4-0+UE5
+LogInit: Compatible Engine Version: 5.4.0-0+UE5
+LogInit: Net CL: 0
+LogInit: OS: Windows 11 (23H2) [10.0.22631.4751] (), CPU: AMD Ryzen 5 5500                               , GPU: NVIDIA GeForce GTX 1660
+LogInit: Compiled (64-bit): Oct 28 2024 22:07:39
+LogInit: Architecture: x64
+LogInit: Compiled with Visual C++: 19.36.32537.00
+LogInit: Build Configuration: Shipping
+LogInit: Branch Name: UE5
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Binaries/Win64/
+LogInit: Allocator: binned2
+LogInit: Installed Engine Build: 1
+LogInit: This binary is optimized with LTO: no, PGO: no, instrumented for PGO data collection: no
+LogInit: Presizing for max 2097152 objects, including 1 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogStreaming: Display: AsyncLoading2 - Created: Event Driven Loader: false, Async Loading Thread: true, Async Post Load: true
+LogStreaming: Display: AsyncLoading2 - Initialized
+LogInit: Object subsystem initialized
+LogConfig: Set CVar [[r.Shadow.Virtual.NonNanite.IncludeInCoarsePages:0]]
+LogConfig: Set CVar [[r.Shadow.Virtual.ForceOnlyVirtualShadowMaps:1]]
+LogConfig: Set CVar [[r.GPUScene.ParallelUpdate:1]]
+LogConfig: Set CVar [[r.TSR.16BitVALU.Nvidia:1]]
+LogConfig: Set CVar [[r.TSR.Resurrection:0]]
+LogConfig: Set CVar [[r.Bloom.ScreenPercentage:50]]
+LogConfig: Set CVar [[r.Bloom.AsyncCompute:0]]
+LogConfig: Set CVar [[CommonInput.EnableGamepadPlatformCursor:1]]
+LogConfig: Set CVar [[net.CurrentHandshakeVersion:2]]
+LogConfig: Set CVar [[net.MinHandshakeVersion:2]]
+LogConfig: Set CVar [[net.VerifyNetSessionID:0]]
+LogConfig: Set CVar [[net.VerifyNetClientID:0]]
+LogConfig: Set CVar [[voice.JitterBufferDelay:0.2]]
+LogConfig: Set CVar [[r.DontLimitOnBattery:1]]
+LogConfig: Set CVar [[r.setres:1280x720]]
+LogConfig: Set CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+LogConfig: Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
+LogConfig: Set CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:100000]]
+LogConfig: Set CVar [[D3D12.Bindless.SamplerDescriptorHeapSize:2048]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [Engine]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.GPUCrashDebugging:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.GenerateMeshDistanceFields:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.ReflectionMethod:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.DynamicGlobalIlluminationMethod:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.AllowStaticLighting:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Lumen.TraceMeshSDFs:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Lumen.HardwareRayTracing:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Lumen.HardwareRayTracing.LightingMode:2]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TraceFromVolume:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Lumen.Reflections.RadianceCache:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Shadow.Virtual.Enable:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.MinScreenRadiusForLights:0.100000]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.VirtualTextures:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.VirtualTexturedLightmaps:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.CustomDepth:3]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.EyeAdaptation.BlackHistogramBucketInfluence:0.01]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.DefaultFeature.MotionBlur:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.DefaultFeature.AmbientOcclusionStaticFraction:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.VolumetricFog.Emissive:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SupportLowQualityLightmaps:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SupportStationarySkylight:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SkinCache.CompileShaders:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SkinCache.DefaultBehavior:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SkinCache.Mode:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.GPUSkin.Support16BitBoneIndex:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.GPUSkin.UnlimitedBoneInfluences:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.MeshStreaming:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Water.SingleLayer.DepthPrepass:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.InstanceCulling.OcclusionCull:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.AllowOcclusionQueries:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.NumBufferedOcclusionQueries:2]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SceneCulling:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SceneCulling.Precomputed:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.UseTextureLod:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.EnableOnDemand:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.NonBlockingPipelineCreation:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Culling:3]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Culling.Radius:50000]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Culling.Angle:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Geometry.NiagaraRibbons:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Geometry.NiagaraSprites:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Geometry.NiagaraMeshes:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.ExcludeTranslucent:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Shadows:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.SSS.Checkerboard:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Shaders.RemoveDeadCode:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.PSOPrecaching:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.VT.NumGatherTasks:3]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.VT.SyncProduceLockedTiles:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.ShaderPipelineCache.Enabled:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.ShaderPipelineCache.ExcludePrecachePSO:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.PSOPrecache.Validation:2]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.Shaders.RemoveUnusedInterpolators:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.NGX.DLSS.AutoExposure:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.RayTracing.Enable:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[r.lumen.Reflections.Temporal:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [Engine]
+[2025.02.02-04.10.52:664][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [Engine]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.AsyncLoadingThreadEnabled:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.EventDrivenLoaderEnabled:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.UseBackgroundLevelStreaming:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Set CVar [[s.FlushStreamingOnExit:1]]
+[2025.02.02-04.10.52:664][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [Engine]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.FlushStreamingOnGC:0]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.AllowParallelGC:1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.MaxObjectsInEditor:25165824]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.CreateGCClusters:1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.MinGCClusterSize:5]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.AssetClustreringEnabled:0]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.ActorClusteringEnabled:0]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.UseDisregardForGCOnDedicatedServers:1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.VerifyUObjectsAreNotFGCObjects:0]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Set CVar [[gc.GarbageEliminationEnabled:1]]
+[2025.02.02-04.10.52:665][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [Engine]
+[2025.02.02-04.10.52:683][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.SkeletalMeshLODBias:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.ViewDistanceScale:1.0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.FXAA.Quality:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.TemporalAA.Quality:2]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.TSR.History.R11G11B10:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.TSR.History.ScreenPercentage:200]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.TSR.History.UpdateQuality:3]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.TSR.ShadingRejection.Flickering:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.TSR.RejectionAntiAliasingQuality:2]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.AntiAliasingMethod:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.LightFunctionQuality:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.ShadowQuality:5]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.MaxResolution:2048]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.DistanceScale:1.0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.DistanceFieldShadowing:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.VolumetricFog:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.VolumetricFog.GridPixelSize:16]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.VolumetricFog.GridSizeZ:64]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.LightMaxDrawDistanceScale:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.CapsuleShadows:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.MaxPhysicalPages:4096]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectional:-1.5]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving:-1.5]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocal:-0.5]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocalMoving:-0.5]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountDirectional:8]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayDirectional:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountLocal:8]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayLocal:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Shadow.Virtual.OnePassProjection:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.DistanceFieldAO:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.AOQuality:2]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.DiffuseIndirect.Allow:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.ProbeSpacing:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.HemisphereProbeResolution:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TraceMeshSDFs.Allow:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution:32]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget:300]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.DownsampleFactor:16]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TracingOctahedronResolution:8]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.IrradianceFormat:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.StochasticInterpolation:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.FullResolutionJitterWidth:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TwoSidedFoliageBackfaceDiffuse:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ScreenTraces.HZBTraversal.FullResDepth:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.GridPixelSize:32]]
+[2025.02.02-04.10.52:683][  0]LogConsoleManager: Warning: Setting the console variable 'r.Lumen.TranslucencyVolume.TraceFromVolume' with 'SetByScalability' was ignored as it is lower priority than the previous 'SetByProjectSetting'. Value remains '0'
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TracingOctahedronResolution:3]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.ProbeResolution:8]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.NumProbesToTraceBudget:200]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.Enable:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.SSR.Quality:3]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.SSR.HalfResSceneColor:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.Reflections.Allow:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.Reflections.DownsampleFactor:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.Reflections.MaxRoughnessToTraceForFoliage:0.4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.TonemapStrength:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Allow:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Enable:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.MotionBlurQuality:4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.MotionBlur.HalfResGather:0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.AmbientOcclusionLevels:-1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.DepthOfFieldQuality:2]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.RenderTargetPoolMin:400]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.LensFlareQuality:2]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.SceneColorFringeQuality:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.EyeAdaptationQuality:2]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.BloomQuality:5]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.FastBlurThreshold:100]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Upscale.Quality:3]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.LightShaftQuality:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Filter.SizeScale:1]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.Tonemapper.Quality:5]]
+[2025.02.02-04.10.52:683][  0]LogConfig: Set CVar [[r.DOF.Gather.ResolutionDivisor:2         ; lower gathering resolution]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Streaming.MipBias:0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Streaming.Boost:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.MaxAnisotropy:8]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.VT.MaxAnisotropy:8]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Streaming.PoolSize:1000]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Nanite:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.VT.MaxUploadsPerFrame:64]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.TranslucencyLightingVolumeDim:48]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.RefractionQuality:2]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SceneColorFormat:4]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.DetailMode:3]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.TranslucencyVolumeBlur:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SSS.Scale:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SSS.SampleSet:2]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SSS.Quality:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SSS.HalfRes:0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SSGI.Quality:3]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.EmitterSpawnRateScale:1.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.ParticleLightQuality:2]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[fx.Niagara.QualityLevel:3]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.Refraction.OffsetQuality:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[foliage.DensityScale:1.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[grass.DensityScale:1.0]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[r.AnisotropicMaterials:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Applying CVar settings from Section [LandscapeQuality@3] File [Scalability]
+[2025.02.02-04.10.52:684][  0]LogRHI: Using Default RHI: D3D12
+[2025.02.02-04.10.52:684][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2025.02.02-04.10.52:684][  0]LogRHI: Loading RHI module D3D12RHI
+[2025.02.02-04.10.52:684][  0]LogRHI: Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+[2025.02.02-04.10.52:684][  0]LogRHI: RHI D3D12 with Feature Level SM6 is supported and will be used.
+[2025.02.02-04.10.52:684][  0]LogInit: Selected Device Profile: [Windows]
+[2025.02.02-04.10.52:684][  0]LogHAL: Display: Platform has ~ 16 GB [16963391488 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2025.02.02-04.10.52:684][  0]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[dp.AllowScalabilityGroupsToChangeAtRuntime:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[memory.MemoryPressureCriticalThresholdMB:512]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[net.MaxRPCPerNetUpdate:10]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[net.PingExcludeFrameTime:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[net.AllowAsyncLoading:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[net.DelayUnmappedRPCs:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[net.AllowPIESeamlessTravel:1]]
+[2025.02.02-04.10.52:684][  0]LogConfig: Set CVar [[net.ResetAckStatePostSeamlessTravel:1]]
+[2025.02.02-04.10.52:688][  0]LogInit: Computer: BUDGET
+[2025.02.02-04.10.52:688][  0]LogInit: User: Jamin
+[2025.02.02-04.10.52:688][  0]LogInit: CPU Page size=4096, Cores=6
+[2025.02.02-04.10.52:688][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2025.02.02-04.10.53:450][  0]LogMemory: Memory total: Physical=15.8GB (16GB approx) Virtual=28.8GB
+[2025.02.02-04.10.53:450][  0]LogMemory: Platform Memory Stats for Windows
+[2025.02.02-04.10.53:450][  0]LogMemory: Process Physical Memory: 177.32 MB used, 177.90 MB peak
+[2025.02.02-04.10.53:450][  0]LogMemory: Process Virtual Memory: 164.62 MB used, 164.62 MB peak
+[2025.02.02-04.10.53:450][  0]LogMemory: Physical Memory: 7009.48 MB used,  9168.07 MB free, 16177.55 MB total
+[2025.02.02-04.10.53:450][  0]LogMemory: Virtual Memory: 12483.43 MB used,  17006.12 MB free, 29489.55 MB total
+[2025.02.02-04.10.53:455][  0]LogWindows: WindowsPlatformFeatures enabled
+[2025.02.02-04.10.53:458][  0]LogInit: Physics initialised using underlying interface: Chaos
+[2025.02.02-04.10.53:458][  0]LogInit: Using OS detected language (en-US).
+[2025.02.02-04.10.53:458][  0]LogInit: Using OS detected locale (en-US).
+[2025.02.02-04.10.53:459][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so 'en' will be used for the language.
+[2025.02.02-04.10.53:493][  0]LogWindowsTextInputMethodSystem: Available input methods:
+[2025.02.02-04.10.53:493][  0]LogWindowsTextInputMethodSystem:   - English (United States) - (Keyboard).
+[2025.02.02-04.10.53:493][  0]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2025.02.02-04.10.53:522][  0]LogSlate: New Slate User Created. Platform User Id 0, User Index 0, Is Virtual User: 0
+[2025.02.02-04.10.53:522][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2025.02.02-04.10.53:593][  0]LogRHI: Using Default RHI: D3D12
+[2025.02.02-04.10.53:593][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2025.02.02-04.10.53:593][  0]LogRHI: Loading RHI module D3D12RHI
+[2025.02.02-04.10.53:593][  0]LogRHI: Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+[2025.02.02-04.10.53:593][  0]LogRHI: RHI D3D12 with Feature Level SM6 is supported and will be used.
+[2025.02.02-04.10.53:593][  0]LogD3D12RHI: Display: Creating D3D12 RHI with Max Feature Level SM6
+[2025.02.02-04.10.53:594][  0]LogWindows: Attached monitors:
+[2025.02.02-04.10.53:594][  0]LogWindows:     resolution: 2560x1440, work area: (0, 0) -> (2560, 1392), device: '\\.\DISPLAY1' [PRIMARY]
+[2025.02.02-04.10.53:594][  0]LogWindows: Found 1 attached monitors.
+[2025.02.02-04.10.53:594][  0]LogWindows: Gathering driver information using Windows Setup API
+[2025.02.02-04.10.53:594][  0]LogRHI: RHI Adapter Info:
+[2025.02.02-04.10.53:594][  0]LogRHI:             Name: NVIDIA GeForce GTX 1660
+[2025.02.02-04.10.53:594][  0]LogRHI:   Driver Version: 566.14 (internal:32.0.15.6614, unified:566.14)
+[2025.02.02-04.10.53:594][  0]LogRHI:      Driver Date: 11-6-2024
+[2025.02.02-04.10.53:594][  0]LogD3D12RHI:     GPU DeviceId: 0x2184 (for the marketing name, search the web for "GPU Device Id")
+[2025.02.02-04.10.53:594][  0]LogD3D12RHI: InitD3DDevice: -D3DDebug = off -D3D12GPUValidation = off
+[2025.02.02-04.10.53:596][  0]LogD3D12RHI: [DRED] Dred breadcrumb context enabled
+[2025.02.02-04.10.53:596][  0]LogD3D12RHI: [DRED] Using lightweight DRED.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device1 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device2 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device3 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device4 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device5 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device6 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device7 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device8 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device9 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device10 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device11 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: ID3D12Device12 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: Bindless resources are supported
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: Stencil ref from pixel shader is not supported
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: Raster order views are supported
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: Wave Operations are supported (wave size: min=32 max=32).
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: Ray tracing is disabled because D3D12 ray tracing tier 1.1 is required but only tier 1.0 is supported.
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: Mesh shader tier 1.0 is supported
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: AtomicInt64OnTypedResource is supported
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: AtomicInt64OnGroupShared is supported
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: AtomicInt64OnDescriptorHeapResource is supported
+[2025.02.02-04.10.53:697][  0]LogD3D12RHI: Shader Model 6.6 atomic64 is supported
+[2025.02.02-04.10.53:790][  0]LogD3D12RHI: Display: Not using pipeline state disk cache per r.D3D12.PSO.DiskCache=0
+[2025.02.02-04.10.53:790][  0]LogD3D12RHI: Display: Not using driver-optimized pipeline state disk cache per r.D3D12.PSO.DriverOptimizedDiskCache=0
+[2025.02.02-04.10.53:799][  0]LogRHI: Texture pool is 3274 MB (70% of 4678 MB)
+[2025.02.02-04.10.53:799][  0]LogD3D12RHI: Async texture creation enabled
+[2025.02.02-04.10.53:799][  0]LogD3D12RHI: RHI has support for 64 bit atomics
+[2025.02.02-04.10.53:831][  0]LogVRS: Current RHI supports Variable Rate Shading
+[2025.02.02-04.10.53:836][  0]LogInit: Initializing FReadOnlyCVARCache
+[2025.02.02-04.10.53:841][  0]LogRendererCore: Ray tracing is disabled. Reason: not supported by current RHI.
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Using IoDispatcher for shader code library Global. Total 5551 unique shaders.
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library Global
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Logical shader library 'Global' has been created as a monolithic library
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'BlockoutToolsPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'DLSS', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'SessionLifecycleReporting', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'AnimationLocomotionLibrary', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'SteamAudio', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'AnimationWarping', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'TriiodideStats', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ControlRig', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'PoseSearch', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ACLPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Bridge', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'DeformerGraph', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ModelingToolsEditorMode', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'FullBodyIK', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ObjectMixer', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Chooser', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosNiagara', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ControlRigModules', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'IKRig', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'AnimationSharing', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Dataflow', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryCollectionPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'DatasmithContent', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'LightMixer', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ToolPresets', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'MotionTrajectory', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryMode', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ControlRigSpline', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'UVEditor', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'GameplayCameras', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'PCGGeometryScriptInterop', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Interchange', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'PCG', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'MotionWarping', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosVD', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryScripting', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'NiagaraSimCaching', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Metasound', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'RigVM', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'SkeletalMeshModelingTools', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'MeshModelingToolset', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosCaching', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'WaveTable', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Takes', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Landmass', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'TraceUtilities', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'MeshModelingToolsetExp', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'AudioSynesthesia', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Water', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'AudioWidgets', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'MetaHumanProjectUtilities', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'PythonScriptPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'SequencerScripting', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'CommonUI', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosSolverPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'Niagara', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryProcessing', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.53:843][  0]LogTemp: Display: Clearing the OS Cache
+[2025.02.02-04.10.53:855][  0]LogInit: XR: Instanced Stereo Rendering is Disabled
+[2025.02.02-04.10.53:855][  0]LogInit: XR: MultiViewport is Disabled
+[2025.02.02-04.10.53:855][  0]LogInit: XR: Mobile Multiview is Disabled
+[2025.02.02-04.10.53:864][  0]LogSlate: Using FreeType 2.10.0
+[2025.02.02-04.10.53:865][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2025.02.02-04.10.53:884][  0]LogStreamlineRHI: FStreamlineRHIModule::StartupModule Enter
+[2025.02.02-04.10.53:884][  0]LogStreamlineRHI: Using Streamline production binaries from ../../../BET/Plugins/Streamline/Binaries/ThirdParty/Win64/. Can be overridden via -slbinaries={production,development,debug} command line switches for non-shipping builds
+[2025.02.02-04.10.53:884][  0]LogStreamlineRHI: loading core Streamline functions from Streamline interposer at ../../../BET/Plugins/Streamline/Binaries/ThirdParty/Win64/sl.interposer.dll
+[2025.02.02-04.10.53:919][  0]LogStreamlineRHI: File '..\..\..\BET\Plugins\Streamline\Binaries\ThirdParty\Win64\sl.interposer.dll' is signed by NVIDIA and the signature was verified.
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: SLInterPoserLibrary = 00007FFFE2430000
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slInit = 00007FFFE2435EB0
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slShutdown = 00007FFFE2436180
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slIsFeatureSupported = 00007FFFE2437260
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slIsFeatureLoaded = 00007FFFE24363F0
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slSetFeatureLoaded = 00007FFFE2436440
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slEvaluateFeature = 00007FFFE2436800
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slAllocateResources = 00007FFFE2436580
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slFreeResources = 00007FFFE24366D0
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slSetTag = 00007FFFE2436490
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slGetFeatureRequirements = 00007FFFE2437F20
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slGetFeatureVersion = 00007FFFE2437AA0
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slUpgradeInterface = 00007FFFE2436C90
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slSetConstants = 00007FFFE2436520
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slGetNativeInterface = 00007FFFE2436A70
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slGetFeatureFunction = 00007FFFE2439890
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slGetNewFrameToken = 00007FFFE24399D0
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: slSetD3DDevice = 00007FFFE2436900
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: PlatformCreateStreamlineRHI Enter
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: GDynamicRHIName NVIDIA D3D12
+[2025.02.02-04.10.53:922][  0]LogStreamlineD3D12RHI: FStreamlineD3D12RHIModule::StartupModule Enter
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: DLSS plugin enabled, adding DLSS plugin binary search paths to Streamline init paths
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: NVIDIA Streamline interposer plugin sl.interposer.dll found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Plugins/Streamline/Binaries/ThirdParty/Win64
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Plugins/Streamline/Binaries/ThirdParty/Win64
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: NVIDIA Streamline interposer plugin sl.interposer.dll not found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Binaries/ThirdParty/NVIDIA/NGX/Win64
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Binaries/ThirdParty/NVIDIA/NGX/Win64
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: NVIDIA Streamline interposer plugin sl.interposer.dll not found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/Binaries/ThirdParty/NVIDIA/NGX/Win64
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/Binaries/ThirdParty/NVIDIA/NGX/Win64
+[2025.02.02-04.10.53:922][  0]LogStreamlineRHI: NVIDIA Streamline interposer plugin sl.interposer.dll not found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Plugins/DLSS/Binaries/ThirdParty/Win64
+[2025.02.02-04.10.53:923][  0]LogStreamlineRHI: NVIDIA NGX DLSS binary nvngx_dlss.dll found in search path C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Plugins/DLSS/Binaries/ThirdParty/Win64
+[2025.02.02-04.10.53:923][  0]LogStreamlineRHI: Skipping loading Streamline DeepDVC since the corresponding UE StreamlineDeepDVC plugin is not enabled
+[2025.02.02-04.10.53:923][  0]LogStreamlineRHI: Initializing Streamline
+[2025.02.02-04.10.53:923][  0]LogStreamlineRHI: sl::Preferences::logLevel    = 1. Can be overridden via -slloglevel={0,1,2} command line switches
+[2025.02.02-04.10.53:923][  0]LogStreamlineRHI: sl::Preferences::showConsole = 0. Can be overridden via -sllogconsole={0,1} command line switches
+[2025.02.02-04.10.53:923][  0]LogStreamlineRHI: sl::Preferences::featuresToLoad = {kFeatureReflex (3), kFeatureDLSS_G (1000)}. Feature loading can be overridden on the command line with -sl{no}dlssg and -sl{no}debugoverlay (non-shipping)
+[2025.02.02-04.10.53:924][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:002ms:724us]pluginmanager.cpp:100[setHostSDKVersion] Streamline v2.4.10.220ff1ff - built on Wed May 15 10:57:44 2024 - host SDK v2.4.10
+[2025.02.02-04.10.53:938][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:016ms:668us]ota.cpp:382[checkForOTA] Requesting optional updates!
+[2025.02.02-04.10.53:939][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:018ms:077us]pluginmanager.cpp:479[findPlugins] Looking for plugins in C:/Program Files (x86)/Steam/steamapps/common/Backrooms_Escape_Together/BET/Plugins/Streamline/Binaries/ThirdParty/Win64 ...
+[2025.02.02-04.10.53:939][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:018ms:214us]pluginmanager.cpp:864[loadPlugins] Searching for OTA'd plugins...
+[2025.02.02-04.10.53:939][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-53][streamline][warn][tid:24108][0s:018ms:448us]ota.cpp:439[getOTAPluginForFeature] No updated version found for plugin: reflex_0
+[2025.02.02-04.10.53:939][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-53][streamline][warn][tid:24108][0s:018ms:623us]ota.cpp:439[getOTAPluginForFeature] No updated version found for plugin: dlss_g_0
+[2025.02.02-04.10.53:939][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-53][streamline][warn][tid:24108][0s:018ms:826us]ota.cpp:439[getOTAPluginForFeature] No updated version found for plugin: common_0
+[2025.02.02-04.10.53:940][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-53][streamline][warn][tid:24108][0s:018ms:994us]ota.cpp:439[getOTAPluginForFeature] No updated version found for plugin: pcl_0
+[2025.02.02-04.10.53:953][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:032ms:099us]commoninterface.cpp:146[getSystemCaps] Enumerating up to 8 adapters but only one of them can be used to create a device - no mGPU support in this SDK
+[2025.02.02-04.10.53:960][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:039ms:477us]commoninterface.cpp:265[getSystemCaps] >-----------------------------------------
+[2025.02.02-04.10.53:960][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:039ms:532us]commoninterface.cpp:268[getSystemCaps] NVIDIA driver 566.14
+[2025.02.02-04.10.53:963][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:041ms:836us]commoninterface.cpp:293[getSystemCaps] Adapter 0 architecture 0x160 implementation 0x8 revision 0xa1 - bit 0x1 - LUID 0.77102
+[2025.02.02-04.10.53:963][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:041ms:868us]commoninterface.cpp:299[getSystemCaps] -----------------------------------------<
+[2025.02.02-04.10.53:969][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:047ms:146us]commonentry.cpp:1560[getOSVersionAndUpdateTimerResolution] Changed high resolution timer resolution to 4988 [100 ns units].
+[2025.02.02-04.10.53:969][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:047ms:192us]commonentry.cpp:1635[updateEmbeddedJSON] Detected Windows OS version 10.0.22631
+[2025.02.02-04.10.53:969][  0]LogStreamlineAPI: [Info]: [22-10-53][streamline][info][tid:24108][0s:047ms:361us]pluginmanager.cpp:781[mapPlugins] Loaded plugin 'sl.common' - version 2.4.10.220ff1ff - id 4294967295 - priority 0 - adapter mask 0x1 - interposer 'no'
+[2025.02.02-04.10.53:977][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-53][streamline][warn][tid:24108][0s:055ms:528us]pluginmanager.cpp:678[mapPlugins] Ignoring plugin 'sl.deepdvc' since it is was not requested by the host
+[2025.02.02-04.10.54:311][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-54][streamline][warn][tid:24108][0s:390ms:328us]dlss_gentry.cpp:275[updateEmbeddedJSON] Disabling DLSS-G since it is not supported on current hardware
+[2025.02.02-04.10.54:311][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:390ms:538us]pluginmanager.cpp:781[mapPlugins] Loaded plugin 'sl.dlss_g' - version 2.4.10.220ff1ff - id 1000 - priority 1000 - adapter mask 0x0 - interposer 'no'
+[2025.02.02-04.10.54:320][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:398ms:470us]pluginmanager.cpp:781[mapPlugins] Loaded plugin 'sl.pcl' - version 2.4.10.220ff1ff - id 4 - priority 2 - adapter mask 0x1 - interposer 'no'
+[2025.02.02-04.10.54:328][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:406ms:537us]pluginmanager.cpp:781[mapPlugins] Loaded plugin 'sl.reflex' - version 2.4.10.220ff1ff - id 3 - priority 100 - adapter mask 0x1 - interposer 'no'
+[2025.02.02-04.10.54:328][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-54][streamline][warn][tid:24108][0s:406ms:568us]pluginmanager.cpp:917[loadPlugins] Ignoring plugin 'sl.dlss_g' since it is not supported on this platform
+[2025.02.02-04.10.54:328][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:406ms:675us]pluginmanager.cpp:1018[loadPlugins] Plugin execution order based on priority:
+[2025.02.02-04.10.54:328][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:406ms:697us]pluginmanager.cpp:1021[loadPlugins] P0 - sl.common
+[2025.02.02-04.10.54:328][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:406ms:707us]pluginmanager.cpp:1021[loadPlugins] P2 - sl.pcl
+[2025.02.02-04.10.54:328][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:406ms:713us]pluginmanager.cpp:1021[loadPlugins] P100 - sl.reflex
+[2025.02.02-04.10.54:328][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:406ms:719us]pluginmanager.cpp:1202[initializePlugins] Initializing plugins - api 0.0.1 - application ID 100721531
+[2025.02.02-04.10.54:329][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:408ms:036us]commonentry.cpp:1142[slOnPluginStartup] At least one plugin requires NGX, trying to initialize ...
+[2025.02.02-04.10.54:329][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:408ms:197us]commonentry.cpp:911[ngxLog]  App logging hooks successfully initialized
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:282us]commonentry.cpp:911[ngxLog]  error: failed GPU Architecture check
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: Warning: [Warn]: [22-10-54][streamline][warn][tid:24108][0s:420ms:314us]commonentry.cpp:1322[slOnPluginStartup] Failed to initialize NGX, any SL feature requiring NGX will be unloaded and disabled
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:338us]pluginmanager.cpp:1307[mapPluginCallbacks] Callback sl.common:slSetData:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:349us]pluginmanager.cpp:1308[mapPluginCallbacks] Callback sl.common:slGetData:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:361us]pluginmanager.cpp:1309[mapPluginCallbacks] Callback sl.common:slAllocateResources:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:369us]pluginmanager.cpp:1310[mapPluginCallbacks] Callback sl.common:slFreeResources:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:377us]pluginmanager.cpp:1311[mapPluginCallbacks] Callback sl.common:slEvaluateFeature:0x7fffe238d0b0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:385us]pluginmanager.cpp:1312[mapPluginCallbacks] Callback sl.common:slSetTag:0x7fffe238c480
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:397us]pluginmanager.cpp:1313[mapPluginCallbacks] Callback sl.common:slSetConsts:0x7fffe238ce20
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:406us]pluginmanager.cpp:1090[processPluginHooks] Hook sl.common:slHookVkPresent:before - skipped
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:414us]pluginmanager.cpp:1090[processPluginHooks] Hook sl.common:slHookVkAfterPresent:after - skipped
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:421us]pluginmanager.cpp:1090[processPluginHooks] Hook sl.common:slHookVkCmdBindPipeline:after - skipped
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:428us]pluginmanager.cpp:1090[processPluginHooks] Hook sl.common:slHookVkCmdBindDescriptorSets:after - skipped
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:435us]pluginmanager.cpp:1090[processPluginHooks] Hook sl.common:slHookVkBeginCommandBuffer:after - skipped
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:442us]pluginmanager.cpp:1114[processPluginHooks] Hook sl.common:slHookResizeSwapChainPre:before - OK
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:449us]pluginmanager.cpp:1114[processPluginHooks] Hook sl.common:slHookPresent:before - OK
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:456us]pluginmanager.cpp:1114[processPluginHooks] Hook sl.common:slHookAfterPresent:after - OK
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:476us]pluginmanager.cpp:1114[processPluginHooks] Hook sl.common:slHookPresent1:before - OK
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:510us]pluginmanager.cpp:1307[mapPluginCallbacks] Callback sl.pcl:slSetData:0x7fffe2784f20
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:532us]pluginmanager.cpp:1308[mapPluginCallbacks] Callback sl.pcl:slGetData:0x7fffe2785070
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:546us]pluginmanager.cpp:1309[mapPluginCallbacks] Callback sl.pcl:slAllocateResources:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:554us]pluginmanager.cpp:1310[mapPluginCallbacks] Callback sl.pcl:slFreeResources:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:563us]pluginmanager.cpp:1311[mapPluginCallbacks] Callback sl.pcl:slEvaluateFeature:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:570us]pluginmanager.cpp:1312[mapPluginCallbacks] Callback sl.pcl:slSetTag:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:578us]pluginmanager.cpp:1313[mapPluginCallbacks] Callback sl.pcl:slSetConsts:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:586us]pluginmanager.cpp:1075[processPluginHooks] Plugin 'sl.pcl' has no registered hooks
+[2025.02.02-04.10.54:342][  0]LogStreamlineD3D12RHI: FStreamlineD3D12RHIModule::StartupModule Leave
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:594us]pluginmanager.cpp:1307[mapPluginCallbacks] Callback sl.reflex:slSetData:0x7fffe2754f30
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: PluginBaseDir ../../../BET/Plugins/Streamline
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: SLBinariesDir ../../../BET/Plugins/Streamline/Binaries/ThirdParty/Win64/
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: FStreamlineRHI::FStreamlineRHI Enter
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: FStreamlineRHI::FStreamlineRHI Leave
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:602us]pluginmanager.cpp:1308[mapPluginCallbacks] Callback sl.reflex:slGetData:0x7fffe2755590
+[2025.02.02-04.10.54:342][  0]LogStreamlineD3D12RHI: FStreamlineD3D12RHI::FStreamlineD3D12RHI Enter
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:613us]pluginmanager.cpp:1309[mapPluginCallbacks] Callback sl.reflex:slAllocateResources:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:621us]pluginmanager.cpp:1310[mapPluginCallbacks] Callback sl.reflex:slFreeResources:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:628us]pluginmanager.cpp:1311[mapPluginCallbacks] Callback sl.reflex:slEvaluateFeature:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:635us]pluginmanager.cpp:1312[mapPluginCallbacks] Callback sl.reflex:slSetTag:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:642us]pluginmanager.cpp:1313[mapPluginCallbacks] Callback sl.reflex:slSetConsts:0x0
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: [Info]: [22-10-54][streamline][info][tid:24108][0s:420ms:650us]pluginmanager.cpp:1075[processPluginHooks] Plugin 'sl.reflex' has no registered hooks
+[2025.02.02-04.10.54:342][  0]LogStreamlineD3D12RHI: Skip registering IDXGISwapchainProvider, due to no supported feature needing a swap chain provider: (kFeatureDLSS_G, Result::eErrorNoSupportedAdapterFound),(kFeatureImGUI, Result::eErrorFeatureMissing). This can be overriden with -sl{no}swapchainprovider
+[2025.02.02-04.10.54:342][  0]LogStreamlineD3D12RHI: FStreamlineD3D12RHI::FStreamlineD3D12RHI Leave
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: Streamline supported by the NVIDIA D3D12 RHI in the StreamlineD3D12RHI module at runtime
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: FStreamlineRHI::PostPlatformRHICreateInit Enter
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: LoadedFeatures = kFeatureReflex (3))
+[2025.02.02-04.10.54:342][  0]LogStreamlineAPI: Error: [Error]: [22-10-54][streamline][error][tid:24108][0s:420ms:716us]sl.cpp:71[slValidateFeatureContext] 'kFeatureDLSS_G' is missing.
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: SupportedFeatures = kFeatureReflex (3))
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: FStreamlineRHI::PostPlatformRHICreateInit Leave
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: PlatformCreateStreamlineRHI Leave
+[2025.02.02-04.10.54:342][  0]LogStreamlineRHI: FStreamlineRHIModule::StartupModule Leave
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'BlockoutToolsPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'DLSS', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'SteamAudio', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'TriiodideStats', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ACLPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'AnimationLocomotionLibrary', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'AnimationWarping', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ControlRigModules', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ControlRigSpline', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ControlRig', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'DeformerGraph', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'IKRig', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'MotionWarping', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'PoseSearch', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'Bridge', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'GameplayCameras', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosVD', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'AnimationSharing', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryMode', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ModelingToolsEditorMode', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'LightMixer', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ObjectMixer', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'UVEditor', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'DatasmithContent', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'MotionTrajectory', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'SkeletalMeshModelingTools', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosCaching', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosNiagara', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ChaosSolverPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'Chooser', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'Dataflow', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'FullBodyIK', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryCollectionPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'Landmass', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'MeshModelingToolsetExp', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'MetaHumanProjectUtilities', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'PythonScriptPlugin', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'ToolPresets', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'Water', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'NiagaraSimCaching', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'Niagara', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'Interchange', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'SequencerScripting', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'PCGGeometryScriptInterop', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'PCG', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'AudioSynesthesia', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'AudioWidgets', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:414][  0]LogShaderLibrary: Display: Tried to open shader library 'CommonUI', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryProcessing', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'GeometryScripting', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'MeshModelingToolset', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'Metasound', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'RigVM', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'WaveTable', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'TraceUtilities', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:415][  0]LogShaderLibrary: Display: Tried to open shader library 'Takes', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.54:417][  0]LogShaderLibrary: Display: Using IoDispatcher for shader code library BET. Total 5014 unique shaders.
+[2025.02.02-04.10.54:417][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library BET
+[2025.02.02-04.10.54:417][  0]LogShaderLibrary: Display: Logical shader library 'BET' has been created as a monolithic library
+[2025.02.02-04.10.54:417][  0]LogRHI: FPipelineCacheFile Header Game Version: 0
+[2025.02.02-04.10.54:417][  0]LogRHI: FPipelineCacheFile Header Engine Data Version: 28
+[2025.02.02-04.10.54:417][  0]LogRHI: FPipelineCacheFile Header TOC Offset: 119255
+[2025.02.02-04.10.54:417][  0]LogRHI: FPipelineCacheFile File Size: 214036 Bytes
+[2025.02.02-04.10.54:419][  0]LogRHI: Opened FPipelineCacheFile: ../../../BET/Content/PipelineCaches/Windows/BET_PCD3D_SM6.stable.upipelinecache (GUID: 714D1EF042552E811639E1AE3F721DDA) with 780 entries.
+[2025.02.02-04.10.54:419][  0]LogRHI: Display: FPipelineCacheFile[BET] opened BET, filename BET, guid 714D1EF042552E811639E1AE3F721DDA. 
+[2025.02.02-04.10.54:419][  0]LogRHI: FShaderPipelineCache::BeginNextPrecompileCacheTask() - BET begining compile.
+[2025.02.02-04.10.54:419][  0]LogRHI: Display: FShaderPipelineCache starting pipeline cache 'BET' and enqueued 780 tasks for precompile. (cache contains 780, 780 eligible, 0 had missing shaders. 0 already compiled). BatchSize 50 and BatchTime 16.000000.
+[2025.02.02-04.10.54:419][  0]LogRHI: Base name for record PSOs is C:/Users/Jamin/AppData/Local/BET/Saved/CollectedPSOs/UE5-CL-0-BET_PCD3D_SM6_B277064549956D1186A7FAA36E7B448F.rec.upipelinecache
+[2025.02.02-04.10.54:420][  0]LogRHI: FPipelineCacheFile: GarbageCollectUserCache() Begin
+[2025.02.02-04.10.54:420][  0]LogRHI: User cache GC is disabled
+[2025.02.02-04.10.54:420][  0]LogRHI: FPipelineCacheFile: GarbageCollectUserCache() End
+[2025.02.02-04.10.54:433][  0]LogRHI: FPipelineCacheFile Header Game Version: 0
+[2025.02.02-04.10.54:433][  0]LogRHI: FPipelineCacheFile Header Engine Data Version: 28
+[2025.02.02-04.10.54:433][  0]LogRHI: FPipelineCacheFile Header TOC Offset: 5495
+[2025.02.02-04.10.54:433][  0]LogRHI: FPipelineCacheFile File Size: 8210 Bytes
+[2025.02.02-04.10.54:433][  0]LogRHI: Opened FPipelineCacheFile: C:/Users/Jamin/AppData/Local/BET/Saved/BET_PCD3D_SM6.upipelinecache (GUID: AA1FC7B04C2DC6D4098775970C01B132) with 21 entries.
+[2025.02.02-04.10.54:433][  0]LogRHI: Display: FPipelineCacheFile User cache [key:BET_usr] opened 'BET'=1, filename BET, guid AA1FC7B04C2DC6D4098775970C01B132. 
+[2025.02.02-04.10.54:433][  0]LogShaderLibrary: Display: Tried to open again shader library 'BET', but could not find new components for it (existing components: 1).
+[2025.02.02-04.10.54:433][  0]LogPakFile: New pak file ../../../BET/Content/Paks/BET-Windows.pak added to pak precacher.
+[2025.02.02-04.10.54:434][  0]LogInit: Using OS detected language (en-US).
+[2025.02.02-04.10.54:434][  0]LogInit: Using OS detected locale (en-US).
+[2025.02.02-04.10.54:434][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so 'en' will be used for the language.
+[2025.02.02-04.10.54:435][  0]LogAssetRegistry: FAssetRegistry took 0.0005 seconds to start up
+[2025.02.02-04.10.54:653][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2025.02.02-04.10.54:666][  0]LogDeviceProfileManager: Active device profile: [0000023E3A564AE0][0000023E650F24A0 66] Windows
+[2025.02.02-04.10.54:982][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+[2025.02.02-04.10.54:982][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO On Lambda=30, Effort=High
+[2025.02.02-04.10.54:983][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Enabled
+[2025.02.02-04.10.55:221][  0]LogPackageLocalizationCache: Processed 58 localized package path(s) for 1 prioritized culture(s) in 0.000127 seconds
+[2025.02.02-04.10.55:251][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.001 s
+[2025.02.02-04.10.55:251][  0]Warning: While importing text for property 'ActionTag' in 'UIInputAction':
+[2025.02.02-04.10.55:251][  0]Warning: ImportText (ActionTag): Missing opening parenthesis: ,DefaultDisplayName="",KeyMappings=((Key=Gamepad_FaceButton_Bottom)))
+[2025.02.02-04.10.55:251][  0]Warning: While importing text for property 'ActionTag' in 'UIInputAction':
+[2025.02.02-04.10.55:251][  0]Warning: ImportText (ActionTag): Missing opening parenthesis: ,DefaultDisplayName="",KeyMappings=((Key=Gamepad_FaceButton_Right)))
+[2025.02.02-04.10.55:251][  0]Warning: While importing text for property 'ActionTag' in 'UIInputAction':
+[2025.02.02-04.10.55:251][  0]Warning: ImportText (ActionTag): Missing opening parenthesis: ,DefaultDisplayName="",KeyMappings=((Key=Gamepad_LeftShoulder)))
+[2025.02.02-04.10.55:251][  0]Warning: While importing text for property 'ActionTag' in 'UIInputAction':
+[2025.02.02-04.10.55:251][  0]Warning: ImportText (ActionTag): Missing opening parenthesis: ,DefaultDisplayName="",KeyMappings=((Key=Gamepad_RightShoulder)))
+[2025.02.02-04.10.55:251][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2025.02.02-04.10.55:251][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2025.02.02-04.10.55:298][  0]LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+[2025.02.02-04.10.55:298][  0]LogMoviePlayer: Initializing movie player
+[2025.02.02-04.10.55:298][  0]LogGameAnalyticsAnalytics: Display: FAnalyticsGameAnalytics Constructor
+[2025.02.02-04.10.55:438][  0]LogSteamAudio: Initialized module SteamAudio.
+[2025.02.02-04.10.55:478][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2025.02.02-04.10.55:479][  0]LogMetasoundEngine: MetaSound Engine Initialized
+[2025.02.02-04.10.55:481][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Plugins/Runtime/AudioWidgets/Content/Resources/ScrubHandleDown_Clamped.png' error.
+[2025.02.02-04.10.55:481][  0]LogSlate: Could not find file for Slate resource: ../../../Engine/Plugins/Runtime/AudioWidgets/Content/Resources/ScrubHandleDown_Clamped.png
+[2025.02.02-04.10.55:504][  0]LogSockets: SteamSockets: Initializing Network Relay
+[2025.02.02-04.10.55:525][  0]LogUObjectArray: 29728 objects as part of root set at end of initial load.
+[2025.02.02-04.10.55:525][  0]LogUObjectArray: 4 objects are not in the root set, but can never be destroyed because they are in the DisregardForGC set.
+[2025.02.02-04.10.55:526][  0]LogUObjectAllocator: 6668240 out of 0 bytes used by permanent object pool.
+[2025.02.02-04.10.55:526][  0]LogUObjectArray: CloseDisregardForGC: 29728/29728 objects in disregard for GC pool
+[2025.02.02-04.10.55:526][  0]LogStreaming: Display: AsyncLoading2 - NotifyRegistrationComplete: Registered 29236 public script object entries (755.98 KB)
+[2025.02.02-04.10.55:527][  0]LogStreaming: Display: AsyncLoading2 - Thread Started: true, IsInitialLoad: false
+[2025.02.02-04.10.55:527][  0]LogEngine: Initializing Engine...
+[2025.02.02-04.10.55:527][  0]LogGameFeatures: Initializing game features subsystem
+[2025.02.02-04.10.55:527][  0]LogSentrySdk: Sentry plugin auto initialization: true
+[2025.02.02-04.10.55:529][  0]LogSentrySdk: using database path "C:\Program Files (x86)\Steam\steamapps\common\Backrooms_Escape_Together\BET\.sentry-native"
+[2025.02.02-04.10.55:531][  0]LogSentrySdk: Verbose: starting transport
+[2025.02.02-04.10.55:533][  0]LogSentrySdk: Verbose: starting background worker thread
+[2025.02.02-04.10.55:533][  0]LogSentrySdk: Verbose: starting backend
+[2025.02.02-04.10.55:533][  0]LogSentrySdk: Verbose: starting crashpad backend with handler "C:\Program Files (x86)\Steam\steamapps\common\Backrooms_Escape_Together\BET\Plugins\sentry-unreal\Binaries\Win64\crashpad_handler.exe"
+[2025.02.02-04.10.55:534][  0]LogSentrySdk: Verbose: background worker thread started
+[2025.02.02-04.10.55:535][  0]LogSentrySdk: Verbose: using minidump URL "https://o4504192745930752.ingest.sentry.io:443/api/4504192750714880/minidump/?sentry_client=sentry.native.unreal/0.7.6&sentry_key=9101ec7492f246db9015c390a990cdf2"
+[2025.02.02-04.10.55:636][  0]LogSentrySdk: Warning: crashpad WER handler module not found
+[2025.02.02-04.10.55:636][  0]LogSentrySdk: started crashpad client handler
+[2025.02.02-04.10.55:637][  0]LogRHI: Warning: FShaderPipelineCache BET completed 780 tasks in 0.17s (1.18s wall time since intial open).
+[2025.02.02-04.10.55:646][  0]LogSentrySdk: Verbose: processing and pruning old runs
+[2025.02.02-04.10.55:649][  0]LogSentrySdk: Sentry initialization completed with result 0 (0 on success).
+[2025.02.02-04.10.55:649][  0]LogWindows: Attached monitors:
+[2025.02.02-04.10.55:649][  0]LogWindows:     resolution: 2560x1440, work area: (0, 0) -> (2560, 1392), device: '\\.\DISPLAY1' [PRIMARY]
+[2025.02.02-04.10.55:649][  0]LogWindows: Found 1 attached monitors.
+[2025.02.02-04.10.55:649][  0]LogWindows: Gathering driver information using Windows Setup API
+[2025.02.02-04.10.55:660][  0]LogGameFeatures: Scanning for built-in game feature plugins
+[2025.02.02-04.10.55:660][  0]LogGameFeatures: Loading 123 builtins
+[2025.02.02-04.10.55:660][  0]LogGameFeatures: Display: Creating GameFeaturePlugin StateMachine using Identifier:SessionLifecycleReporting.uplugin from PluginURL:file:../../../BET/Plugins/GameFeatures/SessionLifecycleReporting/SessionLifecycleReporting.uplugin
+[2025.02.02-04.10.55:660][  0]LogPackageLocalizationCache: Processed 1 localized package path(s) for 1 prioritized culture(s) in 0.000008 seconds
+[2025.02.02-04.10.55:661][  0]LogShaderLibrary: Display: Opening a chunked shader library for plugin 'SessionLifecycleReporting' is ignored. Chunked libraries for plugins are not supported.
+[2025.02.02-04.10.55:661][  0]LogShaderLibrary: Display: Tried to open shader library 'SessionLifecycleReporting', but could not find it (only tried to open it as a monolithic library).
+[2025.02.02-04.10.55:662][  0]LogGameFeatures: Display: Game feature 'SessionLifecycleReporting' loaded successfully. Ending state: Active, [Active, Active]
+[2025.02.02-04.10.55:662][  0]LogStats: BuiltInGameFeaturePlugins loaded. -  0.003 s
+[2025.02.02-04.10.55:662][  0]LogNetVersion: Set ProjectVersion to 0.9.4. Version Checksum will be recalculated on next use.
+[2025.02.02-04.10.55:662][  0]LogInit: Texture streaming: Enabled
+[2025.02.02-04.10.55:662][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2025.02.02-04.10.55:662][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2025.02.02-04.10.55:662][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2025.02.02-04.10.55:663][  0]LogAudio: Display: AudioInfo: 'OPUS' Registered
+[2025.02.02-04.10.55:748][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: AudioInfo: 'OGG' Registered
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: AudioInfo: 'ADPCM' Registered
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: AudioInfo: 'PCM' Registered
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: AudioInfo: 'BINKA' Registered
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: AudioInfo: 'RADA' Registered
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: Audio Device Manager Initialized
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2025.02.02-04.10.55:748][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.02.02-04.10.55:748][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.02.02-04.10.55:748][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.02.02-04.10.55:748][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.02.02-04.10.55:748][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.02.02-04.10.55:748][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.02.02-04.10.55:748][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: Audio Spatialization Plugin: Steam Audio Spatialization is external send: 0
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.02.02-04.10.55:748][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.02.02-04.10.55:764][  0]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.02.02-04.10.55:805][  0]LogAudioMixer: Display: Using Audio Hardware Device Speakers (2- Xbox Wireless Headset)
+[2025.02.02-04.10.55:805][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.02.02-04.10.55:806][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.02.02-04.10.55:806][  0]LogStreaming: Warning: LoadPackage: SkipPackage: /Game/Developer/Blueprints/SS_SteamAudioReverb (0x12773C5EA48C1BB7) - The package to load does not exist on disk or in the loader
+[2025.02.02-04.10.55:806][  0]LogUObjectGlobals: Warning: Failed to find object 'Object /Game/Developer/Blueprints/SS_SteamAudioReverb.SS_SteamAudioReverb'
+[2025.02.02-04.10.55:806][  0]LogAudioMixer: Display: Submix unset or invalid in 'AudioSettings': Using engine asset 'MasterReverbSubmixDefault'
+[2025.02.02-04.10.55:806][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.02.02-04.10.55:807][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2025.02.02-04.10.55:807][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2025.02.02-04.10.55:807][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2025.02.02-04.10.55:807][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=1
+[2025.02.02-04.10.55:807][  0]LogInit: FAudioDevice initialized with ID 1.
+[2025.02.02-04.10.55:808][  0]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 1
+[2025.02.02-04.10.55:811][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.02.02-04.10.55:811][  0]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.02.02-04.10.55:814][  0]LogStringTable: Warning: Failed to find string table entry for '/Game/UI/StringTables/ST_Localization.ST_Localization' 'DetectingSettings'. Did you forget to add a string table redirector?
+[2025.02.02-04.10.55:814][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2025.02.02-04.10.55:814][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.02.02-04.10.55:815][  0]LogEnhancedInput: Enhanced Input local player subsystem has initalized the user settings!
+[2025.02.02-04.10.55:815][  0]LogUIActionRouter: Display: Found 0 derived classes when attemping to create action router (CommonUIActionRouterBase)
+[2025.02.02-04.10.55:815][  0]LogInit: Display: Game Engine Initialized.
+[2025.02.02-04.10.55:817][  0]LogDLSS: FDLSSModule::StartupModule Enter
+[2025.02.02-04.10.55:817][  0]LogDLSS: PluginBaseDir ../../../BET/Plugins/DLSS
+[2025.02.02-04.10.55:817][  0]LogDLSS: NGXBinariesDir ../../../BET/Plugins/DLSS/Binaries/ThirdParty/Win64/
+[2025.02.02-04.10.55:817][  0]LogDLSS: GDynamicRHIName NVIDIA D3D12
+[2025.02.02-04.10.55:817][  0]LogDLSS: Plugin settings: NGXAppId = 0
+[2025.02.02-04.10.55:817][  0]LogDLSS: NGX Application ID not specified, using the Project ID by default.
+[2025.02.02-04.10.55:817][  0]LogDLSSNGXRHI: FNGXRHIModule::StartupModule Enter
+[2025.02.02-04.10.55:817][  0]LogDLSSNGXRHI: FNGXRHIModule::StartupModule Leave
+[2025.02.02-04.10.55:817][  0]LogDLSSNGXRHI: Searching for custom and generic DLSS binaries
+[2025.02.02-04.10.55:817][  0]LogDLSSNGXRHI: NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:\Program Files (x86)\Steam\steamapps\common\Backrooms_Escape_Together\BET\Binaries\ThirdParty\NVIDIA\NGX\Win64\
+[2025.02.02-04.10.55:817][  0]LogDLSSNGXRHI: NVIDIA NGX DLSS binary nvngx_dlss.dll not found in search path C:\Program Files (x86)\Steam\steamapps\common\Backrooms_Escape_Together\Binaries\ThirdParty\NVIDIA\NGX\Win64\
+[2025.02.02-04.10.55:817][  0]LogDLSSNGXRHI: NVIDIA NGX DLSS binary nvngx_dlss.dll found in search path C:\Program Files (x86)\Steam\steamapps\common\Backrooms_Escape_Together\BET\Plugins\DLSS\Binaries\ThirdParty\Win64\
+[2025.02.02-04.10.55:817][  0]LogDLSSNGXRHI: DLSS model OTA update enabled
+[2025.02.02-04.10.55:826][  0]LogStreamlineAPI: [Info]: [22-10-55][streamline][info][tid:24108][1s:904ms:928us]commonentry.cpp:911[ngxLog]  using path for models: C:\ProgramData/NVIDIA/NGX/models/
+[2025.02.02-04.10.55:827][  0]LogStreamlineAPI: [Info]: [22-10-55][streamline][info][tid:24108][1s:906ms:080us]commonentry.cpp:911[ngxLog]  listItem.engineVersion .* listItem.genericCMSId 86aa7b4
+[2025.02.02-04.10.55:827][  0]LogStreamlineAPI: [Info]: [22-10-55][streamline][info][tid:24108][1s:906ms:106us]commonentry.cpp:911[ngxLog]   project id 3F9D696D4363312194B0ECB2671E899F cms id B9FBD50
+[2025.02.02-04.10.55:827][  0]LogStreamlineAPI: [Info]: [22-10-55][streamline][info][tid:24108][1s:906ms:122us]commonentry.cpp:911[ngxLog]  listItem.engineVersion .* listItem.genericCMSId 8618954
+[2025.02.02-04.10.55:827][  0]LogStreamlineAPI: [Info]: [22-10-55][streamline][info][tid:24108][1s:906ms:131us]commonentry.cpp:911[ngxLog]  listItem.engineVersion .* listItem.genericCMSId b9b05cc
+[2025.02.02-04.10.55:827][  0]LogStreamlineAPI: [Info]: [22-10-55][streamline][info][tid:24108][1s:906ms:140us]commonentry.cpp:911[ngxLog]  listItem.engineVersion .* listItem.genericCMSId 876232c
+[2025.02.02-04.10.55:827][  0]LogStreamlineAPI: [Info]: [22-10-55][streamline][info][tid:24108][1s:906ms:148us]commonentry.cpp:911[ngxLog]  Found cms id 86aa7b4 for engine: ue4 engineVersion 5.4 projectID 8FE7BAF249289BCFF10E9A91D6C5E9D6
+[2025.02.02-04.10.55:832][  0]LogDLSSNGX: [SDK]: [2025-02-01 22:10:55] [NGXSafeInitializeLog:141] App logging hooks successfully initialized
+[2025.02.02-04.10.55:832][  0]LogDLSSNGX: [SDK]: [2025-02-01 22:10:55] [NGXLoadLibrary:269] error: failed to load NGXCore: 126 (C:\Program Files (x86)\Steam\steamapps\common\Backrooms_Escape_Together\BET\Binaries\Win64\_nvngx.dll)
+[2025.02.02-04.10.55:832][  0]LogDLSSNGX: [SDK]: [2025-02-01 22:10:55] [NGXLoadLibrary:269] error: failed to load NGXCore: 126 (C:\Program Files (x86)\Steam\steamapps\common\Backrooms_Escape_Together\BET\Binaries\Win64\nvngx.dll)
+[2025.02.02-04.10.55:833][  0]LogDLSSNGX: [SDK]: [2025-02-01 22:10:55] [NGXGetPathUsingQAI:138] Path to driverStore found using QAI: C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_adf5a840df867035
+[2025.02.02-04.10.55:842][  0]LogDLSSNGX: [Core]: [2025-02-01 22:10:55] [NGXSafeInitializeLog:133] App logging hooks successfully initialized
+[2025.02.02-04.10.55:855][  0]LogDLSSNGX: [Core]: [2025-02-01 22:10:55] [NGXCheckHardwareSupportUsingINF:287] error: failed GPU Architecture check
+[2025.02.02-04.10.55:855][  0]LogDLSSNGXD3D12RHI: NVSDK_NGX_D3D12_Init_with_ProjectID(ProjectID = 8FE7BAF249289BCFF10E9A91D6C5E9D6, EngineVersion=5.4, APIVersion = 0x15, Device=0000023E4490C2F0) -> (3134193665 NVSDK_NGX_Result_FAIL_FeatureNotSupported)
+[2025.02.02-04.10.55:855][  0]LogDLSSNGX: [SDK]: [2025-02-01 22:10:55] [NGXSafeInitializeLog:141] App logging hooks successfully initialized
+[2025.02.02-04.10.55:855][  0]LogDLSSNGX: [Core]: [2025-02-01 22:10:55] [NGXSafeInitializeLog:133] App logging hooks successfully initialized
+[2025.02.02-04.10.55:867][  0]LogDLSSNGX: [Core]: [2025-02-01 22:10:55] [NGXCheckHardwareSupportUsingINF:287] error: failed GPU Architecture check
+[2025.02.02-04.10.55:867][  0]LogDLSSNGXD3D12RHI: NVSDK_NGX_D3D12_Init_with_ProjectID(ProjectID = 8FE7BAF249289BCFF10E9A91D6C5E9D6, EngineVersion=5.4, APIVersion = 0x14, Device=0000023E4490C2F0) -> (3134193665 NVSDK_NGX_Result_FAIL_FeatureNotSupported)
+[2025.02.02-04.10.55:878][  0]LogDLSSNGX: [Core]: [2025-02-01 22:10:55] [NGXCheckHardwareSupportUsingINF:287] error: failed GPU Architecture check
+[2025.02.02-04.10.55:878][  0]LogDLSSNGXD3D12RHI: NVSDK_NGX_D3D12_Init_with_ProjectID(ProjectID = 8FE7BAF249289BCFF10E9A91D6C5E9D6, EngineVersion=5.4, APIVersion = 0x13, Device=0000023E4490C2F0) -> (3134193665 NVSDK_NGX_Result_FAIL_FeatureNotSupported)
+[2025.02.02-04.10.55:878][  0]LogDLSSNGXD3D12RHI: NVSDK_NGX_D3D12_Init (Log C:/Users/Jamin/AppData/Local/BET/Saved/Logs/NGX/NGX_2025.02.01-22.10.55_9C181A9743B8BE3CAD1AABAAF1AE9E4E) -> (3134193665 NVSDK_NGX_Result_FAIL_FeatureNotSupported)
+[2025.02.02-04.10.55:878][  0]LogDLSS: NVIDIA NGX DLSS supported 0
+[2025.02.02-04.10.55:878][  0]LogDLSS: FDLSSModule::StartupModule Leave
+[2025.02.02-04.10.55:878][  0]LogStreamline: FStreamlineCoreModule::StartupModule Enter
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: SLisFeatureSupported(kFeatureDLSS_G) -> (6, Result::eErrorNoSupportedAdapterFound)
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: SLgetFeatureVersion(kFeatureDLSS_G)  versionSL = 2.4.10, versionNGX = 0.0.0 -> (0, Result::eOk)
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: SLgetFeatureRequirements(kFeatureDLSS_G) -> (0, Result::eOk)
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: FeatureRequirements kFeatureDLSS_G: flags FeatureRequirementFlags::eHardwareSchedulingRequired|FeatureRequirementFlags::eVSyncOffRequired|FeatureRequirementFlags::eVulkanSupported|FeatureRequirementFlags::eD3D12Supported|
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: maxNumCPUThreads : 0
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: maxNumViewports  : 0
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: osVersion     detected: 10.0.22631, required: 10.0.19041
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: driverVersion detected: 566.14.0, required: 512.15.0
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: requiredTags (0): {}
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: SLisFeatureSupported(kFeatureDeepDVC) -> (31, Result::eErrorFeatureMissing)
+[2025.02.02-04.10.55:879][  0]LogStreamline: RegisterStreamlineReflexHooks Enter
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: SLisFeatureSupported(kFeatureReflex) -> (0, Result::eOk)
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: SLgetFeatureVersion(kFeatureReflex)  versionSL = 2.4.10, versionNGX = 0.0.0 -> (0, Result::eOk)
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: SLgetFeatureRequirements(kFeatureReflex) -> (0, Result::eOk)
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: FeatureRequirements kFeatureReflex: flags FeatureRequirementFlags::eVulkanSupported|FeatureRequirementFlags::eD3D12Supported|FeatureRequirementFlags::eD3D11Supported
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: maxNumCPUThreads : 0
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: maxNumViewports  : 0
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: osVersion     detected: 10.0.22631, required: 10.0.0
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: driverVersion detected: 566.14.0, required: 512.15.0
+[2025.02.02-04.10.55:879][  0]LogStreamlineRHI: requiredTags (0): {}
+[2025.02.02-04.10.55:880][  0]LogStreamline: FStreamlineMaxTickRateHandler::Initialize sl::ReflexState::lowLatencyAvailable=1
+[2025.02.02-04.10.55:880][  0]LogStreamline: FStreamlineMaxTickRateHandler::Initialize sl::ReflexState::latencyReportAvailable=1
+[2025.02.02-04.10.55:880][  0]LogStreamline: FStreamlineLatencyMarkers::Initialize sl::ReflexState::flashIndicatorDriverControlled=1
+[2025.02.02-04.10.55:880][  0]LogStreamline: RegisterStreamlineReflexHooks Leave
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: SLisFeatureSupported(kFeatureImGUI) -> (31, Result::eErrorFeatureMissing)
+[2025.02.02-04.10.55:880][  0]LogStreamline: NVIDIA Streamline supported 1
+[2025.02.02-04.10.55:880][  0]LogStreamline: FStreamlineCoreModule::StartupModule Leave
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: SLisFeatureSupported(kFeaturePCL) -> (0, Result::eOk)
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: SLgetFeatureVersion(kFeaturePCL)  versionSL = 2.4.10, versionNGX = 0.0.0 -> (0, Result::eOk)
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: SLgetFeatureRequirements(kFeaturePCL) -> (0, Result::eOk)
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: FeatureRequirements kFeaturePCL: flags FeatureRequirementFlags::eVulkanSupported|FeatureRequirementFlags::eD3D12Supported|FeatureRequirementFlags::eD3D11Supported
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: maxNumCPUThreads : 0
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: maxNumViewports  : 0
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: osVersion     detected: 10.0.22631, required: 10.0.0
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: driverVersion detected: 566.14.0, required: 512.15.0
+[2025.02.02-04.10.55:880][  0]LogStreamlineRHI: requiredTags (0): {}
+[2025.02.02-04.10.55:882][  0]LogIris: FPolymorphicNetSerializerScriptStructCache::InitForType Updated CachedTypedIds for base GameplayEffectContext, NumCachedTypeIDs: 1
+[2025.02.02-04.10.55:882][  0]LogIris: FPolymorphicNetSerializerScriptStructCache::InitForType Updated CachedTypedIds for base GameplayAbilityTargetData, NumCachedTypeIDs: 4
+[2025.02.02-04.10.55:882][  0]LogIris: FPolymorphicNetSerializerScriptStructCache::InitForType Updated CachedTypedIds for base RootMotionSource, NumCachedTypeIDs: 6
+[2025.02.02-04.10.55:882][  0]LogInit: Display: Starting Game.
+[2025.02.02-04.10.55:882][  0]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Maps/BR_MainMenu/L_Startup?Name=Player"
+[2025.02.02-04.10.55:882][  0]LogNet: Browse: /Game/Maps/BR_MainMenu/L_Startup?Name=Player
+[2025.02.02-04.10.55:882][  0]LogLoad: LoadMap: /Game/Maps/BR_MainMenu/L_Startup?Name=Player
+[2025.02.02-04.10.55:882][  0]LogWorld: BeginTearingDown for /Temp/Untitled_0
+[2025.02.02-04.10.55:882][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2025.02.02-04.10.55:882][  0]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.02.02-04.10.55:882][  0]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.02.02-04.10.55:883][  0]LogStreaming: Display: 0.004 ms for processing 46 objects in RemoveUnreachableObjects(Queued=0, Async=0). Removed 2 (123->121) packages and 2 (150->148) public exports.
+[2025.02.02-04.10.55:883][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.02.02-04.10.55:885][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.75ms
+[2025.02.02-04.10.55:887][  0]LogUIActionRouter: Cleaned out [0] inactive UI action bindings
+[2025.02.02-04.10.55:891][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'L_Startup'.
+[2025.02.02-04.10.55:891][  0]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.02.02-04.10.55:894][  0]LogLoad: Game class is 'BP_LobbyGameMode_C'
+[2025.02.02-04.10.55:894][  0]LogWorld: Bringing World /Game/Maps/BR_MainMenu/L_Startup.L_Startup up for play (max tick rate 0) at 2025.02.01-22.10.55
+[2025.02.02-04.10.55:894][  0]LogWorld: Bringing up level for play took: 0.000365
+[2025.02.02-04.10.55:895][  0]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2025.02.02-04.10.55:899][  0]LogSlate: Took 0.000242 seconds to synchronously load lazily loaded font '../../../BET/Content/Slate/VCR_OSD_MONO_RU.ufont' (31K)
+[2025.02.02-04.10.55:899][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.55:915][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.55:960][  0]LogVoiceEncode: Display: EncoderVersion: libopus unknown
+[2025.02.02-04.10.55:960][  0]LogOnlineVoice: OSS: StopLocalVoiceProcessing(0) returned 0xFFFFFFFF
+[2025.02.02-04.10.55:960][  0]LogOnlineVoice: OSS: Stopping networked voice for user: 0
+[2025.02.02-04.10.55:960][  0]LogLoad: Took 0.078241 seconds to LoadMap(/Game/Maps/BR_MainMenu/L_Startup)
+[2025.02.02-04.10.55:960][  0]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Maps/BR_MainMenu/L_Startup
+[2025.02.02-04.10.55:965][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.55:983][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.55:983][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.02.02-04.10.55:983][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.02.02-04.10.55:983][  0]LogRHI: FShaderPipelineCache::BeginNextPrecompileCacheTask() - BET_usr begining compile.
+[2025.02.02-04.10.55:983][  0]LogRHI: Display: FShaderPipelineCache starting pipeline cache 'BET_usr' and enqueued 20 tasks for precompile. (cache contains 21, 21 eligible, 1 had missing shaders. 0 already compiled). BatchSize 68 and BatchTime 16.000000.
+[2025.02.02-04.10.55:989][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.55:993][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.55:994][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.55:999][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:001][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:002][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:003][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:004][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:005][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:006][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:007][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:008][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:009][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:010][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:011][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:025][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:027][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:028][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:029][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:030][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:031][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:032][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:033][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:034][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:035][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:036][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:037][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:038][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:038][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:039][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:040][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:041][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:042][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:043][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:044][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:045][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:047][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:048][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:049][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:050][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:051][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:052][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:053][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:054][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:054][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:055][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:056][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:057][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:059][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:060][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:061][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:062][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:063][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:064][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:064][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:065][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:067][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:068][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:069][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:070][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:071][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:072][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:073][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:074][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:074][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:075][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:076][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:077][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:079][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:080][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:081][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:082][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:083][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:084][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:085][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:086][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:088][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:089][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:091][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:092][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:094][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:095][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:096][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:097][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:099][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:100][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:101][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:102][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:103][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:104][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:105][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:106][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:107][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:108][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:110][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:112][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:113][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:114][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:115][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:116][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:117][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:119][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:121][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:122][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:125][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:127][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:128][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:131][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:133][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:135][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:138][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:139][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:141][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:143][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:144][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:146][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:147][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:149][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:150][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:151][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:152][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:153][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:154][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:156][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:157][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:158][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:159][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:161][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:162][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:163][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:164][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:164][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:165][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:167][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:168][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:169][  0]LogConfig: Display: Shaders remaining: 20
+[2025.02.02-04.10.56:224][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:225][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:226][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:228][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:229][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:230][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:231][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:232][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:233][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:234][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:235][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:237][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:238][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:239][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:241][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:242][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:243][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:244][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:244][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:245][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:246][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:247][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:249][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:250][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:251][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:252][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:252][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:253][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:254][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:255][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:256][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:257][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:258][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:259][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:260][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:261][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:262][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:263][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:263][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:264][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:265][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:266][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:267][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:268][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:269][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:270][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:271][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:272][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:273][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:273][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:274][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:275][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:276][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:277][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:277][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:279][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:280][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:280][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:281][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:282][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:283][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:284][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:285][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:286][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:287][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:288][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:289][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:290][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:291][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:292][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:293][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:294][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:295][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:296][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:297][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:298][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:299][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:300][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:301][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:302][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:303][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:303][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:304][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:306][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:307][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:308][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:309][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:310][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:312][  0]LogConfig: Display: Shaders remaining: 1
+[2025.02.02-04.10.56:313][  0]LogRHI: Warning: FShaderPipelineCache BET_usr completed 20 tasks in 0.00s (0.11s wall time since intial open).
+[2025.02.02-04.10.56:313][  0]LogConfig: Display: Precompilation complete
+[2025.02.02-04.10.56:313][  0]LogLevel: ActivateLevel /Game/Maps/BR_MainMenu/BR_MainMenu 1 1 1
+[2025.02.02-04.10.56:313][  0]LogConfig: Display: Streamed in Main Menu.
+[2025.02.02-04.10.56:313][  0]LogRHI: FShaderPipelineCache::BeginNextPrecompileCacheTask() - Finished, no jobs remaining.
+[2025.02.02-04.10.56:314][  0]LogRHI: Display: ShaderPipelineCache: Paused Batching. 1
+[2025.02.02-04.10.56:379][  0]LogRHI: Display: ShaderPipelineCache: Resumed Batching. 0
+[2025.02.02-04.10.56:379][  0]LogRHI: Display: ShaderPipelineCache: Batching Resumed.
+[2025.02.02-04.10.56:384][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2025.02.02-04.10.56:384][  0]LogLoad: (Engine Initialization) Total time: 6.26 seconds
+[2025.02.02-04.10.56:389][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2025.02.02-04.10.56:444][  1]LogStreaming: Display: ULevelStreaming::RequestLevel(/Game/Maps/BR_MainMenu/BR_MainMenu) is flushing async loading
+[2025.02.02-04.10.56:444][  1]LogStreaming: Display: FlushAsyncLoading(): 0 QueuedPackages, 2 AsyncPackages
+[2025.02.02-04.10.56:553][  2]LogBlueprintUserMessages: [BP_GraphicSettingsWidget] 2560x1440
+[2025.02.02-04.10.56:561][  2]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.02.02-04.10.56:561][  2]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2025.02.02-04.10.56:561][  2]LogBlueprintUserMessages: [W_MainMenu] CONNECTED to Steam
+[2025.02.02-04.10.56:738][  3]LogSlate: Took 0.000201 seconds to synchronously load lazily loaded font '../../../BET/Content/UI/Fonts/TitilliumWeb-SemiBold.ufont' (56K)
+[2025.02.02-04.10.56:833][  4]LogRHI: Display: Encountered a new compute PSO: 217772397
+[2025.02.02-04.10.59:180][ 78]LogSlate: Took 0.004128 seconds to synchronously load lazily loaded font '../../../BET/Content/UI/Fonts/VCR_OSD_MONO_RU_AS.ufont' (3010K)
+[2025.02.02-04.11.57:503][969]LogUIActionRouter: Cleaned out [0] inactive UI action bindings
+[2025.02.02-04.11.57:503][969]LogStreaming: Display: 0.004 ms for processing 38 objects in RemoveUnreachableObjects(Queued=0, Async=0). Removed 1 (340->339) packages and 1 (770->769) public exports.
+[2025.02.02-04.12.30:349][ 35]LogBlueprintUserMessages: [W_MainMenu] Beginning Lobby Search...
+[2025.02.02-04.12.30:382][ 36]LogOnlineSession: Warning: STEAM: Unable to set search parameter PublicLobby: Value=true : Equals : -1
+[2025.02.02-04.12.30:658][ 44]LogOnlineSession: STEAM: Found 50 lobbies, finalizing the search
+[2025.02.02-04.12.30:658][ 44]LogOnlineSession: STEAM: Search result 0: LobbyId=Lobby[0x18...10B1], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:658][ 44]LogOnlineSession: STEAM: Search result 1: LobbyId=Lobby[0x18...36C9], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:659][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:659][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...36C9]'
+[2025.02.02-04.12.30:659][ 44]LogOnlineSession: STEAM: Search result 2: LobbyId=Lobby[0x18...961F], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:660][ 44]LogOnlineSession: STEAM: Search result 3: LobbyId=Lobby[0x18...F4AB], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:660][ 44]LogOnlineSession: STEAM: Search result 4: LobbyId=Lobby[0x18...BA59], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:660][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:660][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...BA59]'
+[2025.02.02-04.12.30:661][ 44]LogOnlineSession: STEAM: Search result 5: LobbyId=Lobby[0x18...7429], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:661][ 44]LogOnlineSession: STEAM: Search result 6: LobbyId=Lobby[0x18...B6CD], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:661][ 44]LogOnlineSession: STEAM: Search result 7: LobbyId=Lobby[0x18...BA85], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:662][ 44]LogOnlineSession: STEAM: Search result 8: LobbyId=Lobby[0x18...3F2F], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:663][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:663][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...3F2F]'
+[2025.02.02-04.12.30:663][ 44]LogOnlineSession: STEAM: Search result 9: LobbyId=Lobby[0x18...DCB4], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:663][ 44]LogOnlineSession: STEAM: Search result 10: LobbyId=Lobby[0x18...7BA9], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:664][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:664][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...7BA9]'
+[2025.02.02-04.12.30:664][ 44]LogOnlineSession: STEAM: Search result 11: LobbyId=Lobby[0x18...53F0], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:664][ 44]LogOnlineSession: STEAM: Search result 12: LobbyId=Lobby[0x18...581D], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:665][ 44]LogOnlineSession: STEAM: Search result 13: LobbyId=Lobby[0x18...7E8E], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:665][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:665][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...7E8E]'
+[2025.02.02-04.12.30:665][ 44]LogOnlineSession: STEAM: Search result 14: LobbyId=Lobby[0x18...33F7], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:665][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:665][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...33F7]'
+[2025.02.02-04.12.30:666][ 44]LogOnlineSession: STEAM: Search result 15: LobbyId=Lobby[0x18...D9B4], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:666][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:666][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...D9B4]'
+[2025.02.02-04.12.30:666][ 44]LogOnlineSession: STEAM: Search result 16: LobbyId=Lobby[0x18...766E], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:667][ 44]LogOnlineSession: STEAM: Search result 17: LobbyId=Lobby[0x18...35C7], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:667][ 44]LogOnlineSession: STEAM: Search result 18: LobbyId=Lobby[0x18...D770], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:667][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:667][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...D770]'
+[2025.02.02-04.12.30:667][ 44]LogOnlineSession: STEAM: Search result 19: LobbyId=Lobby[0x18...B440], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:668][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:668][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...B440]'
+[2025.02.02-04.12.30:668][ 44]LogOnlineSession: STEAM: Search result 20: LobbyId=Lobby[0x18...F610], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:668][ 44]LogOnlineSession: STEAM: Search result 21: LobbyId=Lobby[0x18...375A], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:669][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:669][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...375A]'
+[2025.02.02-04.12.30:669][ 44]LogOnlineSession: STEAM: Search result 22: LobbyId=Lobby[0x18...9E52], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:670][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:670][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...9E52]'
+[2025.02.02-04.12.30:670][ 44]LogOnlineSession: STEAM: Search result 23: LobbyId=Lobby[0x18...BA2C], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:670][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:670][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...BA2C]'
+[2025.02.02-04.12.30:670][ 44]LogOnlineSession: STEAM: Search result 24: LobbyId=Lobby[0x18...F7B0], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:671][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:671][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...F7B0]'
+[2025.02.02-04.12.30:671][ 44]LogOnlineSession: STEAM: Search result 25: LobbyId=Lobby[0x18...7971], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:671][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:671][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...7971]'
+[2025.02.02-04.12.30:671][ 44]LogOnlineSession: STEAM: Search result 26: LobbyId=Lobby[0x18...FEBE], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:672][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:672][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...FEBE]'
+[2025.02.02-04.12.30:672][ 44]LogOnlineSession: STEAM: Search result 27: LobbyId=Lobby[0x18...9327], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:672][ 44]LogOnlineSession: STEAM: Search result 28: LobbyId=Lobby[0x18...3B74], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:672][ 44]LogOnlineSession: STEAM: Search result 29: LobbyId=Lobby[0x18...9ACE], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:673][ 44]LogOnlineSession: STEAM: Search result 30: LobbyId=Lobby[0x18...9109], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:673][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:674][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...9109]'
+[2025.02.02-04.12.30:674][ 44]LogOnlineSession: STEAM: Search result 31: LobbyId=Lobby[0x18...10D7], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:674][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:674][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...10D7]'
+[2025.02.02-04.12.30:674][ 44]LogOnlineSession: STEAM: Search result 32: LobbyId=Lobby[0x18...9AC9], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...9AC9]'
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: STEAM: Search result 33: LobbyId=Lobby[0x18...DFF8], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...DFF8]'
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: STEAM: Search result 34: LobbyId=Lobby[0x18...750B], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:675][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...750B]'
+[2025.02.02-04.12.30:676][ 44]LogOnlineSession: STEAM: Search result 35: LobbyId=Lobby[0x18...3E4B], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:676][ 44]LogOnlineSession: STEAM: Search result 36: LobbyId=Lobby[0x18...BBA5], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:676][ 44]LogOnlineSession: STEAM: Search result 37: LobbyId=Lobby[0x18...B30C], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:677][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:677][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...B30C]'
+[2025.02.02-04.12.30:677][ 44]LogOnlineSession: STEAM: Search result 38: LobbyId=Lobby[0x18...D34E], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:678][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:678][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...D34E]'
+[2025.02.02-04.12.30:678][ 44]LogOnlineSession: STEAM: Search result 39: LobbyId=Lobby[0x18...90AE], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:678][ 44]LogOnlineSession: STEAM: Search result 40: LobbyId=Lobby[0x18...FB21], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:678][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:678][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...FB21]'
+[2025.02.02-04.12.30:678][ 44]LogOnlineSession: STEAM: Search result 41: LobbyId=Lobby[0x18...7BAC], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:679][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:679][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...7BAC]'
+[2025.02.02-04.12.30:679][ 44]LogOnlineSession: STEAM: Search result 42: LobbyId=Lobby[0x18...DCC2], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:680][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:680][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...DCC2]'
+[2025.02.02-04.12.30:680][ 44]LogOnlineSession: STEAM: Search result 43: LobbyId=Lobby[0x18...B692], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:680][ 44]LogOnlineSession: STEAM: Search result 44: LobbyId=Lobby[0x18...BC65], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:680][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:680][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...BC65]'
+[2025.02.02-04.12.30:680][ 44]LogOnlineSession: STEAM: Search result 45: LobbyId=Lobby[0x18...FD9F], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:681][ 44]LogOnlineSession: STEAM: Search result 46: LobbyId=Lobby[0x18...FEDC], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:681][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:682][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...FEDC]'
+[2025.02.02-04.12.30:682][ 44]LogOnlineSession: STEAM: Search result 47: LobbyId=Lobby[0x18...FA09], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:682][ 44]LogOnlineSession: Warning: STEAM: Removed incompatible build: ServerBuildUniqueId = 0x0000032c, GetBuildUniqueId() = 0x00000009
+[2025.02.02-04.12.30:682][ 44]LogOnlineSession: Warning: STEAM: Unable to parse search result for lobby 'Lobby[0x18...FA09]'
+[2025.02.02-04.12.30:682][ 44]LogOnlineSession: STEAM: Search result 48: LobbyId=Lobby[0x18...98AE], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:683][ 44]LogOnlineSession: STEAM: Search result 49: LobbyId=Lobby[0x18...D39F], LobbyId.IsValid()=true, CSteamID(LobbyId).IsLobby()=true
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 14
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 15
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 14
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 16
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 17
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 24
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 23
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 28
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 29
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 28
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 34
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 30
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 62
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 28
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 30
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 37
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 35
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 38
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 35
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 40
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 41
+[2025.02.02-04.12.30:683][ 44]LogScript: Script Msg: Found a session. Ping is 43
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: CALFLOS
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 14
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: ROUXAL
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 15
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: UNIQ
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 14
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: TROMBICULA
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 16
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: SAKATAGIN
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 17
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: OI!
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 24
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: BOOBA
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 23
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: TACTICAL T
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 28
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: WOODEN18
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 29
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: KITTYMISFI
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 28
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: MOMOKAKURI
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 34
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: CORNBREADJ
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 30
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: K￡ﾗﾩTO
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 62
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: TYRO
+[2025.02.02-04.12.31:338][ 66]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 28
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: CAPSOLES
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 30
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: ATLASPBODY
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 37
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: MATT.HORST
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 35
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: M3ATBALL97
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 38
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: DOCTORIDIO
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 35
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: DYLANLIKES
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 40
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: SAYBUUR
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 41
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] ///////////////////////
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Lobby Name: DOUBLETWIX
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Public: false
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] In Progress: true
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] Build IDs Match! Server ID 9
+Client ID: 9PING: 43
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] NOT SHOWING SESSION
+[2025.02.02-04.12.31:338][ 67]LogBlueprintUserMessages: [W_MainMenu] 22 Lobbies Found.
+[2025.02.02-04.12.58:621][952]LogUIActionRouter: Cleaned out [0] inactive UI action bindings
+[2025.02.02-04.12.58:621][952]LogStreaming: Display: 0.001 ms for processing 11 objects in RemoveUnreachableObjects(Queued=0, Async=0). Removed 0 (339->339) packages and 0 (769->769) public exports.
+[2025.02.02-04.13.35:708][155]LogSlate: Took 0.001107 seconds to synchronously load lazily loaded font '../../../BET/Content/UI/Fonts/Handjet-Medium.ufont' (212K)
+[2025.02.02-04.13.59:739][935]LogUIActionRouter: Cleaned out [0] inactive UI action bindings
+[2025.02.02-04.15.00:859][919]LogUIActionRouter: Cleaned out [0] inactive UI action bindings
+[2025.02.02-04.15.04:955][ 52]Closing by request
+[2025.02.02-04.15.04:955][ 52]LogWindows: FPlatformMisc::RequestExit(0, UGameEngine::HandleExitCommand)
+[2025.02.02-04.15.04:955][ 52]LogWindows: FPlatformMisc::RequestExitWithStatus(0, 0, UGameEngine::HandleExitCommand)
+[2025.02.02-04.15.04:955][ 52]LogCore: Engine exit requested (reason: Win RequestExit)
+[2025.02.02-04.15.04:985][ 53]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2025.02.02-04.15.05:047][ 53]LogInit: Display: PreExit Game.
+[2025.02.02-04.15.05:047][ 53]LogWorld: BeginTearingDown for /Game/Maps/BR_MainMenu/L_Startup
+[2025.02.02-04.15.05:050][ 53]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+[2025.02.02-04.15.05:050][ 53]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+[2025.02.02-04.15.05:050][ 53]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+[2025.02.02-04.15.05:050][ 53]LogConfig: Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+[2025.02.02-04.15.05:050][ 53]LogConsoleManager: Warning: Setting the console variable 'r.Lumen.TranslucencyVolume.TraceFromVolume' with 'SetByScalability' was ignored as it is lower priority than the previous 'SetByProjectSetting'. Value remains '0'
+[2025.02.02-04.15.05:050][ 53]LogConfig: Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+[2025.02.02-04.15.05:050][ 53]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+[2025.02.02-04.15.05:050][ 53]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+[2025.02.02-04.15.05:051][ 53]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+[2025.02.02-04.15.05:051][ 53]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+[2025.02.02-04.15.05:051][ 53]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+[2025.02.02-04.15.05:051][ 53]LogConfig: Applying CVar settings from Section [LandscapeQuality@3] File [Scalability]
+[2025.02.02-04.15.05:052][ 53]LogWorld: UWorld::CleanupWorld for L_Startup, bSessionEnded=true, bCleanupResources=true
+[2025.02.02-04.15.05:052][ 53]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.02.02-04.15.05:053][ 53]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.02.02-04.15.05:053][ 53]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.02.02-04.15.05:729][ 53]LogGameFeatures: Shutting down game features subsystem
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: sending envelope
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: submitting task to background worker thread
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: shutting down backend
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: shutting down transport
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: shutting down background worker thread
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: submitting task to background worker thread
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: executing task on worker thread
+[2025.02.02-04.15.05:729][ 53]LogSentrySdk: Verbose: sending request using winhttp to "https://o4504192745930752.ingest.sentry.io:443/api/4504192750714880/envelope/":
+x-sentry-auth:Sentry sentry_key=9101ec7492f246db9015c390a990cdf2, sentry_version=7, sentry_client=sentry.native.unreal/0.7.6
+content-type:application/x-sentry-envelope
+content-length:336
+
+[2025.02.02-04.15.05:862][ 53]LogSentrySdk: Verbose: received response:
+HTTP/1.1 200 OK
+Date: Sun, 02 Feb 2025 04:15:04 GMT
+Via: 1.1 google
+Content-Length: 2
+Content-Type: application/json
+Server: nginx
+Vary: origin, access-control-request-method, access-control-request-headers
+access-control-allow-origin: *
+access-control-expose-headers: x-sentry-error,x-sentry-rate-limits,retry-after
+cross-origin-resource-policy: cross-origin
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2
+[2025.02.02-04.15.05:862][ 53]LogSentrySdk: Verbose: request handled in 133ms
+[2025.02.02-04.15.05:862][ 53]LogSentrySdk: Verbose: executing task on worker thread
+[2025.02.02-04.15.05:862][ 53]LogSentrySdk: Verbose: background worker thread shut down
+[2025.02.02-04.15.05:863][ 53]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2025.02.02-04.15.05:863][ 53]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2025.02.02-04.15.05:863][ 53]LogAudio: Display: Audio Device unregistered from world 'L_Startup'.
+[2025.02.02-04.15.05:863][ 53]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2025.02.02-04.15.05:906][ 53]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2025.02.02-04.15.05:907][ 53]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2025.02.02-04.15.05:909][ 53]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2025.02.02-04.15.05:909][ 53]LogAudio: Display: Audio Device Manager Shutdown
+[2025.02.02-04.15.05:909][ 53]LogSlate: Request Window 'Backrooms: Escape Together  ' being destroyed
+[2025.02.02-04.15.05:909][ 53]LogSlate: Window 'Backrooms: Escape Together  ' being destroyed
+[2025.02.02-04.15.05:916][ 53]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2025.02.02-04.15.05:924][ 53]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2025.02.02-04.15.05:924][ 53]LogExit: Preparing to exit.
+[2025.02.02-04.15.05:924][ 53]LogMoviePlayer: Shutting down movie player
+[2025.02.02-04.15.05:933][ 53]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.02.02-04.15.05:938][ 53]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2025.02.02-04.15.05:939][ 53]LogExit: Game engine shut down
+[2025.02.02-04.15.05:969][ 53]LogExit: Object subsystem successfully closed.
+[2025.02.02-04.15.05:976][ 53]LogRHI: FPipelineFileCacheManager Incremental saved 22 total, 1 new, 0 removed, 0 cons .upipelinecache (took   1.84ms): C:/Users/Jamin/AppData/Local/BET/Saved/BET_PCD3D_SM6.upipelinecache.
+[2025.02.02-04.15.05:988][ 53]LogStreamline: FStreamlineCoreModule::ShutdownModule Enter
+[2025.02.02-04.15.05:988][ 53]LogStreamline: UnregisterStreamlineReflexHooks Enter
+[2025.02.02-04.15.05:988][ 53]LogStreamline: UnregisterStreamlineReflexHooks Leave
+[2025.02.02-04.15.05:988][ 53]LogStreamline: FStreamlineCoreModule::ShutdownModule Leave
+[2025.02.02-04.15.05:988][ 53]LogDLSS: FDLSSModule::ShutdownModule Enter
+[2025.02.02-04.15.05:988][ 53]LogDLSS: FDLSSModule::ShutdownModule Leave
+[2025.02.02-04.15.05:988][ 53]LogDLSSNGXD3D12RHI: FNGXD3D12RHI::~FNGXD3D12RHI Enter
+[2025.02.02-04.15.05:988][ 53]LogDLSSNGXD3D12RHI: FNGXD3D12RHI::~FNGXD3D12RHI Leave
+[2025.02.02-04.15.05:988][ 53]LogDLSSNGXRHI: NGXRHI::~NGXRHI Enter
+[2025.02.02-04.15.05:988][ 53]LogDLSSNGXRHI: NGXRHI::~NGXRHI Leave
+[2025.02.02-04.15.05:988][ 53]LogDLSSNGXRHI: FNGXRHIModule::ShutdownModule Enter
+[2025.02.02-04.15.05:988][ 53]LogDLSSNGXRHI: FNGXRHIModule::ShutdownModule Leave
+[2025.02.02-04.15.05:988][ 53]LogSockets: SteamSockets: Cleaning up
+[2025.02.02-04.15.05:988][ 53]LogSteamAudio: Shut down module SteamAudio.
+[2025.02.02-04.15.05:988][ 53]LogGameAnalyticsAnalytics: Display: FAnalyticsGameAnalytics Destructor
+[2025.02.02-04.15.08:697][ 53]LogGameAnalyticsAnalytics: Display: FAnalyticsGameAnalytics ~FAnalyticsProviderGameAnalytics
+[2025.02.02-04.15.08:697][ 53]LogStreamlineRHI: FStreamlineRHIModule::ShutdownModule Enter
+[2025.02.02-04.15.08:697][ 53]LogStreamlineD3D12RHI: FStreamlineD3D12RHI::~FStreamlineD3D12RHI Enter
+[2025.02.02-04.15.08:697][ 53]LogStreamlineD3D12RHI: FStreamlineD3D12RHI::~FStreamlineD3D12RHI Leave
+[2025.02.02-04.15.08:697][ 53]LogStreamlineRHI: FStreamlineRHI::~FStreamlineRHI Enter
+[2025.02.02-04.15.08:697][ 53]LogStreamlineRHI: FStreamlineRHI::~FStreamlineRHI Leave
+[2025.02.02-04.15.08:697][ 53]LogStreamlineRHI: FStreamlineRHIModule::ShutdownModule Leave
+[2025.02.02-04.15.08:697][ 53]LogStreamlineD3D12RHI: FStreamlineD3D12RHIModule::ShutdownModule Enter
+[2025.02.02-04.15.08:697][ 53]LogStreamlineD3D12RHI: FStreamlineD3D12RHIModule::ShutdownModule Leave
+[2025.02.02-04.15.08:697][ 53]LogOnline: Display: STEAM: OnlineSubsystemSteam::Shutdown()
+[2025.02.02-04.15.08:698][ 53]LogOnline: STEAM: AUTH: Revoking all tickets.
+[2025.02.02-04.15.08:698][ 53]LogSteamShared: Unloading the Steam server API...
+[2025.02.02-04.15.08:712][ 53]LogSteamShared: Unloading the Steam API...
+[2025.02.02-04.15.08:790][ 53]LogOnline: Display: STEAM: OnlineSubsystemSteam::Shutdown()
+[2025.02.02-04.15.08:790][ 53]LogSteamShared: Freeing the Steam Loaded Modules...
+[2025.02.02-04.15.08:817][ 53]LogDLSSNGXVulkanRHIPreInit: FNGXVulkanRHIPreInitModule::ShutdownModule Enter
+[2025.02.02-04.15.08:817][ 53]LogDLSSNGXVulkanRHIPreInit: FNGXVulkanRHIPreInitModule::ShutdownModule Leave
+[2025.02.02-04.15.08:819][ 53]LogPakFile: Destroying PakPlatformFile
+[2025.02.02-04.15.08:953][ 53]LogD3D12RHI: ~FD3D12DynamicRHI
+[2025.02.02-04.15.08:957][ 53]LogExit: Exiting.
+[2025.02.02-04.15.08:968][ 53]Log file closed, 02/01/25 22:15:08

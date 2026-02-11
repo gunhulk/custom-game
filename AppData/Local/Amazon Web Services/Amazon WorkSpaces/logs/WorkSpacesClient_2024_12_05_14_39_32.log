@@ -1,0 +1,1159 @@
+2024-12-05T14:39:32.605Z { Version: "5.19.3.4613" }: [INF] Target framework .NET 7.0.17
+2024-12-05T14:39:32.638Z { Version: "5.19.3.4613" }: [DBG] Launched from cli
+2024-12-05T14:39:32.663Z { Version: "5.19.3.4613" }: [INF] Initiating clean up at logs
+2024-12-05T14:39:32.668Z { Version: "5.19.3.4613" }: [INF] Initiating clean up at pcoip
+2024-12-05T14:39:32.671Z { Version: "5.19.3.4613" }: [INF] Initiating clean up at uploadstore
+2024-12-05T14:39:32.672Z { Version: "5.19.3.4613" }: [INF] Initiating clean up at pcoip
+2024-12-05T14:39:32.693Z { Version: "5.19.3.4613" }: [DBG] Registry value Software\Amazon Web Services. LLC\Amazon WorkSpacesEnableHwAcc Does Not Exists
+2024-12-05T14:39:32.693Z { Version: "5.19.3.4613" }: [DBG] Hardware acceleration enabled from UserSettings file.
+2024-12-05T14:39:32.916Z { Version: "5.19.3.4613" }: [DBG] Setting Session factory
+2024-12-05T14:39:32.920Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::Launch=1
+2024-12-05T14:39:33.406Z { Version: "5.19.3.4613" }: [WRN] Exception occurred while reading setting: No value for key: HKEY_LOCAL_MACHINE\SOFTWARE\Amazon\Amazon WorkSpaces Client\clientUpgradeDisabled
+2024-12-05T14:39:33.448Z { Version: "5.19.3.4613" }: [WRN] Local OS: Windows , Version: [64 bit OS] 10.0.22631.0
+2024-12-05T14:39:33.475Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Init
+2024-12-05T14:39:33.477Z { Version: "5.19.3.4613" }: [ERR] File 'LoginPageProperties.json' is not found
+2024-12-05T14:39:33.732Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.BeginPreSessionUseCase.BeginPreSessionPresenter
+2024-12-05T14:39:33.745Z { Version: "5.19.3.4613" }: [DBG] Check for Custom udate URL https://d2td7dqidlhjx7.cloudfront.net/custom/prod/iad/evoforge/windows/WorkSpacesAppCast.xml returned OverrideDoesNotExists
+2024-12-05T14:39:33.746Z { Version: "5.19.3.4613" }: [DBG] Setting the Update FeedURL URL to https://d2td7dqidlhjx7.cloudfront.net/prod/iad/windows/WorkSpacesAppCastx64.xml
+2024-12-05T14:39:33.750Z { Version: "5.19.3.4613" }: [DBG] CredentialCache.DefaultCredentials is set to acutal system proxy
+2024-12-05T14:39:33.751Z { Version: "5.19.3.4613" }: [INF] HttpClient created using SystemProxy from settings: SystemProxy
+2024-12-05T14:39:33.815Z { Version: "5.19.3.4613" }: [INF] Before <BeginUseCase> CPU:0% Memory:81,692.000kb
+2024-12-05T14:39:33.823Z { Version: "5.19.3.4613" }: [INF] Resolving region for: SLiad+EUXQ58
+2024-12-05T14:39:33.824Z { Version: "5.19.3.4613" }: [INF] Region Key obtained from code: SLiad
+2024-12-05T14:39:33.827Z { Version: "5.19.3.4613" }: [INF] Checking for localization update
+2024-12-05T14:39:33.868Z { Version: "5.19.3.4613" }: [INF] Local language assets version: 1
+2024-12-05T14:39:33.868Z { Version: "5.19.3.4613" }: [INF] Requesting language updates from: https://ws-client-service.us-east-1.amazonaws.com/configuration/GetLocalizationAssets
+2024-12-05T14:39:33.888Z { Version: "5.19.3.4613" }: [INF] Checking for error definitions update
+2024-12-05T14:39:33.890Z { Version: "5.19.3.4613" }: [INF] Local languages version: 1 | Local error definitions version: 1
+2024-12-05T14:39:33.890Z { Version: "5.19.3.4613" }: [INF] Requesting error definition updates from: https://ws-client-service.us-east-1.amazonaws.com/configuration/GetErrorDefinition
+2024-12-05T14:39:33.926Z { Version: "5.19.3.4613" }: [DBG] GetAuthInfo Request Amzn-id: e995bbf9-d96e-42ca-8871-440ed584cf48
+2024-12-05T14:39:34.010Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://ws-client-service.us-east-1.amazonaws.com/configuration/GetLocalizationAssets. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T14:39:34.013Z { Version: "5.19.3.4613" }: [ERR] Exception occured during locale remote configuration: HttpClient4xxNetworkError
+2024-12-05T14:39:34.013Z { Version: "5.19.3.4613" }: [INF] No changes to localization
+2024-12-05T14:39:34.014Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> LocaleUpdate::Error=0
+2024-12-05T14:39:34.014Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> LocaleUpdate::Fault=0
+2024-12-05T14:39:34.023Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://ws-client-service.us-east-1.amazonaws.com/configuration/GetErrorDefinition. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T14:39:34.024Z { Version: "5.19.3.4613" }: [ERR] Exception occured during error-definition remote configuration: HttpClient4xxNetworkError
+2024-12-05T14:39:34.025Z { Version: "5.19.3.4613" }: [INF] No changes to error definitions
+2024-12-05T14:39:34.025Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ErrorUpdate::Error=0
+2024-12-05T14:39:34.025Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ErrorUpdate::Fault=0
+2024-12-05T14:39:34.138Z { Version: "5.19.3.4613" }: [DBG] Received Http WsBrokerGetAuthInfoResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/) with (SessionId: 76caeb5b-1bea-41c9-b7af-ac2f4d2c1af9, OrgName: evoforge, AuthMethods: [OAUTH])
+2024-12-05T14:39:34.139Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetAuthInfo::Error=0
+2024-12-05T14:39:34.139Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetAuthInfo::Fault=0
+2024-12-05T14:39:34.161Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Registered
+2024-12-05T14:39:34.357Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:34.358Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:34.383Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:34.383Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:34.398Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:34.398Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:34.418Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:34.419Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:34.420Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:34.420Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:34.426Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T14:39:34.469Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:34.469Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:34.505Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://d1cbg795sa4g1u.cloudfront.net/messaging/prod/iad/evoforge/en_US/wsMessagings.json. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T14:39:34.523Z { Version: "5.19.3.4613" }: [ERR] Exception while getting file headers from URI: https://d1cbg795sa4g1u.cloudfront.net/messaging/prod/iad/evoforge/en_US/wsMessagings.json. Exception: WorkSpacesClient.Common.Infrastructure.ExceptionHandler.WorkspacesClientNetworkException: HttpClient - 4xx Network error
+ ---> System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri, Int64 timeoutTicks)
+   --- End of inner exception stack trace ---
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri, Int64 timeoutTicks)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.FileDownloadWorker.FileDownloadWorker.GetFileHeadersAsync(Uri uri)
+2024-12-05T14:39:34.540Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:34.540Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:34.544Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T14:39:34.544Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T14:39:34.562Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T14:39:34.591Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.Authenticate.WarpDriveAuthentication.WarpDriveAuthenticationPresenter
+2024-12-05T14:39:34.618Z { Version: "5.19.3.4613" }: [DBG] Setting proxy for embedded browser
+2024-12-05T14:39:34.620Z { Version: "5.19.3.4613" }: [DBG] Received login url: https://evoforge.awsapps.com:443/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T14:39:34.621Z { Version: "5.19.3.4613" }: [DBG] Got IsRememberMeDisalbeResult True
+2024-12-05T14:39:34.621Z { Version: "5.19.3.4613" }: [DBG] Initialize view for embedded browser
+2024-12-05T14:39:34.637Z { Version: "5.19.3.4613" }: [DBG] Initializing WebView2 (version: 119.0.2151.97, browserExeFolder: C:\Users\Jamin\AppData\Local\Programs\Amazon Web Services, Inc\Amazon WorkSpaces\WebView2, userDataFolder: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\webview2)
+2024-12-05T14:39:34.638Z { Version: "5.19.3.4613" }: [DBG] OS level proxy will be used for WebView2 browser
+2024-12-05T14:39:34.671Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T14:39:34.730Z { Version: "5.19.3.4613" }: [INF] After <BeginUseCase> Elapsed:924ms, CPU:1.99% Memory:91,584.000kb
+2024-12-05T14:39:35.419Z { Version: "5.19.3.4613" }: [INF] WebView2 initialized successfully (version: 119.0.2151.97, browserExeFolder: C:\Users\Jamin\AppData\Local\Programs\Amazon Web Services, Inc\Amazon WorkSpaces\WebView2, userDataFolder: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\webview2)
+2024-12-05T14:39:35.420Z { Version: "5.19.3.4613" }: [DBG] WebVeiw2 DeleteAllCookies
+2024-12-05T14:39:35.422Z { Version: "5.19.3.4613" }: [DBG] OS level proxy will be used for WebView2 browser
+2024-12-05T14:39:35.463Z { Version: "5.19.3.4613" }: [DBG] LoadUrl: https://evoforge.awsapps.com:443/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T14:39:35.468Z { Version: "5.19.3.4613" }: [DBG] Loading WarpDrive Page from: $https://evoforge.awsapps.com/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T14:39:35.729Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientCustomization::Error=0
+2024-12-05T14:39:35.729Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientCustomization::Fault=0
+2024-12-05T14:39:35.731Z { Version: "5.19.3.4613" }: [DBG] WebVeiw2 DeleteAllCookies
+2024-12-05T14:39:35.732Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:35.733Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T14:39:35.753Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:35.753Z { Version: "5.19.3.4613" }: [INF] Diagnostic log upload preference settings: Region Preference [true], User Preference [true], Admin Preference [true]
+2024-12-05T14:39:35.754Z { Version: "5.19.3.4613" }: [INF] Started diagnostics log uploader trigger timer.
+2024-12-05T14:39:35.770Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:39:35.770Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:39:35.774Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T14:39:35.775Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T14:39:35.775Z { Version: "5.19.3.4613" }: [DBG] WarpDriveAuthentication BeginUseCase succeeded. (appDataFolder: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\, deviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k)
+2024-12-05T14:39:35.854Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 08:39:35.853
+2024-12-05T14:39:35.874Z { Version: "5.19.3.4613" }: [INF] Creating a new httpClientAdapter for the log uploader
+2024-12-05T14:39:35.875Z { Version: "5.19.3.4613" }: [DBG] CredentialCache.DefaultCredentials is set to acutal system proxy
+2024-12-05T14:39:35.875Z { Version: "5.19.3.4613" }: [INF] HttpClient created using SystemProxy from settings: SystemProxy
+2024-12-05T14:39:36.060Z { Version: "5.19.3.4613" }: [DBG] Generated PreSigned URL for logName: WorkSpacesClient_2024_12_02_15_02_51.log, deviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k, orgName: evoforge, logType: client with status code: "OK"
+2024-12-05T14:39:36.349Z { Version: "5.19.3.4613" }: [DBG] Registry value Software\Amazon Web Services. LLC\Amazon WorkSpaces\SSOOverrideSSO Does Not Exists
+2024-12-05T14:39:36.349Z { Version: "5.19.3.4613" }: [DBG] Injecting JS to Override SSO
+2024-12-05T14:39:36.571Z { Version: "5.19.3.4613" }: [DBG] Generated PreSigned URL for logName: Pcoip_2024_12_02_23_12_15_2024_12_02T23_22_15Z_0000183c.txt, deviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k, orgName: evoforge, logType: pcoip with status code: "OK"
+2024-12-05T14:39:36.689Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DiagnosticLogUploadFilePublish::Error=0
+2024-12-05T14:39:36.689Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DiagnosticLogUploadFilePublish::Fault=0
+2024-12-05T14:39:36.689Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 2 out of 2 uploadable log file(s) to S3
+2024-12-05T14:39:42.200Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:39:42.934Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdPageLoad::Error=0
+2024-12-05T14:39:42.934Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdPageLoad::Fault=0
+2024-12-05T14:39:42.935Z { Version: "5.19.3.4613" }: [DBG] WarpDrive Page Loaded in 7201 ms
+2024-12-05T14:39:42.938Z { Version: "5.19.3.4613" }: [DBG] Apply CSS to WarpDrive Page
+2024-12-05T14:39:42.938Z { Version: "5.19.3.4613" }: [DBG] Disable Context Menu in WarpDrive Page
+2024-12-05T14:39:42.939Z { Version: "5.19.3.4613" }: [DBG] GetSetupJSBridgeScript javascript called
+2024-12-05T14:39:43.013Z { Version: "5.19.3.4613" }: [DBG] GetOnBeforeUnloadScript javascript called
+2024-12-05T14:39:43.014Z { Version: "5.19.3.4613" }: [DBG] Uncloaked WarpDrive Page
+2024-12-05T14:39:52.189Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:40:06.276Z { Version: "5.19.3.4613" }: [DBG] Handling javascript returned message in WarpDriveAuthenticationWebView
+2024-12-05T14:40:06.278Z { Version: "5.19.3.4613" }: [DBG] Handling javascript callback
+2024-12-05T14:40:06.278Z { Version: "5.19.3.4613" }: [DBG] Handling js action COLLECT_USERNAME_PASSWORD
+2024-12-05T14:40:06.279Z { Version: "5.19.3.4613" }: [DBG] OnCollectUserNamePasswordReturned (requestId: c2e7bc6a-6f86-48d2-9220-d02870535a85) called.
+2024-12-05T14:40:06.280Z { Version: "5.19.3.4613" }: [DBG] OnCollectUsernamePasswordReturned called with encryptedValue.Length: 344
+2024-12-05T14:40:06.295Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after Decrypt
+2024-12-05T14:40:06.301Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after COLLECT
+2024-12-05T14:40:11.653Z { Version: "5.19.3.4613" }: [DBG] WebView2PasswordRetriever::RetrievePasswordAsync called
+2024-12-05T14:40:11.748Z { Version: "5.19.3.4613" }: [DBG] Handling javascript returned message in WarpDriveAuthenticationWebView
+2024-12-05T14:40:11.748Z { Version: "5.19.3.4613" }: [DBG] OnEntryptedPasswordReturned called with encryptedValue.Length: 344
+2024-12-05T14:40:11.748Z { Version: "5.19.3.4613" }: [DBG] Handling javascript callback
+2024-12-05T14:40:11.751Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after Decrypt
+2024-12-05T14:40:11.758Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after RetrieveP
+2024-12-05T14:40:11.763Z { Version: "5.19.3.4613" }: [DBG] Username/password are used for authentication
+2024-12-05T14:40:11.766Z { Version: "5.19.3.4613" }: [DBG] Authenticate Request Session-Id: 76caeb5b-1bea-41c9-b7af-ac2f4d2c1af9 Amzn-id: 645cf57d-b9a7-4217-b3a9-15ecc436a13a
+2024-12-05T14:40:12.061Z { Version: "5.19.3.4613" }: [DBG] Received Http AuthenticateResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/)
+2024-12-05T14:40:12.072Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:12.072Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:12.081Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Authenticated
+2024-12-05T14:40:12.081Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Authenticate::Error=0
+2024-12-05T14:40:12.081Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Authenticate::Fault=0
+2024-12-05T14:40:12.083Z { Version: "5.19.3.4613" }: [INF] setting failure action in no op heart beat task
+2024-12-05T14:40:12.083Z { Version: "5.19.3.4613" }: [INF] Starting no op heart beat task
+2024-12-05T14:40:12.085Z { Version: "5.19.3.4613" }: [ERR] File 'debug_data.json' is not found
+2024-12-05T14:40:12.122Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.PrepareWorkspaceUseCase.PrepareWorkspacePresenter
+2024-12-05T14:40:12.145Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdUserAuth::Error=0
+2024-12-05T14:40:12.145Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdUserAuth::Fault=0
+2024-12-05T14:40:12.170Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:12.170Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:12.172Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T14:40:12.175Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T14:40:12.180Z { Version: "5.19.3.4613" }: [DBG] GetResources Request Session-Id: 76caeb5b-1bea-41c9-b7af-ac2f4d2c1af9 Amzn-id: 7bdb7480-ef94-4fa4-9e02-273ee106a2a4
+2024-12-05T14:40:12.192Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:40:12.378Z { Version: "5.19.3.4613" }: [DBG] Received Http GetResourcesResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/) with [(ResourceId: ws-58f13mjqh, ResourceType: WORKSPACE)]
+2024-12-05T14:40:12.379Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetResources::Error=0
+2024-12-05T14:40:12.379Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetResources::Fault=0
+2024-12-05T14:40:12.383Z { Version: "5.19.3.4613" }: [DBG] Received resource, Protocol: Pcoip
+2024-12-05T14:40:12.383Z { Version: "5.19.3.4613" }: [WRN] Using Default Enum value for type: WorkSpacesClient.Common.Constants.WSPendingAction and Value 
+2024-12-05T14:40:12.383Z { Version: "5.19.3.4613" }: [WRN] Using Default Enum value for type: WorkSpacesClient.Common.Constants.WSPendingAction and Value 
+2024-12-05T14:40:12.385Z { Version: "5.19.3.4613" }: [INF] Allocating resource with resourceId/workspaceId: ws-58f13mjqh.
+2024-12-05T14:40:12.386Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T14:40:12.387Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T14:40:12.387Z { Version: "5.19.3.4613" }: [DBG] PerformResourceActionRequest Type: CONNECT, Protocol: PCOIP, Session-Id: 76caeb5b-1bea-41c9-b7af-ac2f4d2c1af9, Amzn-id: d456bdff-9b0a-4979-8dcb-ecfb68dd9e86
+2024-12-05T14:40:12.390Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:12.390Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:12.625Z { Version: "5.19.3.4613" }: [DBG] Received Http AllocateResourceResponse(Url: $https://ws-broker-service.us-east-1.amazonaws.com/) with (ResultType: SUCCESS_REDIRECT, ResultValues.SessionId: cead26e033aea6850d6d7f6c357bbe60)
+2024-12-05T14:40:12.625Z { Version: "5.19.3.4613" }: [INF] AllocateResource Action successfully performed
+2024-12-05T14:40:12.627Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Cancel=0
+2024-12-05T14:40:12.627Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Error=0
+2024-12-05T14:40:12.627Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Fault=0
+2024-12-05T14:40:12.641Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:12.641Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:12.643Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T14:40:12.643Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T14:40:12.649Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionProvisionUseCase.SessionProvisionPresenter
+2024-12-05T14:40:12.658Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:12.658Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:12.659Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T14:40:12.681Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:12.681Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:12.683Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T14:40:12.684Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T14:40:12.686Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T14:40:12.686Z { Version: "5.19.3.4613" }: [DBG] Provision Session Request: gw:168684208c4e8f6678044bbf7bea8766 | 3.235.116.172 | 4172
+2024-12-05T14:40:12.831Z { Version: "5.19.3.4613" }: [DBG] StreamProtocol: Tls12
+2024-12-05T14:40:22.186Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:40:26.804Z { Version: "5.19.3.4613" }: [DBG] Provision Session Response Received
+2024-12-05T14:40:26.807Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SessionProvision::Error=0
+2024-12-05T14:40:26.807Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SessionProvision::Fault=0
+2024-12-05T14:40:26.825Z { Version: "5.19.3.4613" }: [DBG] Construct Pcoip Session started.
+2024-12-05T14:40:26.849Z { Version: "5.19.3.4613" }: [INF] Before <ConstructPcoipSession> CPU:0.18% Memory:77,084.000kb
+2024-12-05T14:40:26.875Z { Version: "5.19.3.4613" }: [DBG] Entering windowed mode
+2024-12-05T14:40:26.876Z { Version: "5.19.3.4613" }: [INF] Getting window position {X=1,Y=1,Width=2558,Height=1390}, is maximized True
+2024-12-05T14:40:26.951Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:26.951Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:26.977Z { Version: "5.19.3.4613" }: [DBG] Ensure Showing Windowed Menu
+2024-12-05T14:40:26.979Z { Version: "5.19.3.4613" }: [DBG] Setting Min Size (656,546)
+2024-12-05T14:40:26.987Z { Version: "5.19.3.4613" }: [DBG] Session window activated
+2024-12-05T14:40:26.988Z { Version: "5.19.3.4613" }: [DBG] Publishing session window focus event
+2024-12-05T14:40:27.035Z { Version: "5.19.3.4613" }: [DBG] Attached Keyboard Hook
+2024-12-05T14:40:27.039Z { Version: "5.19.3.4613" }: [DBG] Ensure Showing Windowed Menu
+2024-12-05T14:40:27.069Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:27.069Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:27.074Z { Version: "5.19.3.4613" }: [DBG] Hide Main Window.
+2024-12-05T14:40:27.082Z { Version: "5.19.3.4613" }: [INF] PCoIP Log File Name: Pcoip_2024_12_05_14_12_27
+2024-12-05T14:40:27.082Z { Version: "5.19.3.4613" }: [INF] PCoIP Log File Location: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\logs\pcoip\Pcoip_2024_12_05_14_12_27.log
+2024-12-05T14:40:27.292Z { Version: "5.19.3.4613" }: [DBG] Setting WSE Client Properties (DeviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k, ProductVersion: 5.19.3.4613, Platform: Windows, PlatformVersion: [64 bit OS] 10.0.22631.0, WindowHandlesCount: 1) Succeeded
+2024-12-05T14:40:27.330Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:1.63% IdleCPU:0, MEM:179.4MB, ScreenSize:0, FrameRate:0, RTT:0
+2024-12-05T14:40:27.331Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T14:40:27.340Z { Version: "5.19.3.4613" }: [DBG] Completed timer on screen changing size
+2024-12-05T14:40:27.345Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:27.345Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:27.345Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:40:27.345Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:40:27.348Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Streaming
+2024-12-05T14:40:27.372Z { Version: "5.19.3.4613" }: [INF] After <ConstructPcoipSession> Elapsed:523ms, CPU:0% Memory:185,600.000kb
+2024-12-05T14:40:27.372Z { Version: "5.19.3.4613" }: [DBG] Construct Pcoip Session succeeded.
+2024-12-05T14:40:27.374Z { Version: "5.19.3.4613" }: [DBG] Getting topologies
+2024-12-05T14:40:27.375Z { Version: "5.19.3.4613" }: [DBG] Topologies changed
+2024-12-05T14:40:28.413Z { Version: "5.19.3.4613" }: [DBG] PcoipClientConnectionCallback Connection Changed to PCOIP_CLIENT_CONNECT_STATE_CONNECTED with PCOIP_DISCONNECT_CAUSE_NONE
+2024-12-05T14:40:28.415Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays Before Platform Adjustment Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T14:40:28.415Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays Before Protocol Adjustment Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T14:40:28.415Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays After Protocol Adjustment  Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T14:40:28.415Z { Version: "5.19.3.4613" }: [DBG] Topology request {X=0,Y=0,Width=2560,Height=1342}
+2024-12-05T14:40:29.498Z { Version: "5.19.3.4613" }: [INF] Host Updated Lock Keys, CAPS:False| NUM:True| SCROLL:False
+2024-12-05T14:40:30.821Z { Version: "5.19.3.4613" }: [DBG] TopologyCallback Called [12/5/2024 8:40:30 AM]
+2024-12-05T14:40:30.821Z { Version: "5.19.3.4613" }: [DBG] Display[0] {X=0,Y=0,Width=2560,Height=1342}
+2024-12-05T14:40:30.827Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Error=0
+2024-12-05T14:40:30.827Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Fault=0
+2024-12-05T14:40:31.452Z { Version: "5.19.3.4613" }: [INF] PCoIP Workspace StreamingSuccess
+2024-12-05T14:40:31.452Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Error=0
+2024-12-05T14:40:31.452Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Fault=0
+2024-12-05T14:40:31.452Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ConnectAttempt::Fault=0
+2024-12-05T14:40:32.186Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:40:34.301Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Time=3078
+2024-12-05T14:40:34.301Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Error=0
+2024-12-05T14:40:34.301Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Fault=0
+2024-12-05T14:40:34.301Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Time=1265
+2024-12-05T14:40:42.185Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:40:57.331Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=39
+2024-12-05T14:40:57.356Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0.04% IdleCPU:95.06, MEM:312.9MB, ScreenSize:3435520, FrameRate:4, RTT:39
+2024-12-05T14:40:57.357Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T14:41:02.185Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:44:33.514Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:44:33.514Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:44:33.623Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:44:33.623Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:44:33.629Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T14:44:35.853Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 08:44:35.853
+2024-12-05T14:44:35.858Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T14:44:42.185Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:45:57.356Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=40
+2024-12-05T14:45:57.380Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0% IdleCPU:97.31, MEM:387.8MB, ScreenSize:3435520, FrameRate:7, RTT:40
+2024-12-05T14:45:57.380Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T14:46:02.185Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:49:33.513Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:49:33.513Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:49:33.626Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:49:33.626Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:49:33.631Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T14:49:35.854Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 08:49:35.854
+2024-12-05T14:49:35.863Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T14:49:42.186Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:50:57.382Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=39
+2024-12-05T14:50:57.407Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0% IdleCPU:92.54, MEM:388.7MB, ScreenSize:3435520, FrameRate:2, RTT:39
+2024-12-05T14:50:57.407Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T14:51:02.186Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T14:53:06.071Z { Version: "5.19.3.4613" }: [DBG] Session window deactivated
+2024-12-05T14:53:06.072Z { Version: "5.19.3.4613" }: [DBG] Detached Keyboard Hook
+2024-12-05T14:53:08.145Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.145Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.164Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.164Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.172Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.176Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.176Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T14:53:08.177Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T14:53:08.189Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.189Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.220Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.220Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.226Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.226Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.229Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T14:53:08.250Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.251Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.261Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.262Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.262Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T14:53:08.262Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T14:53:08.277Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.277Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.306Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.306Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.317Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T14:53:08.347Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.347Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.372Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.372Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.373Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.373Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.380Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.381Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.381Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T14:53:08.381Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T14:53:08.397Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.398Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.402Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.402Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.402Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.402Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.410Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.410Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.410Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T14:53:08.411Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T14:53:08.417Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.417Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.421Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.421Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.423Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.423Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.425Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T14:53:08.434Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.435Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T14:53:08.435Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T14:53:08.435Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T14:53:08.442Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.442Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.443Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.443Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.447Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T14:53:08.463Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T14:53:08.463Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T14:53:08.468Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T20:09:24.904Z { Version: "5.19.3.4613" }: [DBG] PcoipClientConnectionCallback Connection Changed to PCOIP_CLIENT_CONNECT_STATE_UNCONNECTED with PCOIP_DISCONNECT_CAUSE_NONE
+2024-12-05T20:09:24.909Z { Version: "5.19.3.4613" }: [INF] Closing session, reason: PCoIPDisconnectUnknown, details: PCOIP_DISCONNECT_CAUSE_NONE
+2024-12-05T20:09:24.909Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External Begin
+2024-12-05T20:09:24.910Z { Version: "5.19.3.4613" }: [INF] stopping no op heart beat task
+2024-12-05T20:09:24.911Z { Version: "5.19.3.4613" }: [INF] Saving window position {X=1,Y=1,Width=2576,Height=1408}, is maximized True
+2024-12-05T20:09:24.918Z { Version: "5.19.3.4613" }: [DBG] Removing window at index (0)
+2024-12-05T20:09:25.781Z { Version: "5.19.3.4613" }: [INF] CloseWindow called.
+2024-12-05T20:09:25.811Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:25.811Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:25.814Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Streaming
+2024-12-05T20:09:25.817Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Disconnect=1
+2024-12-05T20:09:25.818Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::ProtocolDisconnect=1
+2024-12-05T20:09:25.905Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionEndedUseCase.SessionEndedPresenter
+2024-12-05T20:09:25.921Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:25.921Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:25.923Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T20:09:25.924Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External End
+2024-12-05T20:09:25.924Z { Version: "5.19.3.4613" }: [DBG] EmitDisconnectMetric(protocolName: Pcoip, protocolReasonCode: 0, protocolVersion:2.1) called.
+2024-12-05T20:09:25.927Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::WorkspaceDisconnect=1
+2024-12-05T20:09:25.953Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T20:09:25.956Z { Version: "5.19.3.4613" }: [DBG] Session ended. Presenting reconnect page
+2024-12-05T20:09:26.082Z { Version: "5.19.3.4613" }: [DBG] Completed timer on screen changing size
+2024-12-05T20:09:26.088Z { Version: "5.19.3.4613" }: [DBG] Getting topologies
+2024-12-05T20:09:26.088Z { Version: "5.19.3.4613" }: [DBG] Resize attempt when all in session windows are closed
+2024-12-05T20:09:27.294Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:09:27.300Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics. Exception: System.Net.Http.HttpRequestException: No such host is known. (skylight-client-ds.us-east-1.amazonaws.com:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|281_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.HttpConnectionWaiter`1.WaitForConnectionAsync(Boolean async, CancellationToken requestCancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientAdapter.PostAsync(String requestString, Uri requestUri, CancellationToken cancellationToken)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.<>c__DisplayClass19_0.<<PostAsyncLazy>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.ExecuteHttpFunc(Uri uri, String method, Int64 timeoutTicks, Func`1 func)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.PostAsyncLazy(Uri uri, String requestString)
+2024-12-05T20:09:27.300Z { Version: "5.19.3.4613" }: [DBG] Response from Metrics Request was null.  Not sending metrics.
+2024-12-05T20:09:29.948Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:29.948Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.010Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:30.010Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.073Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:30.073Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.267Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:30.268Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.465Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:30.465Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.568Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:30.569Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.586Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:30.586Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.600Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:30.600Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:30.603Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T20:09:33.018Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.BeginPreSessionUseCase.BeginPreSessionPresenter
+2024-12-05T20:09:33.053Z { Version: "5.19.3.4613" }: [INF] Before <BeginUseCase> CPU:0% Memory:385,324.000kb
+2024-12-05T20:09:33.054Z { Version: "5.19.3.4613" }: [INF] Resolving region for: SLiad+EUXQ58
+2024-12-05T20:09:33.054Z { Version: "5.19.3.4613" }: [INF] Region Key obtained from code: SLiad
+2024-12-05T20:09:33.054Z { Version: "5.19.3.4613" }: [INF] Checking for localization update
+2024-12-05T20:09:33.082Z { Version: "5.19.3.4613" }: [INF] Local language assets version: 1
+2024-12-05T20:09:33.082Z { Version: "5.19.3.4613" }: [INF] Requesting language updates from: https://ws-client-service.us-east-1.amazonaws.com/configuration/GetLocalizationAssets
+2024-12-05T20:09:33.082Z { Version: "5.19.3.4613" }: [INF] Checking for error definitions update
+2024-12-05T20:09:33.082Z { Version: "5.19.3.4613" }: [INF] Local languages version: 1 | Local error definitions version: 1
+2024-12-05T20:09:33.082Z { Version: "5.19.3.4613" }: [INF] Requesting error definition updates from: https://ws-client-service.us-east-1.amazonaws.com/configuration/GetErrorDefinition
+2024-12-05T20:09:33.109Z { Version: "5.19.3.4613" }: [DBG] GetAuthInfo Request Amzn-id: 2baad46a-204c-43d2-ac57-47140f9ea20a
+2024-12-05T20:09:33.168Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://ws-client-service.us-east-1.amazonaws.com/configuration/GetLocalizationAssets. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T20:09:33.169Z { Version: "5.19.3.4613" }: [ERR] Exception occured during locale remote configuration: HttpClient4xxNetworkError
+2024-12-05T20:09:33.169Z { Version: "5.19.3.4613" }: [INF] No changes to localization
+2024-12-05T20:09:33.169Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> LocaleUpdate::Error=0
+2024-12-05T20:09:33.169Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> LocaleUpdate::Fault=0
+2024-12-05T20:09:33.195Z { Version: "5.19.3.4613" }: [DBG] Received Http WsBrokerGetAuthInfoResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/) with (SessionId: bef3136c-fd67-40cc-93f3-22129b9e715b, OrgName: evoforge, AuthMethods: [OAUTH])
+2024-12-05T20:09:33.195Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetAuthInfo::Error=0
+2024-12-05T20:09:33.195Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetAuthInfo::Fault=0
+2024-12-05T20:09:33.206Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.206Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.209Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Authenticated
+2024-12-05T20:09:33.244Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://ws-client-service.us-east-1.amazonaws.com/configuration/GetErrorDefinition. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T20:09:33.244Z { Version: "5.19.3.4613" }: [ERR] Exception occured during error-definition remote configuration: HttpClient4xxNetworkError
+2024-12-05T20:09:33.244Z { Version: "5.19.3.4613" }: [INF] No changes to error definitions
+2024-12-05T20:09:33.245Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ErrorUpdate::Error=0
+2024-12-05T20:09:33.245Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.245Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.245Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ErrorUpdate::Fault=0
+2024-12-05T20:09:33.265Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.265Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.322Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.322Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.331Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.331Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.355Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.355Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.478Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://d1cbg795sa4g1u.cloudfront.net/messaging/prod/iad/evoforge/en_US/wsMessagings.json. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T20:09:33.478Z { Version: "5.19.3.4613" }: [ERR] Exception while getting file headers from URI: https://d1cbg795sa4g1u.cloudfront.net/messaging/prod/iad/evoforge/en_US/wsMessagings.json. Exception: WorkSpacesClient.Common.Infrastructure.ExceptionHandler.WorkspacesClientNetworkException: HttpClient - 4xx Network error
+ ---> System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri, Int64 timeoutTicks)
+   --- End of inner exception stack trace ---
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri, Int64 timeoutTicks)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.FileDownloadWorker.FileDownloadWorker.GetFileHeadersAsync(Uri uri)
+2024-12-05T20:09:33.488Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.488Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.490Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T20:09:33.490Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T20:09:33.493Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.Authenticate.WarpDriveAuthentication.WarpDriveAuthenticationPresenter
+2024-12-05T20:09:33.502Z { Version: "5.19.3.4613" }: [DBG] Setting proxy for embedded browser
+2024-12-05T20:09:33.502Z { Version: "5.19.3.4613" }: [DBG] Received login url: https://evoforge.awsapps.com:443/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T20:09:33.502Z { Version: "5.19.3.4613" }: [DBG] Got IsRememberMeDisalbeResult True
+2024-12-05T20:09:33.502Z { Version: "5.19.3.4613" }: [DBG] Initialize view for embedded browser
+2024-12-05T20:09:33.505Z { Version: "5.19.3.4613" }: [DBG] OS level proxy will be used for WebView2 browser
+2024-12-05T20:09:33.508Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.508Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.551Z { Version: "5.19.3.4613" }: [INF] After <BeginUseCase> Elapsed:500ms, CPU:1.06% Memory:385,408.000kb
+2024-12-05T20:09:33.619Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.619Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.633Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.633Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.645Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:33.645Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:33.647Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T20:09:33.654Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T20:09:33.935Z { Version: "5.19.3.4613" }: [DBG] OS level proxy will be used for WebView2 browser
+2024-12-05T20:09:33.977Z { Version: "5.19.3.4613" }: [DBG] LoadUrl: https://evoforge.awsapps.com:443/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T20:09:33.978Z { Version: "5.19.3.4613" }: [DBG] Loading WarpDrive Page from: $https://evoforge.awsapps.com/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T20:09:34.239Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientCustomization::Error=0
+2024-12-05T20:09:34.239Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientCustomization::Fault=0
+2024-12-05T20:09:34.252Z { Version: "5.19.3.4613" }: [DBG] WebVeiw2 DeleteAllCookies
+2024-12-05T20:09:34.252Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:34.252Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T20:09:34.253Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:34.253Z { Version: "5.19.3.4613" }: [INF] Diagnostic log upload preference settings: Region Preference [true], User Preference [true], Admin Preference [true]
+2024-12-05T20:09:34.253Z { Version: "5.19.3.4613" }: [INF] Log uploader is already running, continuing without initializing another log uploader instance.
+2024-12-05T20:09:34.266Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:09:34.266Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:09:34.269Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T20:09:34.269Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T20:09:34.269Z { Version: "5.19.3.4613" }: [DBG] WarpDriveAuthentication BeginUseCase succeeded. (appDataFolder: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\, deviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k)
+2024-12-05T20:09:34.847Z { Version: "5.19.3.4613" }: [DBG] Registry value Software\Amazon Web Services. LLC\Amazon WorkSpaces\SSOOverrideSSO Does Not Exists
+2024-12-05T20:09:34.847Z { Version: "5.19.3.4613" }: [DBG] Injecting JS to Override SSO
+2024-12-05T20:09:37.293Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:09:41.854Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdPageLoad::Error=0
+2024-12-05T20:09:41.854Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdPageLoad::Fault=0
+2024-12-05T20:09:41.854Z { Version: "5.19.3.4613" }: [DBG] WarpDrive Page Loaded in 7602 ms
+2024-12-05T20:09:41.854Z { Version: "5.19.3.4613" }: [DBG] Apply CSS to WarpDrive Page
+2024-12-05T20:09:41.855Z { Version: "5.19.3.4613" }: [DBG] Disable Context Menu in WarpDrive Page
+2024-12-05T20:09:41.855Z { Version: "5.19.3.4613" }: [DBG] GetSetupJSBridgeScript javascript called
+2024-12-05T20:09:41.947Z { Version: "5.19.3.4613" }: [DBG] GetOnBeforeUnloadScript javascript called
+2024-12-05T20:09:41.947Z { Version: "5.19.3.4613" }: [DBG] Uncloaked WarpDrive Page
+2024-12-05T20:09:47.302Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:10:09.393Z { Version: "5.19.3.4613" }: [DBG] Handling javascript returned message in WarpDriveAuthenticationWebView
+2024-12-05T20:10:09.393Z { Version: "5.19.3.4613" }: [DBG] Handling javascript callback
+2024-12-05T20:10:09.393Z { Version: "5.19.3.4613" }: [DBG] Handling js action COLLECT_USERNAME_PASSWORD
+2024-12-05T20:10:09.393Z { Version: "5.19.3.4613" }: [DBG] OnCollectUserNamePasswordReturned (requestId: a23c9e8d-e6c9-4317-a5f4-a2d61a6c15b4) called.
+2024-12-05T20:10:09.393Z { Version: "5.19.3.4613" }: [DBG] OnCollectUsernamePasswordReturned called with encryptedValue.Length: 344
+2024-12-05T20:10:09.396Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after Decrypt
+2024-12-05T20:10:09.408Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after COLLECT
+2024-12-05T20:10:14.778Z { Version: "5.19.3.4613" }: [DBG] WebView2PasswordRetriever::RetrievePasswordAsync called
+2024-12-05T20:10:14.830Z { Version: "5.19.3.4613" }: [DBG] Handling javascript returned message in WarpDriveAuthenticationWebView
+2024-12-05T20:10:14.831Z { Version: "5.19.3.4613" }: [DBG] OnEntryptedPasswordReturned called with encryptedValue.Length: 344
+2024-12-05T20:10:14.831Z { Version: "5.19.3.4613" }: [DBG] Handling javascript callback
+2024-12-05T20:10:14.834Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after Decrypt
+2024-12-05T20:10:14.845Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after RetrieveP
+2024-12-05T20:10:14.853Z { Version: "5.19.3.4613" }: [DBG] Username/password are used for authentication
+2024-12-05T20:10:14.853Z { Version: "5.19.3.4613" }: [DBG] Authenticate Request Session-Id: bef3136c-fd67-40cc-93f3-22129b9e715b Amzn-id: 9de9aa5b-c245-4541-ac59-15f94dcbe9b9
+2024-12-05T20:10:15.142Z { Version: "5.19.3.4613" }: [DBG] Received Http AuthenticateResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/)
+2024-12-05T20:10:15.151Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:15.151Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:15.153Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Authenticated
+2024-12-05T20:10:15.153Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Authenticate::Error=0
+2024-12-05T20:10:15.153Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Authenticate::Fault=0
+2024-12-05T20:10:15.153Z { Version: "5.19.3.4613" }: [INF] setting failure action in no op heart beat task
+2024-12-05T20:10:15.153Z { Version: "5.19.3.4613" }: [INF] Starting no op heart beat task
+2024-12-05T20:10:15.169Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.PrepareWorkspaceUseCase.PrepareWorkspacePresenter
+2024-12-05T20:10:15.193Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdUserAuth::Error=0
+2024-12-05T20:10:15.194Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdUserAuth::Fault=0
+2024-12-05T20:10:15.214Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:15.214Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:15.216Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T20:10:15.216Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T20:10:15.217Z { Version: "5.19.3.4613" }: [DBG] GetResources Request Session-Id: bef3136c-fd67-40cc-93f3-22129b9e715b Amzn-id: c4de0197-bd84-4f76-8a96-b96fbf9a1fd8
+2024-12-05T20:10:15.407Z { Version: "5.19.3.4613" }: [DBG] Received Http GetResourcesResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/) with [(ResourceId: ws-58f13mjqh, ResourceType: WORKSPACE)]
+2024-12-05T20:10:15.408Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetResources::Error=0
+2024-12-05T20:10:15.408Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetResources::Fault=0
+2024-12-05T20:10:15.412Z { Version: "5.19.3.4613" }: [DBG] Received resource, Protocol: Pcoip
+2024-12-05T20:10:15.412Z { Version: "5.19.3.4613" }: [WRN] Using Default Enum value for type: WorkSpacesClient.Common.Constants.WSPendingAction and Value 
+2024-12-05T20:10:15.412Z { Version: "5.19.3.4613" }: [WRN] Using Default Enum value for type: WorkSpacesClient.Common.Constants.WSPendingAction and Value 
+2024-12-05T20:10:15.412Z { Version: "5.19.3.4613" }: [INF] Allocating resource with resourceId/workspaceId: ws-58f13mjqh.
+2024-12-05T20:10:15.412Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T20:10:15.413Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T20:10:15.413Z { Version: "5.19.3.4613" }: [DBG] PerformResourceActionRequest Type: CONNECT, Protocol: PCOIP, Session-Id: bef3136c-fd67-40cc-93f3-22129b9e715b, Amzn-id: affddc48-4552-4709-af84-3d146f29693b
+2024-12-05T20:10:15.421Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:15.421Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:15.627Z { Version: "5.19.3.4613" }: [DBG] Received Http AllocateResourceResponse(Url: $https://ws-broker-service.us-east-1.amazonaws.com/) with (ResultType: SUCCESS_REDIRECT, ResultValues.SessionId: ce6d303b02f7408911dd28541f9c57a2)
+2024-12-05T20:10:15.627Z { Version: "5.19.3.4613" }: [INF] AllocateResource Action successfully performed
+2024-12-05T20:10:15.627Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Cancel=0
+2024-12-05T20:10:15.627Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Error=0
+2024-12-05T20:10:15.627Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Fault=0
+2024-12-05T20:10:15.638Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:15.638Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:15.640Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T20:10:15.641Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T20:10:15.643Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionProvisionUseCase.SessionProvisionPresenter
+2024-12-05T20:10:15.652Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:15.652Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:15.653Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T20:10:15.668Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:15.668Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:15.670Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T20:10:15.670Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T20:10:15.670Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T20:10:15.670Z { Version: "5.19.3.4613" }: [DBG] Provision Session Request: gw:232c93fd51beb0ee0d3c236a5169a925 | 3.217.228.118 | 4172
+2024-12-05T20:10:15.810Z { Version: "5.19.3.4613" }: [DBG] StreamProtocol: Tls12
+2024-12-05T20:10:17.295Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:10:26.985Z { Version: "5.19.3.4613" }: [DBG] Provision Session Response Received
+2024-12-05T20:10:26.986Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SessionProvision::Error=0
+2024-12-05T20:10:26.986Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SessionProvision::Fault=0
+2024-12-05T20:10:26.986Z { Version: "5.19.3.4613" }: [DBG] Construct Pcoip Session started.
+2024-12-05T20:10:27.013Z { Version: "5.19.3.4613" }: [INF] Before <ConstructPcoipSession> CPU:0.04% Memory:365,420.000kb
+2024-12-05T20:10:27.014Z { Version: "5.19.3.4613" }: [DBG] Entering windowed mode
+2024-12-05T20:10:27.014Z { Version: "5.19.3.4613" }: [INF] Getting window position {X=1,Y=1,Width=2576,Height=1408}, is maximized True
+2024-12-05T20:10:27.027Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:27.028Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:27.039Z { Version: "5.19.3.4613" }: [DBG] Ensure Showing Windowed Menu
+2024-12-05T20:10:27.040Z { Version: "5.19.3.4613" }: [DBG] Setting Min Size (656,546)
+2024-12-05T20:10:27.045Z { Version: "5.19.3.4613" }: [DBG] Session window activated
+2024-12-05T20:10:27.045Z { Version: "5.19.3.4613" }: [DBG] Publishing session window focus event
+2024-12-05T20:10:27.045Z { Version: "5.19.3.4613" }: [DBG] Attached Keyboard Hook
+2024-12-05T20:10:27.048Z { Version: "5.19.3.4613" }: [DBG] Ensure Showing Windowed Menu
+2024-12-05T20:10:27.071Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:27.071Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:27.075Z { Version: "5.19.3.4613" }: [DBG] Hide Main Window.
+2024-12-05T20:10:27.080Z { Version: "5.19.3.4613" }: [INF] PCoIP Log File Name: Pcoip_2024_12_05_20_12_27
+2024-12-05T20:10:27.080Z { Version: "5.19.3.4613" }: [INF] PCoIP Log File Location: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\logs\pcoip\Pcoip_2024_12_05_20_12_27.log
+2024-12-05T20:10:27.081Z { Version: "5.19.3.4613" }: [DBG] Setting WSE Client Properties (DeviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k, ProductVersion: 5.19.3.4613, Platform: Windows, PlatformVersion: [64 bit OS] 10.0.22631.0, WindowHandlesCount: 1) Succeeded
+2024-12-05T20:10:27.108Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0% IdleCPU:0.91, MEM:357.2MB, ScreenSize:0, FrameRate:0, RTT:0
+2024-12-05T20:10:27.108Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T20:10:27.121Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:27.121Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:27.121Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:27.121Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:27.124Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Streaming
+2024-12-05T20:10:27.144Z { Version: "5.19.3.4613" }: [INF] After <ConstructPcoipSession> Elapsed:137ms, CPU:0% Memory:366,176.000kb
+2024-12-05T20:10:27.144Z { Version: "5.19.3.4613" }: [DBG] Construct Pcoip Session succeeded.
+2024-12-05T20:10:27.293Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:10:27.347Z { Version: "5.19.3.4613" }: [DBG] Completed timer on screen changing size
+2024-12-05T20:10:27.347Z { Version: "5.19.3.4613" }: [DBG] Getting topologies
+2024-12-05T20:10:27.347Z { Version: "5.19.3.4613" }: [DBG] Topologies changed
+2024-12-05T20:10:28.225Z { Version: "5.19.3.4613" }: [DBG] PcoipClientConnectionCallback Connection Changed to PCOIP_CLIENT_CONNECT_STATE_CONNECTED with PCOIP_DISCONNECT_CAUSE_NONE
+2024-12-05T20:10:28.225Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays Before Platform Adjustment Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T20:10:28.225Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays Before Protocol Adjustment Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T20:10:28.225Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays After Protocol Adjustment  Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T20:10:28.225Z { Version: "5.19.3.4613" }: [DBG] Topology request {X=0,Y=0,Width=2560,Height=1342}
+2024-12-05T20:10:28.987Z { Version: "5.19.3.4613" }: [INF] Host Updated Lock Keys, CAPS:False| NUM:True| SCROLL:False
+2024-12-05T20:10:30.201Z { Version: "5.19.3.4613" }: [DBG] TopologyCallback Called [12/5/2024 2:10:30 PM]
+2024-12-05T20:10:30.201Z { Version: "5.19.3.4613" }: [DBG] Display[0] {X=0,Y=0,Width=2560,Height=1342}
+2024-12-05T20:10:30.202Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Error=0
+2024-12-05T20:10:30.202Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Fault=0
+2024-12-05T20:10:31.282Z { Version: "5.19.3.4613" }: [INF] PCoIP Workspace StreamingSuccess
+2024-12-05T20:10:31.282Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Error=0
+2024-12-05T20:10:31.283Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Fault=0
+2024-12-05T20:10:31.283Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ConnectAttempt::Fault=0
+2024-12-05T20:10:34.086Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Error=0
+2024-12-05T20:10:34.086Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Time=2969
+2024-12-05T20:10:34.086Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Fault=0
+2024-12-05T20:10:34.086Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Time=1093
+2024-12-05T20:10:37.293Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:10:48.628Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:48.628Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:50.962Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 14:10:50.962
+2024-12-05T20:10:51.134Z { Version: "5.19.3.4613" }: [DBG] Generated PreSigned URL for logName: Pcoip_2024_12_05_14_12_27_2024_12_05T14_40_27Z_000011a0.txt, deviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k, orgName: evoforge, logType: pcoip with status code: "OK"
+2024-12-05T20:10:51.577Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DiagnosticLogUploadFilePublish::Error=0
+2024-12-05T20:10:51.577Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DiagnosticLogUploadFilePublish::Fault=0
+2024-12-05T20:10:51.577Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 1 out of 1 uploadable log file(s) to S3
+2024-12-05T20:10:53.677Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at System.Net.Sockets.Socket.ReceiveFrom(Byte[] buffer, Int32 offset, Int32 size, SocketFlags socketFlags, EndPoint& remoteEP)
+   at System.Net.Sockets.UdpClient.Receive(IPEndPoint& remoteEP)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:10:53.689Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:10:53.689Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:10:53.695Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T20:10:57.108Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=37
+2024-12-05T20:10:57.134Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0.02% IdleCPU:97.04, MEM:394.7MB, ScreenSize:3435520, FrameRate:12, RTT:37
+2024-12-05T20:10:57.135Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T20:10:57.294Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:14:56.927Z { Version: "5.19.3.4613" }: [DBG] Session window deactivated
+2024-12-05T20:14:56.927Z { Version: "5.19.3.4613" }: [DBG] Detached Keyboard Hook
+2024-12-05T20:15:48.627Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:15:48.627Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:15:48.736Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:15:48.736Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:15:48.741Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T20:15:50.978Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 14:15:50.978
+2024-12-05T20:15:50.982Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T20:15:57.149Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=46
+2024-12-05T20:15:57.172Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0% IdleCPU:97.52, MEM:395.9MB, ScreenSize:3435520, FrameRate:2, RTT:46
+2024-12-05T20:15:57.172Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T20:15:57.294Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:20:48.631Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:20:48.631Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:20:48.752Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:20:48.752Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:20:48.761Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T20:20:50.978Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 14:20:50.978
+2024-12-05T20:20:50.982Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T20:20:57.187Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=46
+2024-12-05T20:20:57.203Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0% IdleCPU:97.71, MEM:396.4MB, ScreenSize:3435520, FrameRate:2, RTT:46
+2024-12-05T20:20:57.203Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T20:20:57.295Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:25:48.627Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:25:48.627Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:25:50.985Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 14:25:50.985
+2024-12-05T20:25:50.993Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T20:25:53.701Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at System.Net.Sockets.Socket.ReceiveFrom(Byte[] buffer, Int32 offset, Int32 size, SocketFlags socketFlags, EndPoint& remoteEP)
+   at System.Net.Sockets.UdpClient.Receive(IPEndPoint& remoteEP)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:25:53.710Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:25:53.710Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:25:53.716Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T20:25:57.206Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=47
+2024-12-05T20:25:57.231Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0.03% IdleCPU:94.91, MEM:397.5MB, ScreenSize:3435520, FrameRate:2, RTT:47
+2024-12-05T20:25:57.231Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T20:25:57.299Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T20:29:22.043Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.043Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.064Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.064Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.071Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.072Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.072Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T20:29:22.072Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T20:29:22.092Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.092Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.124Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.124Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.131Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T20:29:22.132Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.132Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.168Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.168Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.180Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.180Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.180Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T20:29:22.181Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T20:29:22.191Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.191Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.215Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.215Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.223Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T20:29:22.243Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.243Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.261Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.261Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.269Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.270Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.270Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T20:29:22.270Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T20:29:22.286Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.286Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.295Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.295Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.306Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.306Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.322Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T20:29:22.327Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.327Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.333Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4172: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.333Z { Version: "5.19.3.4613" }: [DBG] SocketException with UDP check on port 4195: System.Net.Sockets.SocketException (0x00002AF9): No such host is known.
+   at System.Net.Dns.GetHostEntryOrAddressesCore(String hostName, Boolean justAddresses, AddressFamily addressFamily, Int64 startingTimestamp)
+   at System.Net.Dns.GetHostAddresses(String hostNameOrAddress, AddressFamily family)
+   at System.Net.Sockets.UdpClient.Connect(String hostname, Int32 port)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.NetworkClientWorkers.UdpClientWorker.CanConnectUdpAsync(String hostName, Int32 port, Int32 timeoutMillis)
+2024-12-05T20:29:22.333Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUdpError=1
+2024-12-05T20:29:22.333Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcRtt=1
+2024-12-05T20:29:22.342Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.342Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.364Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T20:29:22.364Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T20:29:22.369Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=1
+2024-12-05T22:50:05.899Z { Version: "5.19.3.4613" }: [DBG] PcoipClientConnectionCallback Connection Changed to PCOIP_CLIENT_CONNECT_STATE_UNCONNECTED with PCOIP_DISCONNECT_CAUSE_NONE
+2024-12-05T22:50:05.901Z { Version: "5.19.3.4613" }: [INF] Closing session, reason: PCoIPDisconnectUnknown, details: PCOIP_DISCONNECT_CAUSE_NONE
+2024-12-05T22:50:05.901Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External Begin
+2024-12-05T22:50:05.901Z { Version: "5.19.3.4613" }: [INF] stopping no op heart beat task
+2024-12-05T22:50:05.901Z { Version: "5.19.3.4613" }: [INF] Saving window position {X=1,Y=1,Width=2576,Height=1408}, is maximized False
+2024-12-05T22:50:05.910Z { Version: "5.19.3.4613" }: [DBG] Removing window at index (0)
+2024-12-05T22:50:05.913Z { Version: "5.19.3.4613" }: [INF] CloseWindow called.
+2024-12-05T22:50:05.929Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:05.929Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:05.931Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Streaming
+2024-12-05T22:50:05.931Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Disconnect=1
+2024-12-05T22:50:05.932Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::ProtocolDisconnect=1
+2024-12-05T22:50:06.226Z { Version: "5.19.3.4613" }: [DBG] Completed timer on screen changing size
+2024-12-05T22:50:06.943Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionEndedUseCase.SessionEndedPresenter
+2024-12-05T22:50:06.959Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:06.959Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:06.961Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T22:50:06.961Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External End
+2024-12-05T22:50:06.961Z { Version: "5.19.3.4613" }: [DBG] EmitDisconnectMetric(protocolName: Pcoip, protocolReasonCode: 0, protocolVersion:2.1) called.
+2024-12-05T22:50:06.961Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::WorkspaceDisconnect=1
+2024-12-05T22:50:06.989Z { Version: "5.19.3.4613" }: [DBG] Getting topologies
+2024-12-05T22:50:06.989Z { Version: "5.19.3.4613" }: [DBG] Resize attempt when all in session windows are closed
+2024-12-05T22:50:07.080Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T22:50:07.081Z { Version: "5.19.3.4613" }: [DBG] Session ended. Presenting reconnect page
+2024-12-05T22:50:09.632Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:50:10.934Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:10.934Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:10.987Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:10.987Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:12.089Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:12.089Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:12.300Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:12.300Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:12.484Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:12.484Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:12.581Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:12.581Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:12.595Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:12.595Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:12.607Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:12.607Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:12.609Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T22:50:19.621Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:50:36.132Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.BeginPreSessionUseCase.BeginPreSessionPresenter
+2024-12-05T22:50:36.168Z { Version: "5.19.3.4613" }: [INF] Before <BeginUseCase> CPU:0% Memory:389,976.000kb
+2024-12-05T22:50:36.168Z { Version: "5.19.3.4613" }: [INF] Resolving region for: SLiad+EUXQ58
+2024-12-05T22:50:36.168Z { Version: "5.19.3.4613" }: [INF] Region Key obtained from code: SLiad
+2024-12-05T22:50:36.168Z { Version: "5.19.3.4613" }: [INF] Checking for localization update
+2024-12-05T22:50:36.197Z { Version: "5.19.3.4613" }: [INF] Local language assets version: 1
+2024-12-05T22:50:36.197Z { Version: "5.19.3.4613" }: [INF] Requesting language updates from: https://ws-client-service.us-east-1.amazonaws.com/configuration/GetLocalizationAssets
+2024-12-05T22:50:36.198Z { Version: "5.19.3.4613" }: [INF] Checking for error definitions update
+2024-12-05T22:50:36.198Z { Version: "5.19.3.4613" }: [INF] Local languages version: 1 | Local error definitions version: 1
+2024-12-05T22:50:36.198Z { Version: "5.19.3.4613" }: [INF] Requesting error definition updates from: https://ws-client-service.us-east-1.amazonaws.com/configuration/GetErrorDefinition
+2024-12-05T22:50:36.225Z { Version: "5.19.3.4613" }: [DBG] GetAuthInfo Request Amzn-id: ea582d65-7d3e-4a29-bc5c-c9bc38525575
+2024-12-05T22:50:36.279Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://ws-client-service.us-east-1.amazonaws.com/configuration/GetLocalizationAssets. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T22:50:36.279Z { Version: "5.19.3.4613" }: [ERR] Exception occured during locale remote configuration: HttpClient4xxNetworkError
+2024-12-05T22:50:36.279Z { Version: "5.19.3.4613" }: [INF] No changes to localization
+2024-12-05T22:50:36.279Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> LocaleUpdate::Error=0
+2024-12-05T22:50:36.279Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> LocaleUpdate::Fault=0
+2024-12-05T22:50:36.291Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://ws-client-service.us-east-1.amazonaws.com/configuration/GetErrorDefinition. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T22:50:36.291Z { Version: "5.19.3.4613" }: [ERR] Exception occured during error-definition remote configuration: HttpClient4xxNetworkError
+2024-12-05T22:50:36.291Z { Version: "5.19.3.4613" }: [INF] No changes to error definitions
+2024-12-05T22:50:36.291Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ErrorUpdate::Error=0
+2024-12-05T22:50:36.291Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ErrorUpdate::Fault=0
+2024-12-05T22:50:36.450Z { Version: "5.19.3.4613" }: [DBG] Received Http WsBrokerGetAuthInfoResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/) with (SessionId: 3dd799e8-db8f-4065-92fe-37621ce4755a, OrgName: evoforge, AuthMethods: [OAUTH])
+2024-12-05T22:50:36.451Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetAuthInfo::Error=0
+2024-12-05T22:50:36.451Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetAuthInfo::Fault=0
+2024-12-05T22:50:36.460Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.460Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.463Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Authenticated
+2024-12-05T22:50:36.490Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.490Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.508Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.508Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.554Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.554Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.563Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.563Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.572Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.572Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.703Z { Version: "5.19.3.4613" }: [ERR] Error while making a request to : https://d1cbg795sa4g1u.cloudfront.net/messaging/prod/iad/evoforge/en_US/wsMessagings.json. Message: Response status code does not indicate success: 403 (Forbidden).
+2024-12-05T22:50:36.704Z { Version: "5.19.3.4613" }: [ERR] Exception while getting file headers from URI: https://d1cbg795sa4g1u.cloudfront.net/messaging/prod/iad/evoforge/en_US/wsMessagings.json. Exception: WorkSpacesClient.Common.Infrastructure.ExceptionHandler.WorkspacesClientNetworkException: HttpClient - 4xx Network error
+ ---> System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri, Int64 timeoutTicks)
+   --- End of inner exception stack trace ---
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri, Int64 timeoutTicks)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.HttpClientWorker.HttpClientWorker.SendAsync(HttpMethod method, Uri uri)
+   at WorkSpacesClient.Common.UseCases.CommonGateways.FileDownloadWorker.FileDownloadWorker.GetFileHeadersAsync(Uri uri)
+2024-12-05T22:50:36.715Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.715Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.717Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T22:50:36.717Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T22:50:36.719Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.Authenticate.WarpDriveAuthentication.WarpDriveAuthenticationPresenter
+2024-12-05T22:50:36.727Z { Version: "5.19.3.4613" }: [DBG] Setting proxy for embedded browser
+2024-12-05T22:50:36.727Z { Version: "5.19.3.4613" }: [DBG] Received login url: https://evoforge.awsapps.com:443/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T22:50:36.727Z { Version: "5.19.3.4613" }: [DBG] Got IsRememberMeDisalbeResult True
+2024-12-05T22:50:36.727Z { Version: "5.19.3.4613" }: [DBG] Initialize view for embedded browser
+2024-12-05T22:50:36.729Z { Version: "5.19.3.4613" }: [DBG] OS level proxy will be used for WebView2 browser
+2024-12-05T22:50:36.740Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.740Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.763Z { Version: "5.19.3.4613" }: [INF] After <BeginUseCase> Elapsed:598ms, CPU:0.66% Memory:390,120.000kb
+2024-12-05T22:50:36.866Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.866Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.877Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.877Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.880Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:36.880Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:36.880Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T22:50:36.881Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T22:50:37.096Z { Version: "5.19.3.4613" }: [DBG] OS level proxy will be used for WebView2 browser
+2024-12-05T22:50:37.134Z { Version: "5.19.3.4613" }: [DBG] LoadUrl: https://evoforge.awsapps.com:443/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T22:50:37.134Z { Version: "5.19.3.4613" }: [DBG] Loading WarpDrive Page from: $https://evoforge.awsapps.com/login/?client_id=a95c28b20a7643e3&redirect_uri=https%3a%2f%2fskylight.local&locale=en_US
+2024-12-05T22:50:37.359Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientCustomization::Error=0
+2024-12-05T22:50:37.360Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientCustomization::Fault=0
+2024-12-05T22:50:37.361Z { Version: "5.19.3.4613" }: [DBG] WebVeiw2 DeleteAllCookies
+2024-12-05T22:50:37.361Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:37.361Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T22:50:37.362Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:37.362Z { Version: "5.19.3.4613" }: [INF] Diagnostic log upload preference settings: Region Preference [true], User Preference [true], Admin Preference [true]
+2024-12-05T22:50:37.362Z { Version: "5.19.3.4613" }: [INF] Log uploader is already running, continuing without initializing another log uploader instance.
+2024-12-05T22:50:37.377Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:50:37.377Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:50:37.380Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T22:50:37.380Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T22:50:37.380Z { Version: "5.19.3.4613" }: [DBG] WarpDriveAuthentication BeginUseCase succeeded. (appDataFolder: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\, deviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k)
+2024-12-05T22:50:37.880Z { Version: "5.19.3.4613" }: [DBG] Registry value Software\Amazon Web Services. LLC\Amazon WorkSpaces\SSOOverrideSSO Does Not Exists
+2024-12-05T22:50:37.880Z { Version: "5.19.3.4613" }: [DBG] Injecting JS to Override SSO
+2024-12-05T22:50:39.622Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:50:44.562Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdPageLoad::Error=0
+2024-12-05T22:50:44.563Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdPageLoad::Fault=0
+2024-12-05T22:50:44.563Z { Version: "5.19.3.4613" }: [DBG] WarpDrive Page Loaded in 7201 ms
+2024-12-05T22:50:44.563Z { Version: "5.19.3.4613" }: [DBG] Apply CSS to WarpDrive Page
+2024-12-05T22:50:44.563Z { Version: "5.19.3.4613" }: [DBG] Disable Context Menu in WarpDrive Page
+2024-12-05T22:50:44.563Z { Version: "5.19.3.4613" }: [DBG] GetSetupJSBridgeScript javascript called
+2024-12-05T22:50:44.627Z { Version: "5.19.3.4613" }: [DBG] GetOnBeforeUnloadScript javascript called
+2024-12-05T22:50:44.627Z { Version: "5.19.3.4613" }: [DBG] Uncloaked WarpDrive Page
+2024-12-05T22:50:49.622Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:51:14.347Z { Version: "5.19.3.4613" }: [DBG] Handling javascript returned message in WarpDriveAuthenticationWebView
+2024-12-05T22:51:14.347Z { Version: "5.19.3.4613" }: [DBG] Handling javascript callback
+2024-12-05T22:51:14.347Z { Version: "5.19.3.4613" }: [DBG] Handling js action COLLECT_USERNAME_PASSWORD
+2024-12-05T22:51:14.348Z { Version: "5.19.3.4613" }: [DBG] OnCollectUserNamePasswordReturned (requestId: 93c9cdd5-bf17-4c45-b54f-4315ca198f41) called.
+2024-12-05T22:51:14.348Z { Version: "5.19.3.4613" }: [DBG] OnCollectUsernamePasswordReturned called with encryptedValue.Length: 344
+2024-12-05T22:51:14.351Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after Decrypt
+2024-12-05T22:51:14.362Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after COLLECT
+2024-12-05T22:51:19.751Z { Version: "5.19.3.4613" }: [DBG] WebView2PasswordRetriever::RetrievePasswordAsync called
+2024-12-05T22:51:19.813Z { Version: "5.19.3.4613" }: [DBG] Handling javascript returned message in WarpDriveAuthenticationWebView
+2024-12-05T22:51:19.813Z { Version: "5.19.3.4613" }: [DBG] OnEntryptedPasswordReturned called with encryptedValue.Length: 344
+2024-12-05T22:51:19.813Z { Version: "5.19.3.4613" }: [DBG] Handling javascript callback
+2024-12-05T22:51:19.815Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after Decrypt
+2024-12-05T22:51:19.824Z { Version: "5.19.3.4613" }: [DBG] GC.Collect with LOH.CompactOnce after RetrieveP
+2024-12-05T22:51:19.832Z { Version: "5.19.3.4613" }: [DBG] Username/password are used for authentication
+2024-12-05T22:51:19.832Z { Version: "5.19.3.4613" }: [DBG] Authenticate Request Session-Id: 3dd799e8-db8f-4065-92fe-37621ce4755a Amzn-id: 0b2eac08-e29c-4aa4-9be6-86498e885e8a
+2024-12-05T22:51:20.126Z { Version: "5.19.3.4613" }: [DBG] Received Http AuthenticateResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/)
+2024-12-05T22:51:20.136Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:20.136Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:20.137Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Authenticated
+2024-12-05T22:51:20.138Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Authenticate::Error=0
+2024-12-05T22:51:20.138Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Authenticate::Fault=0
+2024-12-05T22:51:20.138Z { Version: "5.19.3.4613" }: [INF] setting failure action in no op heart beat task
+2024-12-05T22:51:20.138Z { Version: "5.19.3.4613" }: [INF] Starting no op heart beat task
+2024-12-05T22:51:20.152Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.PrepareWorkspaceUseCase.PrepareWorkspacePresenter
+2024-12-05T22:51:20.169Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdUserAuth::Error=0
+2024-12-05T22:51:20.170Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> WdUserAuth::Fault=0
+2024-12-05T22:51:20.188Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:20.188Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:20.189Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T22:51:20.190Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T22:51:20.190Z { Version: "5.19.3.4613" }: [DBG] GetResources Request Session-Id: 3dd799e8-db8f-4065-92fe-37621ce4755a Amzn-id: 2d18d815-a814-4e78-9d12-c1010a1d0896
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [DBG] Received Http GetResourcesResponse(Url: https://ws-broker-service.us-east-1.amazonaws.com/) with [(ResourceId: ws-58f13mjqh, ResourceType: WORKSPACE)]
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetResources::Error=0
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> GetResources::Fault=0
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [DBG] Received resource, Protocol: Pcoip
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [WRN] Using Default Enum value for type: WorkSpacesClient.Common.Constants.WSPendingAction and Value 
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [WRN] Using Default Enum value for type: WorkSpacesClient.Common.Constants.WSPendingAction and Value 
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [INF] Allocating resource with resourceId/workspaceId: ws-58f13mjqh.
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T22:51:20.382Z { Version: "5.19.3.4613" }: [DBG] PerformResourceActionRequest Type: CONNECT, Protocol: PCOIP, Session-Id: 3dd799e8-db8f-4065-92fe-37621ce4755a, Amzn-id: 08cf750a-7713-4251-bb6f-a131f7a0612c
+2024-12-05T22:51:20.590Z { Version: "5.19.3.4613" }: [DBG] Received Http AllocateResourceResponse(Url: $https://ws-broker-service.us-east-1.amazonaws.com/) with (ResultType: SUCCESS_REDIRECT, ResultValues.SessionId: d74d81fe852e0f7b2d999aeb33412118)
+2024-12-05T22:51:20.590Z { Version: "5.19.3.4613" }: [INF] AllocateResource Action successfully performed
+2024-12-05T22:51:20.590Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Cancel=0
+2024-12-05T22:51:20.590Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Error=0
+2024-12-05T22:51:20.590Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Connect::Fault=0
+2024-12-05T22:51:20.599Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:20.599Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:20.601Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Error=0
+2024-12-05T22:51:20.601Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DescribeClientAddIns::Fault=0
+2024-12-05T22:51:20.603Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionProvisionUseCase.SessionProvisionPresenter
+2024-12-05T22:51:20.615Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:20.615Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:20.616Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T22:51:20.628Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:20.628Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:20.629Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T22:51:20.630Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T22:51:20.630Z { Version: "5.19.3.4613" }: [INF] Found Timezone of Central Standard Time
+2024-12-05T22:51:20.630Z { Version: "5.19.3.4613" }: [DBG] Provision Session Request: gw:42bc0a244d112a1a40b52e0e50b00dc1 | 52.23.62.3 | 4172
+2024-12-05T22:51:20.770Z { Version: "5.19.3.4613" }: [DBG] StreamProtocol: Tls12
+2024-12-05T22:51:29.311Z { Version: "5.19.3.4613" }: [DBG] Provision Session Response Received
+2024-12-05T22:51:29.311Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SessionProvision::Error=0
+2024-12-05T22:51:29.311Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SessionProvision::Fault=0
+2024-12-05T22:51:29.311Z { Version: "5.19.3.4613" }: [DBG] Construct Pcoip Session started.
+2024-12-05T22:51:29.333Z { Version: "5.19.3.4613" }: [INF] Before <ConstructPcoipSession> CPU:0.08% Memory:366,080.000kb
+2024-12-05T22:51:29.333Z { Version: "5.19.3.4613" }: [DBG] Entering windowed mode
+2024-12-05T22:51:29.333Z { Version: "5.19.3.4613" }: [INF] Getting window position {X=1,Y=1,Width=2576,Height=1408}, is maximized False
+2024-12-05T22:51:29.345Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:29.345Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:29.356Z { Version: "5.19.3.4613" }: [DBG] Ensure Showing Windowed Menu
+2024-12-05T22:51:29.357Z { Version: "5.19.3.4613" }: [DBG] Setting Min Size (656,546)
+2024-12-05T22:51:29.362Z { Version: "5.19.3.4613" }: [DBG] Session window activated
+2024-12-05T22:51:29.362Z { Version: "5.19.3.4613" }: [DBG] Publishing session window focus event
+2024-12-05T22:51:29.362Z { Version: "5.19.3.4613" }: [DBG] Attached Keyboard Hook
+2024-12-05T22:51:29.364Z { Version: "5.19.3.4613" }: [DBG] Ensure Showing Windowed Menu
+2024-12-05T22:51:29.381Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:29.381Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:29.385Z { Version: "5.19.3.4613" }: [DBG] Hide Main Window.
+2024-12-05T22:51:29.393Z { Version: "5.19.3.4613" }: [INF] PCoIP Log File Name: Pcoip_2024_12_05_22_12_29
+2024-12-05T22:51:29.393Z { Version: "5.19.3.4613" }: [INF] PCoIP Log File Location: C:\Users\Jamin\AppData\Local\Amazon Web Services\Amazon WorkSpaces\logs\pcoip\Pcoip_2024_12_05_22_12_29.log
+2024-12-05T22:51:29.393Z { Version: "5.19.3.4613" }: [DBG] Setting WSE Client Properties (DeviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k, ProductVersion: 5.19.3.4613, Platform: Windows, PlatformVersion: [64 bit OS] 10.0.22631.0, WindowHandlesCount: 1) Succeeded
+2024-12-05T22:51:29.420Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:2.97% IdleCPU:3.17, MEM:357.5MB, ScreenSize:0, FrameRate:0, RTT:0
+2024-12-05T22:51:29.420Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T22:51:29.431Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:29.431Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:29.431Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:29.431Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:29.434Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Streaming
+2024-12-05T22:51:29.455Z { Version: "5.19.3.4613" }: [INF] After <ConstructPcoipSession> Elapsed:123ms, CPU:0% Memory:366,128.000kb
+2024-12-05T22:51:29.456Z { Version: "5.19.3.4613" }: [DBG] Construct Pcoip Session succeeded.
+2024-12-05T22:51:29.621Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:51:29.664Z { Version: "5.19.3.4613" }: [DBG] Completed timer on screen changing size
+2024-12-05T22:51:29.664Z { Version: "5.19.3.4613" }: [DBG] Getting topologies
+2024-12-05T22:51:29.664Z { Version: "5.19.3.4613" }: [DBG] Topologies changed
+2024-12-05T22:51:30.558Z { Version: "5.19.3.4613" }: [DBG] PcoipClientConnectionCallback Connection Changed to PCOIP_CLIENT_CONNECT_STATE_CONNECTED with PCOIP_DISCONNECT_CAUSE_NONE
+2024-12-05T22:51:30.558Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays Before Platform Adjustment Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T22:51:30.558Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays Before Protocol Adjustment Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T22:51:30.558Z { Version: "5.19.3.4613" }: [INF] Window Locations: displays After Protocol Adjustment  Topology:{X=0,Y=0,Width=2560,Height=1342}, Primary:True, Rotation:Degree0
+2024-12-05T22:51:30.558Z { Version: "5.19.3.4613" }: [DBG] Topology request {X=0,Y=0,Width=2560,Height=1342}
+2024-12-05T22:51:30.952Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:30.952Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:31.068Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:51:31.068Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:51:31.074Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T22:51:31.507Z { Version: "5.19.3.4613" }: [INF] Host Updated Lock Keys, CAPS:False| NUM:True| SCROLL:False
+2024-12-05T22:51:32.269Z { Version: "5.19.3.4613" }: [DBG] TopologyCallback Called [12/5/2024 4:51:32 PM]
+2024-12-05T22:51:32.269Z { Version: "5.19.3.4613" }: [DBG] Display[0] {X=0,Y=0,Width=2560,Height=1342}
+2024-12-05T22:51:32.269Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Error=0
+2024-12-05T22:51:32.269Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Fault=0
+2024-12-05T22:51:33.012Z { Version: "5.19.3.4613" }: [INF] PCoIP Workspace StreamingSuccess
+2024-12-05T22:51:33.012Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Error=0
+2024-12-05T22:51:33.012Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Fault=0
+2024-12-05T22:51:33.012Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> ConnectAttempt::Fault=0
+2024-12-05T22:51:33.313Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 16:51:33.313
+2024-12-05T22:51:33.485Z { Version: "5.19.3.4613" }: [DBG] Generated PreSigned URL for logName: Pcoip_2024_12_05_20_12_27_2024_12_05T20_10_27Z_000011a0.txt, deviceId: gYJgBdLjKhMuHX9uGrltW3pVIzmT9SEGv4HI_v5pu3k, orgName: evoforge, logType: pcoip with status code: "OK"
+2024-12-05T22:51:33.761Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DiagnosticLogUploadFilePublish::Error=0
+2024-12-05T22:51:33.762Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> DiagnosticLogUploadFilePublish::Fault=0
+2024-12-05T22:51:33.762Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 1 out of 1 uploadable log file(s) to S3
+2024-12-05T22:51:36.398Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::Time=2454
+2024-12-05T22:51:36.398Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Error=0
+2024-12-05T22:51:36.398Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Fault=0
+2024-12-05T22:51:36.398Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> SSIG::Time=1109
+2024-12-05T22:51:39.621Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:51:48.173Z { Version: "5.19.3.4613" }: [DBG] Session window deactivated
+2024-12-05T22:51:48.173Z { Version: "5.19.3.4613" }: [DBG] Detached Keyboard Hook
+2024-12-05T22:51:59.420Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=38
+2024-12-05T22:51:59.452Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0.03% IdleCPU:90.41, MEM:391.9MB, ScreenSize:3435520, FrameRate:8, RTT:38
+2024-12-05T22:51:59.452Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T22:51:59.621Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:52:46.553Z { Version: "5.19.3.4613" }: [DBG] Session window activated
+2024-12-05T22:52:46.553Z { Version: "5.19.3.4613" }: [DBG] Publishing session window focus event
+2024-12-05T22:52:46.554Z { Version: "5.19.3.4613" }: [DBG] Attached Keyboard Hook
+2024-12-05T22:53:37.897Z { Version: "5.19.3.4613" }: [DBG] Session window deactivated
+2024-12-05T22:53:37.897Z { Version: "5.19.3.4613" }: [DBG] Detached Keyboard Hook
+2024-12-05T22:56:30.961Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:56:30.961Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:56:31.070Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T22:56:31.070Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T22:56:31.076Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T22:56:33.313Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 16:56:33.313
+2024-12-05T22:56:33.322Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T22:56:39.623Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T22:56:59.456Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=47
+2024-12-05T22:56:59.486Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0.01% IdleCPU:87.69, MEM:407.9MB, ScreenSize:3435520, FrameRate:2, RTT:47
+2024-12-05T22:56:59.486Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T22:56:59.625Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:01:30.963Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:01:30.963Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:01:31.077Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:01:31.077Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:01:31.083Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T23:01:33.322Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 17:01:33.322
+2024-12-05T23:01:33.327Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T23:01:39.631Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:01:59.498Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=46
+2024-12-05T23:01:59.529Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0% IdleCPU:88.02, MEM:409.6MB, ScreenSize:3435520, FrameRate:2, RTT:46
+2024-12-05T23:01:59.529Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T23:01:59.636Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:06:30.955Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:06:30.955Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:06:31.057Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:06:31.057Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:06:31.062Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T23:06:33.327Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 17:06:33.327
+2024-12-05T23:06:33.331Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T23:06:39.626Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:06:59.538Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=46
+2024-12-05T23:06:59.565Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0.01% IdleCPU:87.33, MEM:410.5MB, ScreenSize:3435520, FrameRate:2, RTT:46
+2024-12-05T23:06:59.565Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T23:06:59.631Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:11:30.954Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:11:30.954Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:11:31.073Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:11:31.073Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:11:31.078Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> HealthCheck::HcUnhealthy=0
+2024-12-05T23:11:33.333Z { Version: "5.19.3.4613" }: [INF] Diagnostics upload timer trigger event was raised at 17:11:33.333
+2024-12-05T23:11:33.338Z { Version: "5.19.3.4613" }: [INF] Successfully uploaded 0 out of 0 uploadable log file(s) to S3
+2024-12-05T23:11:39.624Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:11:59.581Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::SessionRtt=46
+2024-12-05T23:11:59.607Z { Version: "5.19.3.4613" }: [DBG] Performance Metrics --> CPU:0% IdleCPU:88.77, MEM:411.9MB, ScreenSize:3435520, FrameRate:1, RTT:46
+2024-12-05T23:11:59.607Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Streaming::InSessionStatistics=1
+2024-12-05T23:11:59.628Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:13:41.455Z { Version: "5.19.3.4613" }: [DBG] Session window activated
+2024-12-05T23:13:41.455Z { Version: "5.19.3.4613" }: [DBG] Publishing session window focus event
+2024-12-05T23:13:41.455Z { Version: "5.19.3.4613" }: [DBG] Attached Keyboard Hook
+2024-12-05T23:14:25.065Z { Version: "5.19.3.4613" }: [INF] Saving window position {X=1,Y=1,Width=2576,Height=1408}, is maximized False
+2024-12-05T23:14:25.084Z { Version: "5.19.3.4613" }: [DBG] Session window deactivated
+2024-12-05T23:14:25.084Z { Version: "5.19.3.4613" }: [DBG] Detached Keyboard Hook
+2024-12-05T23:14:26.143Z { Version: "5.19.3.4613" }: [DBG] Session window activated
+2024-12-05T23:14:26.143Z { Version: "5.19.3.4613" }: [DBG] Publishing session window focus event
+2024-12-05T23:14:26.144Z { Version: "5.19.3.4613" }: [DBG] Attached Keyboard Hook
+2024-12-05T23:14:26.149Z { Version: "5.19.3.4613" }: [DBG] Session window deactivated
+2024-12-05T23:14:26.149Z { Version: "5.19.3.4613" }: [DBG] Detached Keyboard Hook
+2024-12-05T23:14:26.152Z { Version: "5.19.3.4613" }: [INF] CloseWindow called.
+2024-12-05T23:14:26.152Z { Version: "5.19.3.4613" }: [DBG] Removing window at index (0)
+2024-12-05T23:14:26.153Z { Version: "5.19.3.4613" }: [INF] Closing session, reason: UserInitiated, details: 
+2024-12-05T23:14:26.153Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External Begin
+2024-12-05T23:14:26.153Z { Version: "5.19.3.4613" }: [INF] stopping no op heart beat task
+2024-12-05T23:14:26.196Z { Version: "5.19.3.4613" }: [DBG] PcoipClientConnectionCallback Connection Changed to PCOIP_CLIENT_CONNECT_STATE_UNCONNECTED with PCOIP_DISCONNECT_CAUSE_DEVICE_OSD_MANUAL_USER_DISCONNECT
+2024-12-05T23:14:26.205Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:14:26.205Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:14:26.207Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Streaming
+2024-12-05T23:14:26.207Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Disconnect=1
+2024-12-05T23:14:26.207Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::UserDisconnect=1
+2024-12-05T23:14:26.218Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionEndedUseCase.SessionEndedPresenter
+2024-12-05T23:14:26.226Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:14:26.226Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:14:26.229Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: Processing
+2024-12-05T23:14:26.229Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External End
+2024-12-05T23:14:26.231Z { Version: "5.19.3.4613" }: [INF] Closing session, reason: PCoIPDisconnectUnknown, details: PCOIP_DISCONNECT_CAUSE_DEVICE_OSD_MANUAL_USER_DISCONNECT
+2024-12-05T23:14:26.231Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External Begin
+2024-12-05T23:14:26.231Z { Version: "5.19.3.4613" }: [INF] stopping no op heart beat task
+2024-12-05T23:14:26.231Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Disconnect=1
+2024-12-05T23:14:26.232Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::ProtocolDisconnect=1
+2024-12-05T23:14:26.234Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionEndedUseCase.SessionEndedPresenter
+2024-12-05T23:14:26.234Z { Version: "5.19.3.4613" }: [DBG] Closing In Session External End
+2024-12-05T23:14:26.234Z { Version: "5.19.3.4613" }: [DBG] EmitDisconnectMetric(protocolName: Pcoip, protocolReasonCode: 768, protocolVersion:2.1) called.
+2024-12-05T23:14:26.234Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::WorkspaceDisconnect=1
+2024-12-05T23:14:26.238Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Application::CobrandingCustomizationServicesCalled=1
+2024-12-05T23:14:26.238Z { Version: "5.19.3.4613" }: [DBG] Session ended. Presenting reconnect page
+2024-12-05T23:14:27.658Z { Version: "5.19.3.4613" }: [DBG] Sent Metrics Request to https://skylight-client-ds.us-east-1.amazonaws.com/put-metrics: 
+2024-12-05T23:14:27.875Z { Version: "5.19.3.4613" }: [INF] Exiting application
+2024-12-05T23:14:27.875Z { Version: "5.19.3.4613" }: [INF] stopping no op heart beat task
+2024-12-05T23:14:27.875Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::Disconnect=1
+2024-12-05T23:14:27.875Z { Version: "5.19.3.4613" }: [DBG] Recording Metric-> Session::UserDisconnect=1
+2024-12-05T23:14:27.878Z { Version: "5.19.3.4613" }: [INF] Navigating to Use Case WorkSpacesClient.Common.UseCases.SessionEndedUseCase.SessionEndedPresenter
+2024-12-05T23:14:29.075Z { Version: "5.19.3.4613" }: [INF] Remote login setting: True. Current Local admin setting: True
+2024-12-05T23:14:29.075Z { Version: "5.19.3.4613" }: [INF] Remote login setting: False. Current Local admin setting: False
+2024-12-05T23:14:29.077Z { Version: "5.19.3.4613" }: [DBG] WorkspaceStateChange: SafeTerminate
+2024-12-05T23:14:29.077Z { Version: "5.19.3.4613" }: [DBG] App Exit with Code: 0
+2024-12-05T23:14:29.077Z { Version: "5.19.3.4613" }: [DBG] Killing the current Process

@@ -1,0 +1,462 @@
+D 2025-04-07 03:42:30.202670 [Main] {Main} Removing old/extra log file: battle.net-20250330T014809.496241.log
+D 2025-04-07 03:42:30.202963 [Main] {Main} Removing old/extra log file: libcef-20250329T214740.041338.log
+I 2025-04-07 03:42:30.203188 [Main] {Main} Logging started for Battle.net build 2.42.0.15341
+I 2025-04-07 03:42:30.203492 [Configuration] {Main} SharedConfigRoot: C:\ProgramData\Battle.net
+I 2025-04-07 03:42:30.203745 [Configuration] {Main} RoamingConfigRoot: C:\Users\Jamin\AppData\Roaming\Battle.net
+I 2025-04-07 03:42:30.203755 [Configuration] {Main} LocalConfigRoot: C:\Users\Jamin\AppData\Local\Battle.net
+D 2025-04-07 03:42:30.203980 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Battle.net.15341\Battle.net.config
+D 2025-04-07 03:42:30.204025 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Battle.net.config
+D 2025-04-07 03:42:30.212753 [Configuration] {Main} User Configuration File: C:\Users\Jamin\AppData\Roaming\Battle.net\Battle.net.config
+I 2025-04-07 03:42:30.214494 [Main] {Main} Command line arguments: {[0]=--autostarted}
+I 2025-04-07 03:42:30.216506 [Main] {Main} Opening IPC shared memory. queueName=User:Jamin:Battle.net IPC ShMem mode=server
+I 2025-04-07 03:42:30.312865 [Main] {Main} Adding ObserverRecord: QtLoggingRules
+I 2025-04-07 03:42:30.313628 [Frontend] {Main} Supplying list of renderers: d3d11,warp,desktop
+I 2025-04-07 03:42:30.695834 [LocalizationData] {Main} 22 language(s) loaded from languages.xml, default=enUS
+D 2025-04-07 03:42:30.942039 [Main] {Main} Adding application font: resources/fonts/BlizzardReg.ttf
+D 2025-04-07 03:42:30.945733 [Main] {Main} Adding application font: resources/fonts/BlizzardLig.ttf
+D 2025-04-07 03:42:30.947066 [Main] {Main} Adding application font: resources/fonts/BlizzardBol.ttf
+D 2025-04-07 03:42:30.948146 [Main] {Main} Adding application font: resources/fonts/NotoSans-Bold.ttf
+D 2025-04-07 03:42:30.951381 [Main] {Main} Adding application font: resources/fonts/NotoSans-BoldItalic.ttf
+D 2025-04-07 03:42:30.954532 [Main] {Main} Adding application font: resources/fonts/NotoSans-Italic.ttf
+D 2025-04-07 03:42:30.957780 [Main] {Main} Adding application font: resources/fonts/NotoSans-Regular.ttf
+D 2025-04-07 03:42:30.961753 [Main] {Main} Adding application font: resources/fonts/ObjectSans-Bold.ttf
+D 2025-04-07 03:42:30.963298 [Main] {Main} Adding application font: resources/fonts/ObjectSans-Medium.ttf
+D 2025-04-07 03:42:31.457009 [Main] {Main} Setting font to: Blizzard
+I 2025-04-07 03:42:31.457778 [HighDpiManager] {Main} Detected screen \\.\DISPLAY1 primary=1 devicePixelRatio=1
+I 2025-04-07 03:42:31.458709 [CacheManager] {Main} Local storage cache at: C:\Users\Jamin\AppData\Local\Battle.net\Cache
+I 2025-04-07 03:42:31.463724 [Main] {Main} Opened database at: C:\Users\Jamin\AppData\Local\Battle.net\CachedData.db
+I 2025-04-07 03:42:31.464855 [Main] {Main} Adding ObserverRecord: UpdateInterval
+I 2025-04-07 03:42:31.464884 [Main] {Main} Adding ObserverRecord: UpdateIntervalOnFailure
+I 2025-04-07 03:42:31.464896 [Main] {Main} Adding ObserverRecord: UseNGDP
+I 2025-04-07 03:42:31.465108 [Main] {Main} Adding ObserverRecord: ExternalMetadata
+I 2025-04-07 03:42:31.465179 [Main] {Main} Adding ObserverRecord: SessionExpirationLimitsMin
+I 2025-04-07 03:42:31.465368 [Main] {Main} Adding ObserverRecord: EnableAgentClientLog
+I 2025-04-07 03:42:31.465427 [Main] {Main} Adding ObserverRecord: AgentUpdateIntervalMS
+I 2025-04-07 03:42:31.465460 [Main] {Main} Adding ObserverRecord: GameListUpdateIntervalMS
+I 2025-04-07 03:42:31.465498 [Main] {Main} Adding ObserverRecord: GameSessionListIntervalMS
+D 2025-04-07 03:42:31.465620 [Agent] {Main} PolicyHandler Thread STARTED
+D 2025-04-07 03:42:31.465868 [Agent] {Agent} PolicyHandlerThreadProc: I shall in all my best obey you.
+I 2025-04-07 03:42:31.560873 [DIAG_BNL_Voice] {Main} Audio device monitor using already-initialized COM
+I 2025-04-07 03:42:31.562412 [Main] {Main} Adding ObserverRecord: UpdatePrioritiesEnabed
+I 2025-04-07 03:42:31.562433 [Main] {Main} Adding ObserverRecord: BattlePlatformProductCode
+I 2025-04-07 03:42:31.562440 [Main] {Main} Adding ObserverRecord: UnattendPatchUid
+I 2025-04-07 03:42:31.562882 [Main] {Main} Adding ObserverRecord: MaxInitTimeMS
+I 2025-04-07 03:42:31.562900 [Main] {Main} Adding ObserverRecord: CooldownMS
+I 2025-04-07 03:42:31.562907 [Main] {Main} Adding ObserverRecord: EndPoints
+I 2025-04-07 03:42:31.562913 [Main] {Main} Adding ObserverRecord: Scope:TraceRoute
+I 2025-04-07 03:42:31.562999 [Main] {Main} Adding ObserverRecord: XboxCommunicationOptIn
+D 2025-04-07 03:42:31.563019 [XboxIPCManager] {Main} Skipping enabled check as feature manager is not init yet
+I 2025-04-07 03:42:31.563082 [Main] {Main} Adding ObserverRecord: Enabled
+I 2025-04-07 03:42:31.563100 [Main] {Main} Adding ObserverRecord: GlobalDisable
+I 2025-04-07 03:42:31.563106 [Main] {Main} Adding ObserverRecord: ServerFlag
+I 2025-04-07 03:42:31.563117 [VoiceSessionBroker] {Main} Global voice is on
+I 2025-04-07 03:42:31.563236 [Main] {Main} Adding ObserverRecord: FilteredMarkdownLinkProtocols
+I 2025-04-07 03:42:31.563285 [Main] {Main} Adding ObserverRecord: ChatSendExpirationLimitsMin
+I 2025-04-07 03:42:31.563300 [Main] {Main} Adding ObserverRecord: ChatExpirationLimitsMin
+I 2025-04-07 03:42:31.563571 [Main] {Main} Execution environment changed. environment=EE_STANDARD
+I 2025-04-07 03:42:31.563982 [Main] {Main} Adding ObserverRecord: BetaAccessOverride
+I 2025-04-07 03:42:31.564019 [Main] {Main} Adding ObserverRecord: BetaBranchOverride
+I 2025-04-07 03:42:31.564675 [CatalogManager] {Main} Loaded catalog hash from the database cache. hash=9961f18ac3b558554ae9bfcb47085f3a
+I 2025-04-07 03:42:31.565339 [CatalogManager] {Main} Built-in catalog hash (catalog/digesthash.txt): d8ce33d1e4c4f5811c11c4689b13bd2e
+I 2025-04-07 03:42:31.565484 [CatalogManager] {Main} Built-in catalog hash (catalog/signaturehash.txt): 89740ec36f0fc718197abf72e1ef6204
+I 2025-04-07 03:42:31.565510 [CatalogLoader] {Main} *** LOAD STARTED default: Context(LocalCAS: 9961f18ac3b558554ae9bfcb47085f3a I) ***
+I 2025-04-07 03:42:32.816785 [Agent] {Agent} Agent Version is now: 2.37.4.9054 (retail)
+D 2025-04-07 03:42:32.821436 [Agent] {Agent} GameResource created for uid: battle.net
+I 2025-04-07 03:42:32.821482 [Main] {Agent} Adding ObserverRecord: GameMessageIntervalMS
+W 2025-04-07 03:42:33.999075 [FeatureManager] {Main} Feature 'osi_limited_install_8f28fd5a' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999096 [FeatureManager] {Main} Feature 'osi_noaltcontent_9c974b81' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999102 [FeatureManager] {Main} Feature 'heroes_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999106 [FeatureManager] {Main} Feature 'odin_noaltcontent_ce8c0f8d' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999111 [FeatureManager] {Main} Feature 'lazarus_noaltcontent_d4cda575' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999116 [FeatureManager] {Main} Feature 'starcraft_remastered_noaltcontent_1efefb6b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999121 [FeatureManager] {Main} Feature 'diablo_iii_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999124 [FeatureManager] {Main} Feature 'viper_noaltcontent_0f11890c' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999128 [FeatureManager] {Main} Feature 'fenris_noaltcontent_35b640c8' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999132 [FeatureManager] {Main} Feature 'zeus_noaltcontent_c59539dc' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999136 [FeatureManager] {Main} Feature 'fore_noaltcontent_de1ef22b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999140 [FeatureManager] {Main} Feature 'hearthstone_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999144 [FeatureManager] {Main} Feature 'rtro_noaltcontent_51e6540b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999147 [FeatureManager] {Main} Feature 'starcraft_ii_noaltcontent_1fa42bb9' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999151 [FeatureManager] {Main} Feature 'warcraft_iii_noaltcontent_f8563b8b' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999154 [FeatureManager] {Main} Feature 'wlby_noaltcontent_1c629ae2' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999158 [FeatureManager] {Main} Feature 'world_of_warcraft_kr_alt_4829ad24' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999161 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_krtw_23f28c56' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999164 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_naeu_dd7973a4' depends on missing feature 'alt_content_for_starter'
+W 2025-04-07 03:42:33.999167 [FeatureManager] {Main} Feature 'world_of_warcraft_tw_alt_2c96fad3' depends on missing feature 'alt_content_for_starter'
+I 2025-04-07 03:42:33.999179 [FeatureManager] {Main} Moving feature record from active to inactive: whisper_voice
+I 2025-04-07 03:42:33.999183 [FeatureManager] {Main} Feature changed: starcraft_ii_noaltcontent_1fa42bb9=true
+I 2025-04-07 03:42:33.999190 [FeatureManager] {Main} Moving feature record from active to inactive: trace_route
+I 2025-04-07 03:42:33.999194 [FeatureManager] {Main} Moving feature record from active to inactive: mapped_urls
+I 2025-04-07 03:42:33.999198 [FeatureManager] {Main} Moving feature record from active to inactive: ms_game_catalog_extension
+I 2025-04-07 03:42:33.999202 [FeatureManager] {Main} Moving feature record from active to inactive: disable_voice_chat
+I 2025-04-07 03:42:33.999207 [FeatureManager] {Main} Feature changed: osi_noaltcontent_9c974b81=true
+I 2025-04-07 03:42:34.039778 [FeatureManager] {Main} Feature changed: odin_noaltcontent_ce8c0f8d=true
+I 2025-04-07 03:42:34.039811 [FeatureManager] {Main} Feature changed: heroes_noaltcontent_1fa42bb9=true
+I 2025-04-07 03:42:34.039824 [FeatureManager] {Main} Feature changed: auks_cia_limited_eadae65a=true
+I 2025-04-07 03:42:34.039829 [FeatureManager] {Main} Feature changed: lazarus_noaltcontent_d4cda575=true
+I 2025-04-07 03:42:34.039836 [FeatureManager] {Main} Feature changed: auks_quick_link_manage_content_a243d642=true
+I 2025-04-07 03:42:34.039843 [FeatureManager] {Main} Feature changed: battle.net_cn_cui_0e458f92=true
+I 2025-04-07 03:42:34.039850 [FeatureManager] {Main} Feature changed: viper_noaltcontent_0f11890c=true
+I 2025-04-07 03:42:34.039855 [FeatureManager] {Main} Feature changed: diablo_iii_noaltcontent_1fa42bb9=true
+I 2025-04-07 03:42:34.039862 [FeatureManager] {Main} Feature changed: fenris_noaltcontent_35b640c8=true
+I 2025-04-07 03:42:34.039869 [FeatureManager] {Main} Feature changed: zeus_noaltcontent_c59539dc=true
+I 2025-04-07 03:42:34.039873 [FeatureManager] {Main} Feature changed: fore_limited_alpha_77d92e2d=true
+I 2025-04-07 03:42:34.039878 [FeatureManager] {Main} Feature changed: fore_noaltcontent_de1ef22b=true
+I 2025-04-07 03:42:34.039883 [FeatureManager] {Main} Feature changed: fore_quick_link_manage_content_a243d642=true
+I 2025-04-07 03:42:34.039890 [FeatureManager] {Main} Feature changed: hearthstone_limited_event_b0bc24ed=true
+I 2025-04-07 03:42:34.039894 [FeatureManager] {Main} Feature changed: hearthstone_noaltcontent_1fa42bb9=true
+I 2025-04-07 03:42:34.039899 [FeatureManager] {Main} Feature changed: osi_limited_product_a451104f=true
+I 2025-04-07 03:42:34.039904 [FeatureManager] {Main} Feature changed: odin_deprecate_event_87cae325=true
+I 2025-04-07 03:42:34.039909 [FeatureManager] {Main} Feature changed: odin_quick_link_manage_content_a243d642=true
+I 2025-04-07 03:42:34.039916 [FeatureManager] {Main} Feature changed: rtro_noaltcontent_51e6540b=true
+I 2025-04-07 03:42:34.039923 [FeatureManager] {Main} Feature changed: starcraft_remastered_noaltcontent_1efefb6b=true
+I 2025-04-07 03:42:34.039931 [FeatureManager] {Main} Feature changed: warcraft_iii_noaltcontent_f8563b8b=true
+I 2025-04-07 03:42:34.039937 [FeatureManager] {Main} Feature changed: wlby_noaltcontent_1c629ae2=true
+I 2025-04-07 03:42:34.039946 [FeatureManager] {Main} Feature changed: world_of_warcraft_noaltcontent_naeu_dd7973a4=true
+I 2025-04-07 03:42:34.039954 [FeatureManager] {Main} Feature changed: zeus_quick_link_manage_content_a243d642=true
+I 2025-04-07 03:42:34.047122 [FeatureManager] {Main} Feature 'osi_limited_install_8f28fd5a' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047137 [FeatureManager] {Main} Feature 'osi_noaltcontent_9c974b81' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047143 [FeatureManager] {Main} Feature 'heroes_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047147 [FeatureManager] {Main} Feature 'odin_noaltcontent_ce8c0f8d' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047153 [FeatureManager] {Main} Feature 'lazarus_noaltcontent_d4cda575' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047159 [FeatureManager] {Main} Feature 'starcraft_remastered_noaltcontent_1efefb6b' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047163 [FeatureManager] {Main} Feature 'diablo_iii_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047166 [FeatureManager] {Main} Feature 'viper_noaltcontent_0f11890c' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047172 [FeatureManager] {Main} Feature 'fenris_noaltcontent_35b640c8' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047175 [FeatureManager] {Main} Feature 'zeus_noaltcontent_c59539dc' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047179 [FeatureManager] {Main} Feature 'fore_noaltcontent_de1ef22b' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047183 [FeatureManager] {Main} Feature 'hearthstone_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047191 [FeatureManager] {Main} Feature 'rtro_noaltcontent_51e6540b' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047195 [FeatureManager] {Main} Feature 'starcraft_ii_noaltcontent_1fa42bb9' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047200 [FeatureManager] {Main} Feature 'warcraft_iii_noaltcontent_f8563b8b' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047204 [FeatureManager] {Main} Feature 'wlby_noaltcontent_1c629ae2' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047207 [FeatureManager] {Main} Feature 'world_of_warcraft_kr_alt_4829ad24' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047211 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_krtw_23f28c56' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047214 [FeatureManager] {Main} Feature 'world_of_warcraft_noaltcontent_naeu_dd7973a4' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047217 [FeatureManager] {Main} Feature 'world_of_warcraft_tw_alt_2c96fad3' had dependency errors but has been resolved.
+I 2025-04-07 03:42:34.047232 [Main] {Main} Adding ObserverRecord: VoiceTranscriptionOptIn for Feature
+I 2025-04-07 03:42:34.047269 [FeatureManager] {Main} Feature changed: game_packages=true tags=game_packages_variant
+I 2025-04-07 03:42:34.047279 [FeatureManager] {Main} Feature changed: last_played=true tags=last_played_control
+I 2025-04-07 03:42:34.047286 [FeatureManager] {Main} Feature changed: clear_chat_history=true
+I 2025-04-07 03:42:34.047292 [FeatureManager] {Main} Feature changed: update_time_remaining=true
+I 2025-04-07 03:42:34.047311 [FeatureManager] {Main} Feature changed: group_privacy_settings=true
+I 2025-04-07 03:42:34.047315 [FeatureManager] {Main} Feature changed: cn_age_alert=true
+I 2025-04-07 03:42:34.047320 [FeatureManager] {Main} Feature changed: suggested_group_members=true
+I 2025-04-07 03:42:34.047325 [FeatureManager] {Main} Feature changed: shop_wish_list=true
+I 2025-04-07 03:42:34.047329 [FeatureManager] {Main} Feature changed: blizzard_profiles=true
+I 2025-04-07 03:42:34.047332 [FeatureManager] {Main} Feature changed: alt_content_for_starter=true
+I 2025-04-07 03:42:34.047337 [FeatureManager] {Main} Feature changed: browser_main_window=true
+I 2025-04-07 03:42:34.047343 [FeatureManager] {Main} Feature changed: activision_auto_account_creation=true
+I 2025-04-07 03:42:34.047345 [FeatureManager] {Main} Feature changed: all_games_new_badge=true
+I 2025-04-07 03:42:34.047348 [FeatureManager] {Main} Feature changed: all_games_v2=true
+I 2025-04-07 03:42:34.047351 [FeatureManager] {Main} Feature changed: cn_auto_login=true
+I 2025-04-07 03:42:34.047353 [FeatureManager] {Main} Feature changed: app_feedback_dialog=true
+I 2025-04-07 03:42:34.047356 [FeatureManager] {Main} Feature changed: refresh_toast=true
+I 2025-04-07 03:42:34.047358 [FeatureManager] {Main} Feature changed: appear_offline=true
+I 2025-04-07 03:42:34.047361 [FeatureManager] {Main} Feature changed: social_tab=true
+I 2025-04-07 03:42:34.047363 [FeatureManager] {Main} Feature changed: auto_update_optimization=true
+I 2025-04-07 03:42:34.047366 [FeatureManager] {Main} Feature changed: embedded_web_view=true
+I 2025-04-07 03:42:34.047369 [FeatureManager] {Main} Feature changed: cui_token=true tags=token_share_variant
+I 2025-04-07 03:42:34.047372 [FeatureManager] {Main} Feature changed: chat_giphy=true
+I 2025-04-07 03:42:34.047375 [FeatureManager] {Main} Feature changed: mentions=true
+I 2025-04-07 03:42:34.047377 [FeatureManager] {Main} Feature changed: content_ui_game_launch=true
+I 2025-04-07 03:42:34.047380 [FeatureManager] {Main} Feature changed: high_dpi=true
+I 2025-04-07 03:42:34.047383 [FeatureManager] {Main} Feature changed: collapsible_social_panel=true
+I 2025-04-07 03:42:34.047385 [FeatureManager] {Main} Feature changed: multichats=true
+I 2025-04-07 03:42:34.047388 [FeatureManager] {Main} Feature changed: content_ui=true
+I 2025-04-07 03:42:34.047390 [FeatureManager] {Main} Feature changed: first_time_experience=true
+I 2025-04-07 03:42:34.047393 [FeatureManager] {Main} Feature changed: content_ui_web_view=true
+I 2025-04-07 03:42:34.047395 [FeatureManager] {Main} Feature changed: cts_takeovers=true
+I 2025-04-07 03:42:34.047398 [FeatureManager] {Main} Feature changed: default_startup_screen=true
+I 2025-04-07 03:42:34.047400 [FeatureManager] {Main} Feature changed: friends_list_popout=true
+I 2025-04-07 03:42:34.047404 [FeatureManager] {Main} Feature changed: non_friend_whispers=true
+I 2025-04-07 03:42:34.047406 [FeatureManager] {Main} Feature changed: sms_protect_requirements=true
+I 2025-04-07 03:42:34.047409 [FeatureManager] {Main} Feature changed: link_previews=true
+I 2025-04-07 03:42:34.047412 [FeatureManager] {Main} Feature changed: friend_request_management=true
+I 2025-04-07 03:42:34.047414 [FeatureManager] {Main} Feature changed: gift_inventory=true
+I 2025-04-07 03:42:34.047417 [FeatureManager] {Main} Feature changed: refresh_friend_tooltip=true
+I 2025-04-07 03:42:34.047419 [FeatureManager] {Main} Feature changed: global_legendary_promos=true
+I 2025-04-07 03:42:34.047422 [FeatureManager] {Main} Feature changed: mapped_urls=true
+I 2025-04-07 03:42:34.048325 [FeatureManager] {Main} Feature changed: ms_game_catalog_extension=true
+D 2025-04-07 03:42:34.048339 [XboxIPCManager] {Main} Skipping enabled check as feature manager is not init yet
+I 2025-04-07 03:42:34.048343 [FeatureManager] {Main} Feature changed: notification_center=true
+I 2025-04-07 03:42:34.048349 [FeatureManager] {Main} Feature changed: per_account_browser_cache=false tags=per_account_browser_cache_control
+I 2025-04-07 03:42:34.048353 [FeatureManager] {Main} Feature changed: playscreen_migrate_cms=true
+I 2025-04-07 03:42:34.048355 [FeatureManager] {Main} Feature changed: suggested_facebook_friends=true
+I 2025-04-07 03:42:34.048359 [FeatureManager] {Main} Feature changed: quick_action=true
+I 2025-04-07 03:42:34.048362 [FeatureManager] {Main} Feature changed: quick_action_nfe=true
+I 2025-04-07 03:42:34.048364 [FeatureManager] {Main} Feature changed: shared_container_installs=true
+I 2025-04-07 03:42:34.048367 [FeatureManager] {Main} Feature changed: sc2_account_selection_dialog=true
+I 2025-04-07 03:42:34.048372 [FeatureManager] {Main} Feature changed: whisper_voice=true
+I 2025-04-07 03:42:34.048377 [FeatureManager] {Main} Feature changed: starcraft_ii_noaltcontent_1fa42bb9=false
+I 2025-04-07 03:42:34.048381 [FeatureManager] {Main} Feature changed: osi_limited_install_8f28fd5a=true
+I 2025-04-07 03:42:34.048385 [FeatureManager] {Main} Feature changed: osi_noaltcontent_9c974b81=false
+I 2025-04-07 03:42:34.048390 [FeatureManager] {Main} Feature changed: odin_noaltcontent_ce8c0f8d=false
+I 2025-04-07 03:42:34.048394 [FeatureManager] {Main} Feature changed: heroes_noaltcontent_1fa42bb9=false
+I 2025-04-07 03:42:34.048398 [FeatureManager] {Main} Feature changed: lazarus_noaltcontent_d4cda575=false
+I 2025-04-07 03:42:34.048402 [FeatureManager] {Main} Feature changed: last_played=false
+I 2025-04-07 03:42:34.048405 [FeatureManager] {Main} Feature changed: viper_noaltcontent_0f11890c=false
+I 2025-04-07 03:42:34.048408 [FeatureManager] {Main} Feature changed: diablo_iii_noaltcontent_1fa42bb9=false
+I 2025-04-07 03:42:34.048412 [FeatureManager] {Main} Feature changed: fenris_noaltcontent_35b640c8=false
+I 2025-04-07 03:42:34.048416 [FeatureManager] {Main} Feature changed: zeus_noaltcontent_c59539dc=false
+I 2025-04-07 03:42:34.048420 [FeatureManager] {Main} Feature changed: fore_noaltcontent_de1ef22b=false
+I 2025-04-07 03:42:34.048423 [FeatureManager] {Main} Feature changed: hearthstone_noaltcontent_1fa42bb9=false
+I 2025-04-07 03:42:34.048427 [FeatureManager] {Main} Feature changed: rtro_noaltcontent_51e6540b=false
+I 2025-04-07 03:42:34.048431 [FeatureManager] {Main} Feature changed: starcraft_remastered_noaltcontent_1efefb6b=false
+I 2025-04-07 03:42:34.048435 [FeatureManager] {Main} Feature changed: warcraft_iii_noaltcontent_f8563b8b=false
+I 2025-04-07 03:42:34.048439 [FeatureManager] {Main} Feature changed: wlby_noaltcontent_1c629ae2=false
+I 2025-04-07 03:42:34.048444 [FeatureManager] {Main} Feature changed: world_of_warcraft_noaltcontent_naeu_dd7973a4=false
+I 2025-04-07 03:42:34.048449 [FeatureManager] {Main} Feature changed: alt_content_enabled_not=true tags=starter_cui_control
+D 2025-04-07 03:42:34.048454 [XboxIPCManager] {Main} Feature manager init complete
+D 2025-04-07 03:42:34.048464 [XboxIPCManager] {Main} FixupRegistryState - SetGCEState Uninstalled
+D 2025-04-07 03:42:34.048565 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Battle.net.15341\Environments.yaml
+D 2025-04-07 03:42:34.048607 [Configuration] {Main} Searching for config file: C:\Program Files (x86)\Battle.net\Environments.yaml
+I 2025-04-07 03:42:34.048640 [EnvironmentManager] {Main} Login parameters changed: address=us.actual.battle.net:1119 region=US
+D 2025-04-07 03:42:34.060040 [CatalogVarStorage] {Main} Setting var from catalog Client.AccountHintRequiredProgramIds=ANBS,GRY
+D 2025-04-07 03:42:34.060070 [CatalogVarStorage] {Main} Setting var from catalog Client.ActivisionAutoAccountCreation.Games=ODIN,ZEUS,FORE,AUKS
+D 2025-04-07 03:42:34.060076 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationEnabled=false
+D 2025-04-07 03:42:34.060084 [CatalogVarStorage] {Main} Setting var from catalog Client.Browser.LoadSequenceStatsBrowserNameRegex=^(content_browser|shop|home_page_content|alt_content)(.*)
+D 2025-04-07 03:42:34.060089 [CatalogVarStorage] {Main} Setting var from catalog Client.TakeoverDisplayCooldownMS=0
+D 2025-04-07 03:42:34.060098 [CatalogVarStorage] {Main} Setting var from catalog Client.PromotedScreenVersion=3
+D 2025-04-07 03:42:34.060103 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationVersion=6
+D 2025-04-07 03:42:34.060111 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaAccessOverride=enabled
+I 2025-04-07 03:42:34.060115 [Main] {Main} Dispatch var changes
+I 2025-04-07 03:42:34.060119 [VersionManager] {Main} Beta Access: enabled
+D 2025-04-07 03:42:34.060124 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaBranchOverride=beta
+I 2025-04-07 03:42:34.060127 [Main] {Main} Dispatch var changes
+I 2025-04-07 03:42:34.065565 [CatalogLoader] {Main} *** LOAD COMPLETE default ***
+I 2025-04-07 03:42:34.065595 [CatalogManager] {Main} Loaded initial catalog: hash=9961f18ac3b558554ae9bfcb47085f3a
+I 2025-04-07 03:42:34.065610 [Main] {Main} Adding ObserverRecord: Scope:NGDP
+I 2025-04-07 03:42:34.328108 [WebServer] {Backend:0} Listening on port 22885
+I 2025-04-07 03:42:34.585092 [Main] {Main} Adding ObserverRecord: SingleInstance
+D 2025-04-07 03:42:34.587828 [UI] {Main} Fixup allowed regions and locales. installedRegion=US allowedRegions= allowedLocales=
+I 2025-04-07 03:42:34.588025 [ToastManager] {Main} Toasts are enabled in ClientSettings
+D 2025-04-07 03:42:34.592632 [ProductState] {Main} Game product state created: uid=
+D 2025-04-07 03:42:34.592673 [ProductState] {Main} InstallState (): currentOperation=Install currentOperationStatus=New
+I 2025-04-07 03:42:34.592734 [Main] {Main} Adding ObserverRecord: Games
+I 2025-04-07 03:42:34.592744 [Main] {Main} Adding ObserverRecord: ShowLastPlayed
+I 2025-04-07 03:42:34.615616 [Main] {Main} Application path is: C:\Program Files (x86)\Battle.net\Battle.net.exe
+I 2025-04-07 03:42:34.728862 [Main] {Main} Adding ObserverRecord: SaleNotificationEnabled
+I 2025-04-07 03:42:34.728886 [Main] {Main} Adding ObserverRecord: SaleNotificationVersion
+I 2025-04-07 03:42:34.728941 [Main] {Main} Adding ObserverRecord: LiveIndicatorEnabled
+I 2025-04-07 03:42:34.728954 [Main] {Main} Adding ObserverRecord: PromotedScreenName
+I 2025-04-07 03:42:34.728958 [Main] {Main} Adding ObserverRecord: PromotedScreenVersion
+D 2025-04-07 03:42:34.729162 [UrlManager] {Main} Resolved URL: key=client/App/alert; region=US; endpoint=https://breaking-news.support.blizzard.com/service/app/live/us/en-us
+I 2025-04-07 03:42:34.732230 [ClientServiceAlertMonitor] {Main} Breaking News url has changed. url=https://breaking-news.support.blizzard.com/service/app/live/us/en-us
+D 2025-04-07 03:42:34.732416 [RemoteContentCache] {Main} Found cached remote content. url=https://breaking-news.support.blizzard.com/service/app/live/us/en-us
+I 2025-04-07 03:42:34.732450 [Main] {Main} Adding ObserverRecord: BreakingNewsURL
+D 2025-04-07 03:42:34.732604 [UrlManager] {Main} Resolved URL: key=client/App/maintenance; region=US; endpoint=https://breaking-news.support.blizzard.com/service/app/maintenance/us/en-us
+I 2025-04-07 03:42:34.734785 [ClientServiceAlertMonitor] {Main} Maintenance url has changed. url=https://breaking-news.support.blizzard.com/service/app/maintenance/us/en-us
+D 2025-04-07 03:42:34.734946 [RemoteContentCache] {Main} Found cached remote content. url=https://breaking-news.support.blizzard.com/service/app/maintenance/us/en-us
+I 2025-04-07 03:42:34.734969 [Main] {Main} Adding ObserverRecord: MaintenanceURL
+I 2025-04-07 03:42:34.735004 [Main] {Main} Adding ObserverRecord: GenericToast
+I 2025-04-07 03:42:34.735015 [Main] {Main} Adding ObserverRecord: FriendOnline
+I 2025-04-07 03:42:34.736228 [Main] {Main} Adding ObserverRecord: FriendOffline
+I 2025-04-07 03:42:34.736249 [Main] {Main} Adding ObserverRecord: FriendStartsGame
+I 2025-04-07 03:42:34.736264 [Main] {Main} Adding ObserverRecord: ChatInitiated
+I 2025-04-07 03:42:34.736293 [Main] {Main} Adding ObserverRecord: ChatMessageIncoming
+I 2025-04-07 03:42:34.736321 [Main] {Main} Adding ObserverRecord: ChatMessageIncomingActive
+I 2025-04-07 03:42:34.736341 [Main] {Main} Adding ObserverRecord: ChatMessageOutgoing
+I 2025-04-07 03:42:34.736359 [Main] {Main} Adding ObserverRecord: WhisperVoiceIncoming
+I 2025-04-07 03:42:34.736373 [Main] {Main} Adding ObserverRecord: VoiceJoin
+I 2025-04-07 03:42:34.736382 [Main] {Main} Adding ObserverRecord: VoiceLeave
+I 2025-04-07 03:42:34.736392 [Main] {Main} Adding ObserverRecord: VoiceJoinOther
+I 2025-04-07 03:42:34.736404 [Main] {Main} Adding ObserverRecord: VoiceLeaveOther
+I 2025-04-07 03:42:34.736414 [Main] {Main} Adding ObserverRecord: VoiceMuteOtherOn
+I 2025-04-07 03:42:34.736425 [Main] {Main} Adding ObserverRecord: VoiceMuteOtherOff
+I 2025-04-07 03:42:34.736435 [Main] {Main} Adding ObserverRecord: VoiceMuteMicOn
+I 2025-04-07 03:42:34.736446 [Main] {Main} Adding ObserverRecord: VoiceMuteMicOff
+I 2025-04-07 03:42:34.736458 [Main] {Main} Adding ObserverRecord: VoiceMuteSpeakerOn
+I 2025-04-07 03:42:34.736472 [Main] {Main} Adding ObserverRecord: VoiceMuteSpeakerOff
+I 2025-04-07 03:42:34.736500 [Main] {Main} Adding ObserverRecord: VoicePushToTalkOn
+I 2025-04-07 03:42:34.736571 [Main] {Main} Adding ObserverRecord: VoicePushToTalkOff
+I 2025-04-07 03:42:34.736584 [Main] {Main} Adding ObserverRecord: VoiceError
+I 2025-04-07 03:42:34.736705 [Main] {Main} Adding ObserverRecord: HasSeenFirstTimeExperience
+I 2025-04-07 03:42:34.739841 [Frontend] {Main} Public Computer state changed. is_public=false
+D 2025-04-07 03:42:34.739873 [Frontend] {Main} Session id changed. session_id=8008184192644226577
+D 2025-04-07 03:42:34.739943 [Frontend] {Main} Tracking info changed. client_id=7A0EC1B2-5856-4585-84F1-5C008869290C, user_agent=
+I 2025-04-07 03:42:34.781919 [HighDpiManager] {Main} High dpi support available changed: 1
+I 2025-04-07 03:42:34.781935 [Frontend] {Main} High dpi support: enabled
+D 2025-04-07 03:42:34.782733 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Setup depth=-1
+D 2025-04-07 03:42:34.784335 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Agent depth=1
+D 2025-04-07 03:42:34.785868 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Agent\Agent.9014 depth=1
+D 2025-04-07 03:42:34.786223 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Battle.net\Agent\Agent.9054 depth=1
+D 2025-04-07 03:42:34.786575 [Main] {WorkerPool:2} Checking permissions on path: C:\ProgramData\Blizzard Entertainment depth=2
+I 2025-04-07 03:42:34.851789 [FeatureManager] {Main} Feature changed: install_packages=true
+I 2025-04-07 03:42:34.851817 [FeatureManager] {Main} Feature changed: modify_install=true
+I 2025-04-07 03:42:34.851899 [Agent] {Main} AgentManager is now initialized
+I 2025-04-07 03:42:34.851911 [InstallManager] {Main} Install manager is now initialized
+D 2025-04-07 03:42:34.851918 [InstallManager] {Main} Selecting best game install data for game battle.net: savedUid=battle.net originalUid=<none> newUid=battle.net
+D 2025-04-07 03:42:34.851934 [InstallInfo] {Main} InstallInfo agent association has been changed: uid=battle.net agentUid=battle.net
+D 2025-04-07 03:42:34.851953 [VersionManager] {Main} Branch change from Agent detected. activeBranch= branches={[0]=beta, [1]=cn, [2]=eu, [3]=kr, [4]=macos-10.12, [5]=sg, [6]=tw, [7]=us}
+D 2025-04-07 03:42:34.851973 [VersionManager] {Main} Beta branch is available: true
+D 2025-04-07 03:42:34.851984 [Agent] {Main} Versioning is now enabled
+D 2025-04-07 03:42:34.851996 [Agent] {Main} Triggering game versioning: battle.net
+I 2025-04-07 03:42:34.859048 [CatalogLoader] {Main} *** LOAD STARTED default: Context(LocalCAS: 9961f18ac3b558554ae9bfcb47085f3a I) ***
+I 2025-04-07 03:42:34.861417 [Main] {Agent} Adding ObserverRecord: SelfUpdateIntervalMS
+I 2025-04-07 03:42:35.317841 [FeatureManager] {Main} Moving feature record from active to inactive: overwatch_league_tab
+I 2025-04-07 03:42:35.317863 [FeatureManager] {Main} Moving feature record from active to inactive: blizzcon_tab
+D 2025-04-07 03:42:35.327697 [ProductManager] {Main} Product modified: D3 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327756 [ProductManager] {Main} Product modified: D3X0 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327763 [ProductManager] {Main} Product modified: D3X1 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327766 [ProductManager] {Main} Product modified: FORE ProductChangeFlags(quick_links,starter_items)
+D 2025-04-07 03:42:35.327771 [ProductManager] {Main} Product modified: Fen ProductChangeFlags(quick_links,starter_items)
+D 2025-04-07 03:42:35.327775 [ProductManager] {Main} Product modified: FenDev ProductChangeFlags(quick_links,starter_items)
+D 2025-04-07 03:42:35.327779 [ProductManager] {Main} Product modified: FenX1 ProductChangeFlags(quick_links,starter_items)
+D 2025-04-07 03:42:35.327783 [ProductManager] {Main} Product modified: Hero ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327787 [ProductManager] {Main} Product modified: LAZR ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327790 [ProductManager] {Main} Product modified: ODIN ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327793 [ProductManager] {Main} Product modified: ODIN_MW ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327797 [ProductManager] {Main} Product modified: OSI ProductChangeFlags(install_disabled_message,quick_links,starter_items)
+D 2025-04-07 03:42:35.327801 [ProductManager] {Main} Product modified: RTRO ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327804 [ProductManager] {Main} Product modified: S1 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327808 [ProductManager] {Main} Product modified: S2 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327811 [ProductManager] {Main} Product modified: VIPR ProductChangeFlags(quick_links,starter_items)
+D 2025-04-07 03:42:35.327815 [ProductManager] {Main} Product modified: W3 ProductChangeFlags(quick_links,starter_items)
+D 2025-04-07 03:42:35.327819 [ProductManager] {Main} Product modified: WLBY ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327823 [ProductManager] {Main} Product modified: WTCG ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327826 [ProductManager] {Main} Product modified: WoW ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327829 [ProductManager] {Main} Product modified: WoWAsia ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327837 [ProductManager] {Main} Product modified: WoWC ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327841 [ProductManager] {Main} Product modified: WoWPTR ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327844 [ProductManager] {Main} Product modified: WoWX10 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327847 [ProductManager] {Main} Product modified: WoWX2 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327850 [ProductManager] {Main} Product modified: WoWX3 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327853 [ProductManager] {Main} Product modified: WoWX9 ProductChangeFlags(starter_items)
+D 2025-04-07 03:42:35.327856 [ProductManager] {Main} Product modified: ZEUS ProductChangeFlags(quick_links,starter_items)
+D 2025-04-07 03:42:35.327925 [ProductManager] {Main} Products updated
+D 2025-04-07 03:42:35.329093 [CatalogVarStorage] {Main} Setting var from catalog Client.AccountHintRequiredProgramIds=ANBS,GRY
+D 2025-04-07 03:42:35.329101 [CatalogVarStorage] {Main} Setting var from catalog Client.ActivisionAutoAccountCreation.Games=ODIN,ZEUS,FORE,AUKS
+D 2025-04-07 03:42:35.329106 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationEnabled=false
+D 2025-04-07 03:42:35.329113 [CatalogVarStorage] {Main} Setting var from catalog Client.Browser.LoadSequenceStatsBrowserNameRegex=^(content_browser|shop|home_page_content|alt_content)(.*)
+D 2025-04-07 03:42:35.329118 [CatalogVarStorage] {Main} Setting var from catalog Client.TakeoverDisplayCooldownMS=0
+D 2025-04-07 03:42:35.329125 [CatalogVarStorage] {Main} Setting var from catalog Client.PromotedScreenVersion=3
+D 2025-04-07 03:42:35.329129 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationVersion=6
+D 2025-04-07 03:42:35.329138 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaAccessOverride=enabled
+D 2025-04-07 03:42:35.329142 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaBranchOverride=beta
+I 2025-04-07 03:42:35.334240 [CatalogLoader] {Main} *** LOAD COMPLETE default ***
+I 2025-04-07 03:42:35.383540 [Main] {Main} Adding ObserverRecord: DisableLoginCredentialUIRegionList
+I 2025-04-07 03:42:35.406678 [UnifiedAuth] {Main} UAuth: setting url: resources://client/images/icon_error.png reason: missing tassadar url
+E 2025-04-07 03:42:35.406705 [UnifiedAuth] {Main} UAuth: tassadar Login URL is empty!
+D 2025-04-07 03:42:35.427461 [UrlManager] {Main} Resolved URL: key=/client/support/loginqueue; region=US; endpoint=https://us.battle.net/support/en/article/loginqueue?utm_source=app-battlenetdesktop&utm_medium=internal
+I 2025-04-07 03:42:35.469978 [UnifiedAuth] {Main} UAuth: setting url: https://account.battle.net/login/en/logout?ref=https://account.battle.net/login/en/login.app?app=app reason: reset
+D 2025-04-07 03:42:35.489916 [ClientServiceAlertMonitor] {Main} Service alert monitor force update requested
+D 2025-04-07 03:42:35.489936 [ClientServiceAlertMonitor] {Main} Breaking News update requested
+D 2025-04-07 03:42:35.489941 [ClientServiceAlertMonitor] {Main} Maintenance update requested
+D 2025-04-07 03:42:35.697757 [InstallManager] {Main} Game finished versioning battle.net
+I 2025-04-07 03:42:35.706091 [CacheManager] {Main} CacheManager is now initialized
+I 2025-04-07 03:42:35.706117 [TactVersionWatcher] {Main} Fetched new tact metadata. productCode=catalogs region=us branch=PUB-30 version=2748 seq=95 buildConfig=a3920055ef33a4b91567ccb322cfc6b8
+I 2025-04-07 03:42:35.726078 [DIAG_BuildConfig] {Main} no 'encoding' key in build configuration 'a3920055ef33a4b91567ccb322cfc6b8', selecting plain-data mode
+I 2025-04-07 03:42:35.726108 [CatalogLoader] {Main} *** LOAD STARTED default: Context(RemoteCAS: 9961f18ac3b558554ae9bfcb47085f3a|tpr/catalogs/data) ***
+I 2025-04-07 03:42:35.802189 [Main] {Main} Adding ObserverRecord: Scope:Root for Browser
+I 2025-04-07 03:42:36.332987 [FeatureManager] {Main} Moving feature record from active to inactive: netease_login_flow
+D 2025-04-07 03:42:36.347480 [CatalogVarStorage] {Main} Setting var from catalog Client.AccountHintRequiredProgramIds=ANBS,GRY
+D 2025-04-07 03:42:36.347517 [CatalogVarStorage] {Main} Setting var from catalog Client.ActivisionAutoAccountCreation.Games=ODIN,ZEUS,FORE,AUKS
+D 2025-04-07 03:42:36.347528 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationEnabled=false
+D 2025-04-07 03:42:36.347539 [CatalogVarStorage] {Main} Setting var from catalog Client.Browser.LoadSequenceStatsBrowserNameRegex=^(content_browser|shop|home_page_content|alt_content)(.*)
+D 2025-04-07 03:42:36.347548 [CatalogVarStorage] {Main} Setting var from catalog Client.TakeoverDisplayCooldownMS=0
+D 2025-04-07 03:42:36.347559 [CatalogVarStorage] {Main} Setting var from catalog Client.PromotedScreenVersion=3
+D 2025-04-07 03:42:36.347564 [CatalogVarStorage] {Main} Setting var from catalog Client.Shop.SaleNotificationVersion=6
+D 2025-04-07 03:42:36.347574 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaAccessOverride=enabled
+D 2025-04-07 03:42:36.347578 [CatalogVarStorage] {Main} Setting var from catalog Client.Version.BetaBranchOverride=beta
+I 2025-04-07 03:42:36.360440 [CatalogLoader] {Main} *** LOAD COMPLETE default ***
+D 2025-04-07 03:42:36.470823 [UnifiedAuth] {} UAuth: browser state changed: Login
+D 2025-04-07 03:42:36.522242 [UnifiedAuth] {Main} UAuth: begin loading: https://account.battle.net/login/en/login.app?app=app
+D 2025-04-07 03:42:36.522285 [UnifiedAuth] {Main} UAuth: set size from headers: 376x226 popup=0
+D 2025-04-07 03:42:37.198045 [UnifiedAuth] {Main} UAuth: finished loading. statusCode=200 state=Login
+I 2025-04-07 03:42:38.869103 [GameSessionList] {Agent} Reporting process: TrackingInfo(uid=battle.net, type=game, opStatus=On, reqId=0, running=5, oldRunning=0)
+I 2025-04-07 03:42:38.877911 [InstallManager] {Main} Setting Process Running: true uid=battle.net binaryType=game any=true
+D 2025-04-07 03:42:38.877938 [InstallInfo] {Main} Operation status changed: opType=Execute oldStatus=Off newStatus=On agentUid=battle.net
+I 2025-04-07 03:42:39.822917 [Main] {Main} Destroying ObserverRecord: DisableLoginCredentialUIRegionList
+I 2025-04-07 03:42:39.831807 [Main] {Main} Destroying ObserverRecord: Scope:Root for Browser
+D 2025-04-07 03:42:39.851596 [GameController] {Main} Shutting down GameController
+I 2025-04-07 03:42:39.851635 [Main] {Main} Destroying ObserverRecord: Games
+I 2025-04-07 03:42:39.851648 [Main] {Main} Destroying ObserverRecord: ShowLastPlayed
+I 2025-04-07 03:42:39.851661 [GameController] {Main} Deleting GameFamily: , # of game accounts:0
+D 2025-04-07 03:42:39.851699 [ProductState] {Main} Game product state destroyed: uid=
+I 2025-04-07 03:42:39.851735 [Main] {Main} Destroying ObserverRecord: HasSeenFirstTimeExperience
+I 2025-04-07 03:42:39.851764 [Main] {Main} Destroying ObserverRecord: PromotedScreenName
+I 2025-04-07 03:42:39.851770 [Main] {Main} Destroying ObserverRecord: PromotedScreenVersion
+I 2025-04-07 03:42:39.851789 [Main] {Main} Destroying ObserverRecord: LiveIndicatorEnabled
+I 2025-04-07 03:42:39.851806 [Main] {Main} Destroying ObserverRecord: SaleNotificationEnabled
+I 2025-04-07 03:42:39.851811 [Main] {Main} Destroying ObserverRecord: SaleNotificationVersion
+I 2025-04-07 03:42:39.851897 [Main] {Main} Destroying ObserverRecord: BreakingNewsURL
+I 2025-04-07 03:42:39.851904 [Main] {Main} Destroying ObserverRecord: MaintenanceURL
+I 2025-04-07 03:42:39.851925 [ToastManager] {Main} Clearing toast queue
+I 2025-04-07 03:42:39.857821 [Main] {Main} Destroying ObserverRecord: GenericToast
+I 2025-04-07 03:42:39.857865 [Main] {Main} Destroying ObserverRecord: FriendOnline
+I 2025-04-07 03:42:39.857870 [Main] {Main} Destroying ObserverRecord: FriendOffline
+I 2025-04-07 03:42:39.857874 [Main] {Main} Destroying ObserverRecord: FriendStartsGame
+I 2025-04-07 03:42:39.857883 [Main] {Main} Destroying ObserverRecord: ChatInitiated
+I 2025-04-07 03:42:39.857892 [Main] {Main} Destroying ObserverRecord: ChatMessageIncoming
+I 2025-04-07 03:42:39.857900 [Main] {Main} Destroying ObserverRecord: ChatMessageIncomingActive
+I 2025-04-07 03:42:39.857907 [Main] {Main} Destroying ObserverRecord: ChatMessageOutgoing
+I 2025-04-07 03:42:39.857910 [Main] {Main} Destroying ObserverRecord: WhisperVoiceIncoming
+I 2025-04-07 03:42:39.857914 [Main] {Main} Destroying ObserverRecord: VoiceJoin
+I 2025-04-07 03:42:39.857917 [Main] {Main} Destroying ObserverRecord: VoiceLeave
+I 2025-04-07 03:42:39.857920 [Main] {Main} Destroying ObserverRecord: VoiceJoinOther
+I 2025-04-07 03:42:39.857924 [Main] {Main} Destroying ObserverRecord: VoiceLeaveOther
+I 2025-04-07 03:42:39.857926 [Main] {Main} Destroying ObserverRecord: VoiceMuteOtherOn
+I 2025-04-07 03:42:39.857930 [Main] {Main} Destroying ObserverRecord: VoiceMuteOtherOff
+I 2025-04-07 03:42:39.857933 [Main] {Main} Destroying ObserverRecord: VoiceMuteMicOn
+I 2025-04-07 03:42:39.857936 [Main] {Main} Destroying ObserverRecord: VoiceMuteMicOff
+I 2025-04-07 03:42:39.857939 [Main] {Main} Destroying ObserverRecord: VoiceMuteSpeakerOn
+I 2025-04-07 03:42:39.857942 [Main] {Main} Destroying ObserverRecord: VoiceMuteSpeakerOff
+I 2025-04-07 03:42:39.857945 [Main] {Main} Destroying ObserverRecord: VoicePushToTalkOn
+I 2025-04-07 03:42:39.857950 [Main] {Main} Destroying ObserverRecord: VoicePushToTalkOff
+I 2025-04-07 03:42:39.857953 [Main] {Main} Destroying ObserverRecord: VoiceError
+I 2025-04-07 03:42:40.469709 [Main] {Main} Destroying ObserverRecord: SingleInstance
+I 2025-04-07 03:42:40.469855 [Main] {Main} Destroying ObserverRecord: QtLoggingRules
+D 2025-04-07 03:42:40.475169 [Main] {Main} Shutting down Backend
+D 2025-04-07 03:42:40.475194 [Main] {Main} Closing IPC Service
+D 2025-04-07 03:42:40.475199 [CommandQueue] {Main} IPCService is shutting down
+D 2025-04-07 03:42:40.475418 [Main] {Main} Shutting down account manager
+D 2025-04-07 03:42:40.475432 [Main] {Main} Shutting down CacheManager
+D 2025-04-07 03:42:40.475436 [Main] {Main} Shutting down analytics processor
+D 2025-04-07 03:42:40.475692 [Main] {Main} Shutting down worker pool
+D 2025-04-07 03:42:40.476395 [Main] {Main} Shutting down backend processor
+D 2025-04-07 03:42:40.478039 [Main] {Main} Shutting down data cache
+D 2025-04-07 03:42:40.478234 [Main] {Main} Shutting down catalog manager
+I 2025-04-07 03:42:40.479495 [Main] {Main} Destroying ObserverRecord: Scope:NGDP
+D 2025-04-07 03:42:40.479539 [Main] {Main} Shutting down environment manager
+D 2025-04-07 03:42:40.479588 [Main] {Main} Shutting down battle.net api gateway
+D 2025-04-07 03:42:40.479597 [Main] {Main} Shutting down suggested friends service
+D 2025-04-07 03:42:40.479608 [Main] {Main} Shutting down voice service
+D 2025-04-07 03:42:40.479612 [Main] {Main} Shutting down remote content manager
+D 2025-04-07 03:42:40.479616 [Main] {Main} Shutting down analytics session
+D 2025-04-07 03:42:40.479620 [Main] {Main} Shutting down agent manager
+D 2025-04-07 03:42:40.479628 [Agent] {Main} PolicyHandler Thread STOPPING
+D 2025-04-07 03:42:40.479640 [Agent] {Agent} PolicyHandlerThreadProc: The rest is silence.
+D 2025-04-07 03:42:40.480007 [Agent] {Main} PolicyHandler Thread STOPPED
+I 2025-04-07 03:42:40.480026 [Main] {Main} Destroying ObserverRecord: GameSessionListIntervalMS
+D 2025-04-07 03:42:40.481235 [Agent] {Main} Communicated shutdown to Agent
+D 2025-04-07 03:42:40.481327 [Main] {Main} Shutting down game provider
+I 2025-04-07 03:42:40.481340 [Main] {Main} Destroying ObserverRecord: BetaAccessOverride
+I 2025-04-07 03:42:40.481345 [Main] {Main} Destroying ObserverRecord: BetaBranchOverride
+D 2025-04-07 03:42:40.481351 [Main] {Main} Shutting down battle.net interface
+D 2025-04-07 03:42:40.481596 [Main] {Main} Shutting down callback queue
+I 2025-04-07 03:42:40.481610 [Main] {Main} Destroying ObserverRecord: XboxCommunicationOptIn
+I 2025-04-07 03:42:40.481622 [Main] {Main} Destroying ObserverRecord: MaxInitTimeMS
+I 2025-04-07 03:42:40.481626 [Main] {Main} Destroying ObserverRecord: CooldownMS
+I 2025-04-07 03:42:40.481629 [Main] {Main} Destroying ObserverRecord: EndPoints
+I 2025-04-07 03:42:40.481632 [Main] {Main} Destroying ObserverRecord: Scope:TraceRoute
+D 2025-04-07 03:42:40.481637 [WebServer] {Main} Shutting down WebServerImpl
+D 2025-04-07 03:42:40.481836 [WebServer] {Main} WebServerImpl is stopped
+I 2025-04-07 03:42:40.482104 [Main] {Main} Destroying ObserverRecord: FilteredMarkdownLinkProtocols
+I 2025-04-07 03:42:40.482118 [Main] {Main} Destroying ObserverRecord: Enabled
+I 2025-04-07 03:42:40.482125 [Main] {Main} Destroying ObserverRecord: GlobalDisable
+I 2025-04-07 03:42:40.482129 [Main] {Main} Destroying ObserverRecord: ServerFlag
+I 2025-04-07 03:42:40.482850 [Main] {Main} Destroying ObserverRecord: UpdatePrioritiesEnabed
+I 2025-04-07 03:42:40.482860 [Main] {Main} Destroying ObserverRecord: BattlePlatformProductCode
+I 2025-04-07 03:42:40.482864 [Main] {Main} Destroying ObserverRecord: UnattendPatchUid
+I 2025-04-07 03:42:40.484783 [Main] {Main} Destroying ObserverRecord: EnableAgentClientLog
+I 2025-04-07 03:42:40.484798 [Main] {Main} Destroying ObserverRecord: GameListUpdateIntervalMS
+I 2025-04-07 03:42:40.484803 [Main] {Main} Destroying ObserverRecord: GameMessageIntervalMS
+I 2025-04-07 03:42:40.484855 [Main] {Main} Destroying ObserverRecord: SessionExpirationLimitsMin
+I 2025-04-07 03:42:40.484862 [Main] {Main} Destroying ObserverRecord: ChatExpirationLimitsMin
+I 2025-04-07 03:42:40.484866 [Main] {Main} Destroying ObserverRecord: ChatSendExpirationLimitsMin
+I 2025-04-07 03:42:40.484883 [Main] {Main} Destroying ObserverRecord: ExternalMetadata
+I 2025-04-07 03:42:40.484930 [Main] {Main} Destroying ObserverRecord: UpdateInterval
+I 2025-04-07 03:42:40.484935 [Main] {Main} Destroying ObserverRecord: UpdateIntervalOnFailure
+I 2025-04-07 03:42:40.484938 [Main] {Main} Destroying ObserverRecord: UseNGDP
+D 2025-04-07 03:42:40.589656 [DIAG_BNL_Voice] {Main} {4e48} debug: Notification client reference removed: 0
